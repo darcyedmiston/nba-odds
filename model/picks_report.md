@@ -2,7 +2,7 @@
 
 Generated from `model/picks_log.csv`. Samples under ~300 are noise.
 
-**Paper P&L at logged stakes:** -343.10 on 3635 staked (-9.4%). Pending rows: 0.
+**Paper P&L at logged stakes:** -343.10 on 3635 staked (-9.4%). Pending rows: 29.
 
 ## By tier (Superseded reported separately)
 
@@ -27,5 +27,5 @@ Line CLV includes line shopping. Market move is the morning median to the closin
 
 | Tier | With close | Beat CLV | Beat % | Avg market move | Moved our way | Moved against |
 |---|---|---|---|---|---|---|
-| Diff 4 | 99 | 66 | 66.7 | +0.04 | 23 | 15 |
-| Diff 3 | 221 | 143 | 64.7 | +0.01 | 30 | 25 |
+| Diff 4 | 100 | 67 | 67.0 | +0.04 | 23 | 15 |
+| Diff 3 | 222 | 143 | 64.4 | +0.00 | 30 | 26 |
