@@ -1,0 +1,18 @@
+date_melb,tipoff_melb,game,player,market,side,line,odds,book,n_books_at_line,n_books,median_line,implied,model_prob,ev_pct,proj,proj_min,status,D1,D2,D3,D4,D5,D6,D7,D8,ces,tier,flags,model_version
+2026-11-30,09:10,Phoenix Suns @ Utah Jazz,Jusuf Nurkic,player_rebounds,Over,7.5,1.76,unibet,1,6,8.5,0.568,0.693,22.0,10.0,25.6,,2,2,2,2,0,1,1,1,1.6,Diff 4,"early season: 1 games this season, blended with last season; soft at one book only - may be stale",v4.1
+2026-11-30,07:40,Miami Heat @ Cleveland Cavaliers,Meleek Thomas,player_threes,Over,1.5,2.0,ladbrokes_au,5,5,1.5,0.5,0.658,31.7,2.4,22.7,,2,1,2,2,0,2,2,1,1.55,Diff 4,,v4.1
+2026-11-30,10:10,Atlanta Hawks @ New York Knicks,Aaron Wiggins,player_threes,Over,1.5,1.6,neds,4,5,1.5,0.625,0.68,8.8,2.6,25.2,,2,2,2,1,0,0,0,0,1.25,Diff 4,traded/role change: last season down-weighted,v4.1
+2026-11-30,08:10,Los Angeles Lakers @ Memphis Grizzlies,Quentin Grimes,player_points_rebounds_assists,Over,13.5,1.87,pointsbetau,1,1,13.5,0.535,0.646,20.9,19.4,29.9,,2,2,1,2,0,0,0,0,1.25,Diff 4,traded/role change: last season down-weighted,v4.1
+2026-11-30,12:40,Los Angeles Clippers @ Golden State Warriors,Keaton Wagler,player_points_rebounds_assists,Over,12.5,1.91,sportsbet,1,2,13.0,0.524,0.695,32.8,15.9,20.1,,2,1,2,2,0,0,0,0,1.2,Diff 4,,v4.1
+2026-11-30,08:10,Los Angeles Lakers @ Memphis Grizzlies,Ziaire Williams,player_points,Over,5.5,1.87,pointsbetau,5,5,5.5,0.535,0.688,28.6,8.5,21.9,,2,1,2,2,0,0,0,0,1.2,Diff 4,traded/role change: last season down-weighted,v4.1
+2026-11-30,10:10,New Orleans Pelicans @ Portland Trail Blazers,Jordan Poole,player_points,Over,9.5,1.91,betright,6,6,9.5,0.524,0.629,20.2,13.2,23.4,,2,2,1,2,0,-1,0,0,1.15,Diff 3,,v4.1
+2026-11-30,07:40,Miami Heat @ Cleveland Cavaliers,Davion Mitchell,player_points,Over,14.5,1.96,sportsbet,5,6,14.5,0.51,0.606,18.7,15.9,35.5,,0,2,2,1,0,1,2,1,1.1,Diff 3,,v4.1
+2026-11-30,10:10,New Orleans Pelicans @ Portland Trail Blazers,Deni Avdija,player_assists,Over,5.5,1.64,sportsbet,1,6,6.5,0.61,0.66,8.3,6.9,33.2,,1,1,1,1,1,2,1,1,1.1,Diff 3,key teammates out: damian lillard; soft at one book only - may be stale,v4.1
+2026-11-30,12:40,Los Angeles Clippers @ Golden State Warriors,Derrick Jones,player_points,Over,7.5,1.96,sportsbet,4,4,7.5,0.51,0.656,28.6,9.5,27.2,,1,1,2,2,0,0,0,1,1.05,Diff 3,,v4.1
+2026-11-30,08:10,Boston Celtics @ San Antonio Spurs,Sam Hauser,player_threes,Over,1.5,1.63,pointsbetau,4,4,1.5,0.613,0.617,0.5,2.2,22.1,,2,2,2,0,0,-1,0,0,1.0,Diff 3,,v4.1
+2026-11-30,09:10,Phoenix Suns @ Utah Jazz,Miles Bridges,player_points,Over,12.5,1.77,unibet,1,6,13.5,0.565,0.601,6.3,14.2,28.5,,1,1,2,0,0,2,0,1,0.95,Diff 3,traded/role change: last season down-weighted; soft at one book only - may be stale,v4.1
+2026-11-30,08:10,Boston Celtics @ San Antonio Spurs,Stephon Castle,player_threes,Over,1.5,1.67,pointsbetau,5,5,1.5,0.599,0.587,-2.0,2.1,31.3,,2,2,2,-1,0,0,0,0,0.95,Diff 3,,v4.1
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,Precious Achiuwa,player_points,Over,6.5,1.96,sportsbet,4,4,6.5,0.51,0.616,20.8,8.8,21.9,,2,1,1,2,0,-2,1,0,0.9,Diff 3,,v4.1
+2026-11-30,10:10,Denver Nuggets @ Toronto Raptors,Jamal Murray,player_points_rebounds_assists,Over,32.5,1.75,ladbrokes_au,2,4,33.0,0.571,0.624,9.1,36.5,36.8,,2,1,1,1,0,-1,0,0,0.8,Diff 3,,v4.1
+2026-11-30,10:10,Atlanta Hawks @ New York Knicks,Nickeil Alexander-Walker,player_rebounds,Over,2.5,1.67,neds,3,6,3.0,0.599,0.632,5.5,3.3,32.1,,1,2,2,0,0,-2,0,1,0.75,Diff 3,,v4.1
+2026-11-30,10:10,Orlando Magic @ Detroit Pistons,Tristan da Silva,player_points,Over,10.5,1.87,ladbrokes_au,2,2,10.5,0.535,0.607,13.6,12.5,28.4,,1,2,2,1,0,-2,-2,0,0.75,Diff 3,back-to-back,v4.1
