@@ -6828,3 +6828,756 @@ date_melb,tipoff_melb,game,bookmaker,market,player,side,line,odds,last_update,ca
 2026-11-30,12:40,Los Angeles Clippers @ Golden State Warriors,unibet,player_threes,Rui Hachimura,Under,1.5,2.23,2026-11-30T01:34:32Z,2026-11-30T01:35:00+00:00,5.0
 2026-11-30,12:40,Los Angeles Clippers @ Golden State Warriors,unibet,player_threes,Will Richard,Over,0.5,1.44,2026-11-30T01:34:32Z,2026-11-30T01:35:00+00:00,5.0
 2026-11-30,12:40,Los Angeles Clippers @ Golden State Warriors,unibet,player_threes,Will Richard,Under,0.5,2.55,2026-11-30T01:34:32Z,2026-11-30T01:35:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Ayo Dosunmu,Over,4.5,1.68,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Ayo Dosunmu,Under,4.5,2.1,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Jaden McDaniels,Over,3.5,1.78,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Jaden McDaniels,Under,3.5,2.0,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Jonathan Kuminga,Over,3.5,2.25,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Jonathan Kuminga,Under,3.5,1.58,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Terrence Shannon Jr.,Over,3.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Terrence Shannon Jr.,Under,3.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Rudy Gobert,Over,2.5,2.4,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Rudy Gobert,Under,2.5,1.52,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Darius Acuff Jr.,Over,6.5,1.89,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Darius Acuff Jr.,Under,6.5,1.87,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Domantas Sabonis,Over,5.5,2.1,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Domantas Sabonis,Under,5.5,1.68,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Bones Hyland,Over,3.5,1.64,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Bones Hyland,Under,3.5,2.15,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Malik Monk,Over,2.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_assists,Malik Monk,Under,2.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Ayo Dosunmu,Over,19.5,1.84,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Ayo Dosunmu,Under,19.5,1.92,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Jaden McDaniels,Over,19.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Jaden McDaniels,Under,19.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Jonathan Kuminga,Over,15.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Jonathan Kuminga,Under,15.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Terrence Shannon Jr.,Over,16.5,1.78,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Terrence Shannon Jr.,Under,16.5,2.0,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Rudy Gobert,Over,9.5,1.84,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Rudy Gobert,Under,9.5,1.92,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Darius Acuff Jr.,Over,24.5,1.83,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Darius Acuff Jr.,Under,24.5,1.93,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Keegan Murray,Over,14.5,2.05,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Keegan Murray,Under,14.5,1.74,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Domantas Sabonis,Over,13.5,1.76,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Domantas Sabonis,Under,13.5,2.02,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,De'Andre Hunter,Over,14.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,De'Andre Hunter,Under,14.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Precious Achiuwa,Over,6.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Precious Achiuwa,Under,6.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Bones Hyland,Over,14.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Bones Hyland,Under,14.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Trey Lyles,Over,7.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Trey Lyles,Under,7.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Emanuel Sharp,Over,6.5,1.92,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Emanuel Sharp,Under,6.5,1.84,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Malik Monk,Over,7.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points,Malik Monk,Under,7.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Ayo Dosunmu,Over,29.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Ayo Dosunmu,Under,29.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Jaden McDaniels,Over,29.5,1.85,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Jaden McDaniels,Under,29.5,1.9,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Jonathan Kuminga,Over,25.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Jonathan Kuminga,Under,25.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Terrence Shannon Jr.,Over,24.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Terrence Shannon Jr.,Under,24.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Rudy Gobert,Over,22.5,1.92,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Rudy Gobert,Under,22.5,1.84,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Darius Acuff Jr.,Over,35.5,1.92,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Darius Acuff Jr.,Under,35.5,1.84,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Domantas Sabonis,Over,31.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Domantas Sabonis,Under,31.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Bones Hyland,Over,20.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Bones Hyland,Under,20.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Ayo Dosunmu,Over,4.5,2.08,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Ayo Dosunmu,Under,4.5,1.72,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Jaden McDaniels,Over,5.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Jaden McDaniels,Under,5.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Jonathan Kuminga,Over,5.5,1.68,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Jonathan Kuminga,Under,5.5,2.1,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Terrence Shannon Jr.,Over,3.5,1.84,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Terrence Shannon Jr.,Under,3.5,1.92,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Rudy Gobert,Over,10.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Rudy Gobert,Under,10.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Darius Acuff Jr.,Over,3.5,2.05,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Darius Acuff Jr.,Under,3.5,1.74,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Keegan Murray,Over,4.5,1.68,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Keegan Murray,Under,4.5,2.1,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Domantas Sabonis,Over,12.5,2.0,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Domantas Sabonis,Under,12.5,1.78,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,De'Andre Hunter,Over,4.5,1.68,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,De'Andre Hunter,Under,4.5,2.1,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Precious Achiuwa,Over,4.5,1.84,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Precious Achiuwa,Under,4.5,1.92,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Bones Hyland,Over,2.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Bones Hyland,Under,2.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Trey Lyles,Over,4.5,2.1,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_rebounds,Trey Lyles,Under,4.5,1.68,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Ayo Dosunmu,Over,2.5,2.45,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Ayo Dosunmu,Under,2.5,1.5,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Jaden McDaniels,Over,1.5,1.74,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Jaden McDaniels,Under,1.5,2.05,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Jonathan Kuminga,Over,1.5,1.96,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Jonathan Kuminga,Under,1.5,1.8,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Terrence Shannon Jr.,Over,1.5,1.83,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Terrence Shannon Jr.,Under,1.5,1.92,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Darius Acuff Jr.,Over,2.5,1.68,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Darius Acuff Jr.,Under,2.5,2.1,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Keegan Murray,Over,1.5,1.78,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Keegan Murray,Under,1.5,2.0,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,De'Andre Hunter,Over,1.5,1.6,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,De'Andre Hunter,Under,1.5,2.2,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Bones Hyland,Over,2.5,1.9,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Bones Hyland,Under,2.5,1.86,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Emanuel Sharp,Over,1.5,2.15,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Emanuel Sharp,Under,1.5,1.64,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Malik Monk,Over,1.5,2.6,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,sportsbet,player_threes,Malik Monk,Under,1.5,1.44,2026-11-30T02:04:15Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Ayo Dosunmu,Over,4.5,1.69,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Ayo Dosunmu,Under,4.5,2.15,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Bones Hyland,Over,4.5,2.05,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Bones Hyland,Under,4.5,1.74,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Darius Acuff Jr.,Over,6.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Darius Acuff Jr.,Under,6.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,De'Andre Hunter,Over,2.5,2.1,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,De'Andre Hunter,Under,2.5,1.71,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Domantas Sabonis,Over,5.5,2.1,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Domantas Sabonis,Under,5.5,1.71,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Jaden McDaniels,Over,3.5,1.8,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Jaden McDaniels,Under,3.5,1.95,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Jonathan Kuminga,Over,2.5,1.63,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Jonathan Kuminga,Under,2.5,2.25,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Malik Monk,Over,2.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Malik Monk,Under,2.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Rudy Gobert,Over,1.5,1.5,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Rudy Gobert,Under,1.5,2.5,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Terrence Shannon Jr.,Over,3.5,1.83,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Terrence Shannon Jr.,Under,3.5,1.9,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Zach LaVine,Over,2.5,2.1,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_assists,Zach LaVine,Under,2.5,1.71,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Ayo Dosunmu,Over,19.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Ayo Dosunmu,Under,19.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Bones Hyland,Over,13.5,1.83,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Bones Hyland,Under,13.5,1.9,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Darius Acuff Jr.,Over,24.5,1.83,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Darius Acuff Jr.,Under,24.5,1.9,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,De'Andre Hunter,Over,15.5,2.0,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,De'Andre Hunter,Under,15.5,1.77,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Domantas Sabonis,Over,14.5,1.95,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Domantas Sabonis,Under,14.5,1.8,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Emanuel Sharp,Over,6.5,2.0,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Emanuel Sharp,Under,6.5,1.77,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Jaden McDaniels,Over,19.5,1.83,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Jaden McDaniels,Under,19.5,1.9,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Jonathan Kuminga,Over,15.5,1.83,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Jonathan Kuminga,Under,15.5,1.9,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Keegan Murray,Over,14.5,2.0,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Keegan Murray,Under,14.5,1.77,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Malik Monk,Over,7.5,1.9,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Malik Monk,Under,7.5,1.83,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Precious Achiuwa,Over,6.5,1.83,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Precious Achiuwa,Under,6.5,1.9,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Rudy Gobert,Over,9.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Rudy Gobert,Under,9.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Terrence Shannon Jr.,Over,16.5,1.77,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Terrence Shannon Jr.,Under,16.5,2.0,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Trey Lyles,Over,7.5,1.95,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Trey Lyles,Under,7.5,1.8,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Zach LaVine,Over,16.5,1.9,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points,Zach LaVine,Under,16.5,1.83,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Ayo Dosunmu,Over,29.5,1.9,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Ayo Dosunmu,Under,29.5,1.83,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Bones Hyland,Over,21.5,2.0,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Bones Hyland,Under,21.5,1.77,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Darius Acuff Jr.,Over,34.5,1.83,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Darius Acuff Jr.,Under,34.5,1.9,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,De'Andre Hunter,Over,22.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,De'Andre Hunter,Under,22.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Domantas Sabonis,Over,32.5,1.95,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Domantas Sabonis,Under,32.5,1.8,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Jaden McDaniels,Over,29.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Jaden McDaniels,Under,29.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Jonathan Kuminga,Over,24.5,1.8,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Jonathan Kuminga,Under,24.5,1.95,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Rudy Gobert,Over,22.5,1.95,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Rudy Gobert,Under,22.5,1.8,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Terrence Shannon Jr.,Over,24.5,1.83,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Terrence Shannon Jr.,Under,24.5,1.9,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Zach LaVine,Over,22.5,1.95,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Zach LaVine,Under,22.5,1.8,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Ayo Dosunmu,Over,4.5,2.0,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Ayo Dosunmu,Under,4.5,1.77,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Bones Hyland,Over,2.5,2.0,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Bones Hyland,Under,2.5,1.77,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Darius Acuff Jr.,Over,3.5,2.0,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Darius Acuff Jr.,Under,3.5,1.77,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,De'Andre Hunter,Over,4.5,1.69,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,De'Andre Hunter,Under,4.5,2.15,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Domantas Sabonis,Over,12.5,1.95,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Domantas Sabonis,Under,12.5,1.8,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Jaden McDaniels,Over,5.5,1.77,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Jaden McDaniels,Under,5.5,2.0,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Jonathan Kuminga,Over,5.5,1.71,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Jonathan Kuminga,Under,5.5,2.1,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Keegan Murray,Over,4.5,1.67,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Keegan Murray,Under,4.5,2.2,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Precious Achiuwa,Over,4.5,1.83,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Precious Achiuwa,Under,4.5,1.9,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Rudy Gobert,Over,10.5,1.95,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Rudy Gobert,Under,10.5,1.8,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Terrence Shannon Jr.,Over,3.5,1.8,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Terrence Shannon Jr.,Under,3.5,1.95,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Trey Lyles,Over,4.5,2.1,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Trey Lyles,Under,4.5,1.71,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Zach LaVine,Over,3.5,2.2,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_rebounds,Zach LaVine,Under,3.5,1.67,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Zach LaVine,Over,1.5,1.53,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Zach LaVine,Under,1.5,2.45,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Malik Monk,Over,0.5,1.44,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Malik Monk,Under,0.5,2.65,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,De'Andre Hunter,Over,1.5,1.67,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,De'Andre Hunter,Under,1.5,2.2,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Keegan Murray,Over,1.5,1.8,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Keegan Murray,Under,1.5,1.95,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Darius Acuff Jr.,Over,2.5,1.71,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Darius Acuff Jr.,Under,2.5,2.1,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Emanuel Sharp,Over,1.5,2.25,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Emanuel Sharp,Under,1.5,1.63,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Jaden McDaniels,Over,1.5,1.71,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Jaden McDaniels,Under,1.5,2.1,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Bones Hyland,Over,2.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Bones Hyland,Under,2.5,1.87,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Jonathan Kuminga,Over,1.5,2.0,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Jonathan Kuminga,Under,1.5,1.77,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Ayo Dosunmu,Over,2.5,2.35,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Ayo Dosunmu,Under,2.5,1.57,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Terrence Shannon Jr.,Over,1.5,1.77,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,pointsbetau,player_threes,Terrence Shannon Jr.,Under,1.5,2.0,2026-11-30T02:04:45Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_assists,Bones Hyland,Over,4.5,2.15,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_assists,Bones Hyland,Under,4.5,1.65,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_assists,Jaden McDaniels,Over,3.5,1.75,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_assists,Jaden McDaniels,Under,3.5,2.0,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_assists,Terrence Shannon Jr.,Over,3.5,1.75,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_assists,Terrence Shannon Jr.,Under,3.5,2.0,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_assists,Darius Acuff Jr.,Over,6.5,1.86,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_assists,Darius Acuff Jr.,Under,6.5,1.91,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_assists,Ayo Dosunmu,Over,4.5,1.65,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_assists,Ayo Dosunmu,Under,4.5,2.15,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,De'Andre Hunter,Over,14.5,1.83,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,De'Andre Hunter,Under,14.5,1.94,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Ayo Dosunmu,Over,19.5,1.85,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Ayo Dosunmu,Under,19.5,1.91,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Bones Hyland,Over,14.5,1.96,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Bones Hyland,Under,14.5,1.8,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Terrence Shannon Jr.,Over,16.5,1.81,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Terrence Shannon Jr.,Under,16.5,1.95,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Keegan Murray,Over,13.5,1.73,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Keegan Murray,Under,13.5,2.05,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Jaden McDaniels,Over,19.5,1.83,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Jaden McDaniels,Under,19.5,1.94,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Jonathan Kuminga,Over,15.5,1.83,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Jonathan Kuminga,Under,15.5,1.94,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Darius Acuff Jr.,Over,25.5,1.91,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points,Darius Acuff Jr.,Under,25.5,1.85,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Darius Acuff Jr.,Over,24.5,1.06,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Darius Acuff Jr.,Over,29.5,1.25,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Darius Acuff Jr.,Over,34.5,1.7,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Darius Acuff Jr.,Over,39.5,2.88,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Darius Acuff Jr.,Over,44.5,5.75,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Domantas Sabonis,Over,24.5,1.07,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Domantas Sabonis,Over,29.5,1.26,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Domantas Sabonis,Over,34.5,1.75,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Domantas Sabonis,Over,39.5,2.9,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Domantas Sabonis,Over,44.5,6.25,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Ayo Dosunmu,Over,19.5,1.05,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Ayo Dosunmu,Over,24.5,1.26,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Ayo Dosunmu,Over,29.5,1.88,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Ayo Dosunmu,Over,34.5,3.5,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Ayo Dosunmu,Over,39.5,8.5,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Rudy Gobert,Over,14.5,1.06,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Rudy Gobert,Over,19.5,1.33,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Rudy Gobert,Over,24.5,2.2,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Rudy Gobert,Over,29.5,4.75,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Rudy Gobert,Over,34.5,12.0,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Jonathan Kuminga,Over,14.5,1.03,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Jonathan Kuminga,Over,19.5,1.22,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Jonathan Kuminga,Over,24.5,1.83,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Jonathan Kuminga,Over,29.5,3.6,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Jonathan Kuminga,Over,34.5,9.0,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Jaden McDaniels,Over,19.5,1.05,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Jaden McDaniels,Over,24.5,1.26,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Jaden McDaniels,Over,29.5,1.88,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Jaden McDaniels,Over,34.5,3.5,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Jaden McDaniels,Over,39.5,8.0,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Terrence Shannon Jr.,Over,14.5,1.04,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Terrence Shannon Jr.,Over,19.5,1.22,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Terrence Shannon Jr.,Over,24.5,1.86,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Terrence Shannon Jr.,Over,29.5,3.75,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Terrence Shannon Jr.,Over,34.5,9.5,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,De'Andre Hunter,Over,14.5,1.09,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,De'Andre Hunter,Over,19.5,1.44,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,De'Andre Hunter,Over,24.5,2.5,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,De'Andre Hunter,Over,29.5,5.5,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Bones Hyland,Over,14.5,1.11,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Bones Hyland,Over,19.5,1.57,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Bones Hyland,Over,24.5,2.88,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_points_rebounds_assists,Bones Hyland,Over,29.5,6.5,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Jonathan Kuminga,Over,6.5,2.1,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Jonathan Kuminga,Under,6.5,1.68,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Ayo Dosunmu,Over,4.5,1.92,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Ayo Dosunmu,Under,4.5,1.79,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Terrence Shannon Jr.,Over,3.5,1.75,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Terrence Shannon Jr.,Under,3.5,2.0,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Precious Achiuwa,Over,4.5,1.78,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Precious Achiuwa,Under,4.5,1.98,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Darius Acuff Jr.,Over,3.5,2.0,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Darius Acuff Jr.,Under,3.5,1.78,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,De'Andre Hunter,Over,4.5,1.65,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,De'Andre Hunter,Under,4.5,2.15,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Keegan Murray,Over,4.5,1.7,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Keegan Murray,Under,4.5,2.1,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Jaden McDaniels,Over,5.5,1.73,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,betright,player_rebounds,Jaden McDaniels,Under,5.5,2.05,2026-11-30T02:04:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Domantas Sabonis,Over,4.5,1.73,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Domantas Sabonis,Under,4.5,2.02,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Terrence Shannon Jr.,Over,3.5,1.75,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Terrence Shannon Jr.,Under,3.5,2.0,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Darius Acuff Jr.,Over,6.5,1.9,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Darius Acuff Jr.,Under,6.5,1.85,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Jaden McDaniels,Over,3.5,1.82,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Jaden McDaniels,Under,3.5,1.92,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Malik Monk,Over,2.5,1.8,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Malik Monk,Under,2.5,1.94,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Jonathan Kuminga,Over,2.5,1.82,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Jonathan Kuminga,Under,2.5,1.92,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Ayo Dosunmu,Over,5.5,2.05,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Ayo Dosunmu,Under,5.5,1.7,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Bones Hyland,Over,4.5,1.95,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_assists,Bones Hyland,Under,4.5,1.8,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Jaden McDaniels,Over,19.5,1.83,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Jaden McDaniels,Under,19.5,1.9,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Terrence Shannon Jr.,Over,16.5,1.83,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Terrence Shannon Jr.,Under,16.5,1.9,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Rudy Gobert,Over,9.5,1.87,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Rudy Gobert,Under,9.5,1.88,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Darius Acuff Jr.,Over,24.5,1.83,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Darius Acuff Jr.,Under,24.5,1.9,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Bones Hyland,Over,14.5,1.95,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Bones Hyland,Under,14.5,1.8,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Domantas Sabonis,Over,14.5,1.83,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Domantas Sabonis,Under,14.5,1.9,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Trey Lyles,Over,7.5,1.88,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Trey Lyles,Under,7.5,1.85,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Ayo Dosunmu,Over,19.5,1.85,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Ayo Dosunmu,Under,19.5,1.9,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Emanuel Sharp,Over,6.5,1.88,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Emanuel Sharp,Under,6.5,1.85,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,De'Andre Hunter,Over,14.5,1.83,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,De'Andre Hunter,Under,14.5,1.9,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Jonathan Kuminga,Over,16.5,1.92,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Jonathan Kuminga,Under,16.5,1.82,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Keegan Murray,Over,14.5,1.9,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Keegan Murray,Under,14.5,1.83,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Precious Achiuwa,Over,6.5,1.85,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Precious Achiuwa,Under,6.5,1.9,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Malik Monk,Over,7.5,1.85,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points,Malik Monk,Under,7.5,1.88,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Ayo Dosunmu,Over,28.5,1.7,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Ayo Dosunmu,Under,28.5,2.05,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Terrence Shannon Jr.,Over,24.5,1.82,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Terrence Shannon Jr.,Under,24.5,1.92,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Bones Hyland,Over,20.5,1.72,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Bones Hyland,Under,20.5,2.05,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Domantas Sabonis,Over,31.5,1.77,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Domantas Sabonis,Under,31.5,1.98,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Jaden McDaniels,Over,28.5,1.73,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Jaden McDaniels,Under,28.5,2.02,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Jonathan Kuminga,Over,24.5,1.7,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Jonathan Kuminga,Under,24.5,2.05,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Darius Acuff Jr.,Over,34.5,1.8,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Darius Acuff Jr.,Under,34.5,1.94,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Keegan Murray,Over,4.5,1.73,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Keegan Murray,Under,4.5,2.02,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Terrence Shannon Jr.,Over,3.5,1.68,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Terrence Shannon Jr.,Under,3.5,2.1,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Jaden McDaniels,Over,5.5,1.82,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Jaden McDaniels,Under,5.5,1.92,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Ayo Dosunmu,Over,4.5,1.98,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Ayo Dosunmu,Under,4.5,1.77,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Darius Acuff Jr.,Over,3.5,2.0,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Darius Acuff Jr.,Under,3.5,1.75,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Domantas Sabonis,Over,12.5,1.98,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Domantas Sabonis,Under,12.5,1.77,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Bones Hyland,Over,2.5,2.0,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Bones Hyland,Under,2.5,1.75,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Rudy Gobert,Over,10.5,1.94,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Rudy Gobert,Under,10.5,1.8,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,De'Andre Hunter,Over,4.5,1.75,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,De'Andre Hunter,Under,4.5,2.0,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Jonathan Kuminga,Over,6.5,2.05,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Jonathan Kuminga,Under,6.5,1.73,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Precious Achiuwa,Over,4.5,1.8,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Precious Achiuwa,Under,4.5,1.94,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Trey Lyles,Over,4.5,2.05,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_rebounds,Trey Lyles,Under,4.5,1.7,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Terrence Shannon Jr.,Over,1.5,1.88,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Terrence Shannon Jr.,Under,1.5,1.78,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Jaden McDaniels,Over,1.5,1.88,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Jaden McDaniels,Under,1.5,1.78,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Darius Acuff Jr.,Over,2.5,1.68,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Darius Acuff Jr.,Under,2.5,2.02,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Bones Hyland,Over,2.5,1.91,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Bones Hyland,Under,2.5,1.77,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,De'Andre Hunter,Over,1.5,1.64,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,De'Andre Hunter,Under,1.5,2.1,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Jonathan Kuminga,Over,1.5,2.05,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Jonathan Kuminga,Under,1.5,1.67,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Ayo Dosunmu,Over,1.5,1.46,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Ayo Dosunmu,Under,1.5,2.45,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Keegan Murray,Over,1.5,1.73,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,ladbrokes_au,player_threes,Keegan Murray,Under,1.5,1.96,2026-11-30T02:03:59Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Domantas Sabonis,Over,4.5,1.73,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Domantas Sabonis,Under,4.5,2.02,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Terrence Shannon Jr.,Over,3.5,1.75,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Terrence Shannon Jr.,Under,3.5,2.0,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Darius Acuff Jr.,Over,6.5,1.9,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Darius Acuff Jr.,Under,6.5,1.85,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Jaden McDaniels,Over,3.5,1.82,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Jaden McDaniels,Under,3.5,1.92,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Malik Monk,Over,2.5,1.8,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Malik Monk,Under,2.5,1.94,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Jonathan Kuminga,Over,2.5,1.82,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Jonathan Kuminga,Under,2.5,1.92,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Ayo Dosunmu,Over,5.5,2.05,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Ayo Dosunmu,Under,5.5,1.7,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Bones Hyland,Over,4.5,1.95,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_assists,Bones Hyland,Under,4.5,1.8,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Jaden McDaniels,Over,19.5,1.83,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Jaden McDaniels,Under,19.5,1.9,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Terrence Shannon Jr.,Over,16.5,1.83,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Terrence Shannon Jr.,Under,16.5,1.9,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Rudy Gobert,Over,9.5,1.87,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Rudy Gobert,Under,9.5,1.88,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Darius Acuff Jr.,Over,24.5,1.83,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Darius Acuff Jr.,Under,24.5,1.9,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Bones Hyland,Over,14.5,1.95,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Bones Hyland,Under,14.5,1.8,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Domantas Sabonis,Over,14.5,1.83,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Domantas Sabonis,Under,14.5,1.9,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Trey Lyles,Over,7.5,1.88,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Trey Lyles,Under,7.5,1.85,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Ayo Dosunmu,Over,19.5,1.85,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Ayo Dosunmu,Under,19.5,1.9,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Emanuel Sharp,Over,6.5,1.88,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Emanuel Sharp,Under,6.5,1.85,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,De'Andre Hunter,Over,14.5,1.83,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,De'Andre Hunter,Under,14.5,1.9,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Jonathan Kuminga,Over,16.5,1.92,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Jonathan Kuminga,Under,16.5,1.82,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Keegan Murray,Over,14.5,1.9,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Keegan Murray,Under,14.5,1.83,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Precious Achiuwa,Over,6.5,1.85,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Precious Achiuwa,Under,6.5,1.9,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Malik Monk,Over,7.5,1.85,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points,Malik Monk,Under,7.5,1.88,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Ayo Dosunmu,Over,28.5,1.72,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Ayo Dosunmu,Under,28.5,2.05,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Terrence Shannon Jr.,Over,24.5,1.82,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Terrence Shannon Jr.,Under,24.5,1.92,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Bones Hyland,Over,20.5,1.75,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Bones Hyland,Under,20.5,2.0,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Domantas Sabonis,Over,31.5,1.78,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Domantas Sabonis,Under,31.5,1.96,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Jaden McDaniels,Over,28.5,1.73,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Jaden McDaniels,Under,28.5,2.02,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Jonathan Kuminga,Over,24.5,1.75,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Jonathan Kuminga,Under,24.5,2.02,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Darius Acuff Jr.,Over,34.5,1.82,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_points_rebounds_assists,Darius Acuff Jr.,Under,34.5,1.92,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Keegan Murray,Over,4.5,1.73,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Keegan Murray,Under,4.5,2.02,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Terrence Shannon Jr.,Over,3.5,1.68,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Terrence Shannon Jr.,Under,3.5,2.1,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Jaden McDaniels,Over,5.5,1.82,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Jaden McDaniels,Under,5.5,1.92,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Ayo Dosunmu,Over,4.5,1.98,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Ayo Dosunmu,Under,4.5,1.77,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Darius Acuff Jr.,Over,3.5,2.0,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Darius Acuff Jr.,Under,3.5,1.75,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Domantas Sabonis,Over,12.5,1.98,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Domantas Sabonis,Under,12.5,1.77,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Bones Hyland,Over,2.5,2.0,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Bones Hyland,Under,2.5,1.75,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Rudy Gobert,Over,10.5,1.94,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Rudy Gobert,Under,10.5,1.8,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,De'Andre Hunter,Over,4.5,1.75,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,De'Andre Hunter,Under,4.5,2.0,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Jonathan Kuminga,Over,6.5,2.05,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Jonathan Kuminga,Under,6.5,1.73,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Precious Achiuwa,Over,4.5,1.8,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Precious Achiuwa,Under,4.5,1.94,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Trey Lyles,Over,4.5,2.05,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_rebounds,Trey Lyles,Under,4.5,1.7,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Terrence Shannon Jr.,Over,1.5,1.88,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Terrence Shannon Jr.,Under,1.5,1.78,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Jaden McDaniels,Over,1.5,1.88,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Jaden McDaniels,Under,1.5,1.78,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Darius Acuff Jr.,Over,2.5,1.68,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Darius Acuff Jr.,Under,2.5,2.02,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Bones Hyland,Over,2.5,1.91,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Bones Hyland,Under,2.5,1.77,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,De'Andre Hunter,Over,1.5,1.64,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,De'Andre Hunter,Under,1.5,2.1,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Jonathan Kuminga,Over,1.5,2.05,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Jonathan Kuminga,Under,1.5,1.67,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Ayo Dosunmu,Over,1.5,1.46,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Ayo Dosunmu,Under,1.5,2.45,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Keegan Murray,Over,1.5,1.73,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,neds,player_threes,Keegan Murray,Under,1.5,1.96,2026-11-30T02:03:52Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Ayo Dosunmu,Over,5.5,2.15,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Ayo Dosunmu,Under,5.5,1.65,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Darius Acuff Jr.,Over,6.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Darius Acuff Jr.,Under,6.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,De'Andre Hunter,Over,2.5,2.5,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,De'Andre Hunter,Under,2.5,1.5,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Domantas Sabonis,Over,5.5,2.25,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Domantas Sabonis,Under,5.5,1.6,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Emanuel Sharp,Over,1.5,2.4,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Emanuel Sharp,Under,1.5,1.53,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Jonathan Kuminga,Over,2.5,1.75,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Jonathan Kuminga,Under,2.5,2.0,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Jaden McDaniels,Over,3.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Jaden McDaniels,Under,3.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Keegan Murray,Over,1.5,1.68,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Keegan Murray,Under,1.5,2.1,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Malik Monk,Over,3.5,2.55,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Malik Monk,Under,3.5,1.48,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Bones Hyland,Over,4.5,2.1,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Bones Hyland,Under,4.5,1.68,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Precious Achiuwa,Over,0.5,1.5,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Precious Achiuwa,Under,0.5,2.5,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Rudy Gobert,Over,2.5,2.5,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Rudy Gobert,Under,2.5,1.5,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Trey Lyles,Over,1.5,2.6,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Trey Lyles,Under,1.5,1.46,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Terrence Shannon Jr.,Over,4.5,2.35,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_assists,Terrence Shannon Jr.,Under,4.5,1.55,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Ayo Dosunmu,Over,19.5,1.85,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Ayo Dosunmu,Under,19.5,1.9,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Darius Acuff Jr.,Over,25.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Darius Acuff Jr.,Under,25.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,De'Andre Hunter,Over,14.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,De'Andre Hunter,Under,14.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Domantas Sabonis,Over,14.5,1.87,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Domantas Sabonis,Under,14.5,1.87,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Emanuel Sharp,Over,6.5,1.9,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Emanuel Sharp,Under,6.5,1.85,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Joan Beringer,Over,4.5,1.75,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Joan Beringer,Under,4.5,2.0,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Jonathan Kuminga,Over,15.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Jonathan Kuminga,Under,15.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Jaden McDaniels,Over,20.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Jaden McDaniels,Under,20.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Keegan Murray,Over,14.5,2.0,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Keegan Murray,Under,14.5,1.75,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Leaky Black,Over,4.5,2.05,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Leaky Black,Under,4.5,1.72,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Bones Hyland,Over,14.5,2.0,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Bones Hyland,Under,14.5,1.75,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Precious Achiuwa,Over,6.5,1.85,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Precious Achiuwa,Under,6.5,1.9,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Rudy Gobert,Over,9.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Rudy Gobert,Under,9.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Trey Lyles,Over,6.5,1.75,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Trey Lyles,Under,6.5,2.0,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Terrence Shannon Jr.,Over,17.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points,Terrence Shannon Jr.,Under,17.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Ayo Dosunmu,Over,29.5,1.9,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Ayo Dosunmu,Under,29.5,1.85,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Darius Acuff Jr.,Over,35.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Darius Acuff Jr.,Under,35.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,De'Andre Hunter,Over,21.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,De'Andre Hunter,Under,21.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Domantas Sabonis,Over,31.5,1.87,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Domantas Sabonis,Under,31.5,1.87,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Emanuel Sharp,Over,9.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Emanuel Sharp,Under,9.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Jonathan Kuminga,Over,23.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Jonathan Kuminga,Under,23.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Jaden McDaniels,Over,29.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Jaden McDaniels,Under,29.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Keegan Murray,Over,21.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Keegan Murray,Under,21.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Malik Monk,Over,12.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Malik Monk,Under,12.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Bones Hyland,Over,20.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Bones Hyland,Under,20.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Precious Achiuwa,Over,12.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Precious Achiuwa,Under,12.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Rudy Gobert,Over,22.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Rudy Gobert,Under,22.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Trey Lyles,Over,12.5,1.75,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Trey Lyles,Under,12.5,2.0,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Terrence Shannon Jr.,Over,25.5,1.9,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_points_rebounds_assists,Terrence Shannon Jr.,Under,25.5,1.85,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Ayo Dosunmu,Over,4.5,2.05,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Ayo Dosunmu,Under,4.5,1.72,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Darius Acuff Jr.,Over,3.5,2.15,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Darius Acuff Jr.,Under,3.5,1.65,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,De'Andre Hunter,Over,4.5,1.85,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,De'Andre Hunter,Under,4.5,1.9,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Domantas Sabonis,Over,11.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Domantas Sabonis,Under,11.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Emanuel Sharp,Over,2.5,2.6,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Emanuel Sharp,Under,2.5,1.46,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Jonathan Kuminga,Over,5.5,1.85,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Jonathan Kuminga,Under,5.5,1.9,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Jaden McDaniels,Over,5.5,1.75,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Jaden McDaniels,Under,5.5,2.0,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Keegan Murray,Over,5.5,2.25,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Keegan Murray,Under,5.5,1.6,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Malik Monk,Over,1.5,2.4,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Malik Monk,Under,1.5,1.53,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Bones Hyland,Over,2.5,2.2,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Bones Hyland,Under,2.5,1.62,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Precious Achiuwa,Over,4.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Precious Achiuwa,Under,4.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Rudy Gobert,Over,10.5,1.9,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Rudy Gobert,Under,10.5,1.85,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Trey Lyles,Over,4.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Trey Lyles,Under,4.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Terrence Shannon Jr.,Over,3.5,1.75,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_rebounds,Terrence Shannon Jr.,Under,3.5,2.0,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Ayo Dosunmu,Over,2.5,2.4,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Ayo Dosunmu,Under,2.5,1.53,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Darius Acuff Jr.,Over,2.5,1.65,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Darius Acuff Jr.,Under,2.5,2.15,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,De'Andre Hunter,Over,1.5,1.65,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,De'Andre Hunter,Under,1.5,2.15,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Domantas Sabonis,Over,0.5,2.9,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Domantas Sabonis,Under,0.5,1.38,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Emanuel Sharp,Over,1.5,2.0,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Emanuel Sharp,Under,1.5,1.75,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Jonathan Kuminga,Over,1.5,2.15,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Jonathan Kuminga,Under,1.5,1.65,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Jaden McDaniels,Over,1.5,1.72,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Jaden McDaniels,Under,1.5,2.05,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Keegan Murray,Over,1.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Keegan Murray,Under,1.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Malik Monk,Over,1.5,2.65,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Malik Monk,Under,1.5,1.45,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Bones Hyland,Over,2.5,1.95,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Bones Hyland,Under,2.5,1.8,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Precious Achiuwa,Over,0.5,3.4,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Precious Achiuwa,Under,0.5,1.28,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Trey Lyles,Over,1.5,2.45,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Trey Lyles,Under,1.5,1.52,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Terrence Shannon Jr.,Over,1.5,1.85,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,tab,player_threes,Terrence Shannon Jr.,Under,1.5,1.9,2026-11-30T02:02:57Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Ayo Dosunmu,Over,5.5,2.1,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Ayo Dosunmu,Under,5.5,1.63,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Terrence Shannon Jr.,Over,3.5,1.68,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Terrence Shannon Jr.,Under,3.5,2.04,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Bones Hyland,Over,4.5,1.95,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Bones Hyland,Under,4.5,1.73,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Jaden McDaniels,Over,3.5,1.79,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Jaden McDaniels,Under,3.5,1.88,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Domantas Sabonis,Over,4.5,1.6,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Domantas Sabonis,Under,4.5,2.18,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Darius Acuff Jr.,Over,6.5,1.83,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Darius Acuff Jr.,Under,6.5,1.85,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Jonathan Kuminga,Over,2.5,1.83,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Jonathan Kuminga,Under,2.5,1.85,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Rudy Gobert,Over,1.5,1.56,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Rudy Gobert,Under,1.5,2.2,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Malik Monk,Over,2.5,1.65,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_assists,Malik Monk,Under,2.5,2.07,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Precious Achiuwa,Over,6.5,1.83,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Precious Achiuwa,Under,6.5,1.85,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Trey Lyles,Over,7.5,1.92,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Trey Lyles,Under,7.5,1.76,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Jonathan Kuminga,Over,15.5,1.83,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Jonathan Kuminga,Under,15.5,1.85,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,De'Andre Hunter,Over,14.5,1.83,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,De'Andre Hunter,Under,14.5,1.83,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Ayo Dosunmu,Over,19.5,1.93,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Ayo Dosunmu,Under,19.5,1.75,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Rudy Gobert,Over,9.5,1.91,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Rudy Gobert,Under,9.5,1.77,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Domantas Sabonis,Over,14.5,1.75,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Domantas Sabonis,Under,14.5,1.94,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Terrence Shannon Jr.,Over,16.5,1.85,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Terrence Shannon Jr.,Under,16.5,1.82,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Bones Hyland,Over,14.5,1.91,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Bones Hyland,Under,14.5,1.77,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Emanuel Sharp,Over,6.5,1.77,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Emanuel Sharp,Under,6.5,1.91,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Keegan Murray,Over,14.5,1.83,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Keegan Murray,Under,14.5,1.85,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Darius Acuff Jr.,Over,24.5,1.8,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Darius Acuff Jr.,Under,24.5,1.88,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Malik Monk,Over,7.5,1.79,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Malik Monk,Under,7.5,1.89,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Jaden McDaniels,Over,20.5,1.88,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points,Jaden McDaniels,Under,20.5,1.8,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Jonathan Kuminga,Over,24.5,1.83,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Jonathan Kuminga,Under,24.5,1.85,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Ayo Dosunmu,Over,29.5,1.89,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Ayo Dosunmu,Under,29.5,1.78,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Jaden McDaniels,Over,30.5,1.83,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Jaden McDaniels,Under,30.5,1.85,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Bones Hyland,Over,21.5,1.85,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Bones Hyland,Under,21.5,1.83,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Domantas Sabonis,Over,32.5,1.68,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Domantas Sabonis,Under,32.5,2.04,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Rudy Gobert,Over,22.5,1.95,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Rudy Gobert,Under,22.5,1.73,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Terrence Shannon Jr.,Over,24.5,1.85,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Terrence Shannon Jr.,Under,24.5,1.82,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Darius Acuff Jr.,Over,35.5,1.91,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_points_rebounds_assists,Darius Acuff Jr.,Under,35.5,1.78,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Darius Acuff Jr.,Over,3.5,2.04,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Darius Acuff Jr.,Under,3.5,1.68,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Domantas Sabonis,Over,12.5,1.65,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Domantas Sabonis,Under,12.5,2.08,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Jonathan Kuminga,Over,6.5,2.17,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Jonathan Kuminga,Under,6.5,1.6,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Precious Achiuwa,Over,4.5,1.72,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Precious Achiuwa,Under,4.5,1.97,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Terrence Shannon Jr.,Over,3.5,1.72,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Terrence Shannon Jr.,Under,3.5,1.97,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Keegan Murray,Over,4.5,1.65,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Keegan Murray,Under,4.5,2.08,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Rudy Gobert,Over,10.5,1.85,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Rudy Gobert,Under,10.5,1.82,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Trey Lyles,Over,4.5,2.05,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Trey Lyles,Under,4.5,1.67,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Ayo Dosunmu,Over,4.5,1.88,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Ayo Dosunmu,Under,4.5,1.8,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,De'Andre Hunter,Over,4.5,1.75,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,De'Andre Hunter,Under,4.5,1.93,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Bones Hyland,Over,2.5,1.85,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Bones Hyland,Under,2.5,1.83,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Jaden McDaniels,Over,6.5,2.04,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_rebounds,Jaden McDaniels,Under,6.5,1.68,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Jonathan Kuminga,Over,1.5,1.96,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Jonathan Kuminga,Under,1.5,1.72,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,De'Andre Hunter,Over,1.5,1.65,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,De'Andre Hunter,Under,1.5,2.08,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Keegan Murray,Over,1.5,1.77,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Keegan Murray,Under,1.5,1.91,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Jaden McDaniels,Over,1.5,1.75,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Jaden McDaniels,Under,1.5,1.93,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Darius Acuff Jr.,Over,2.5,1.74,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Darius Acuff Jr.,Under,2.5,1.94,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Bones Hyland,Over,2.5,1.78,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Bones Hyland,Under,2.5,1.89,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Terrence Shannon Jr.,Over,1.5,1.76,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Terrence Shannon Jr.,Under,1.5,1.92,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Ayo Dosunmu,Over,2.5,2.4,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Ayo Dosunmu,Under,2.5,1.49,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Emanuel Sharp,Over,1.5,2.1,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Emanuel Sharp,Under,1.5,1.64,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Malik Monk,Over,1.5,2.7,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
+2026-11-30,13:10,Minnesota Timberwolves @ Sacramento Kings,unibet,player_threes,Malik Monk,Under,1.5,1.4,2026-11-30T02:04:04Z,2026-11-30T02:05:00+00:00,5.0
