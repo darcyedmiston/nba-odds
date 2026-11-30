@@ -23901,6 +23901,7 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Ja Morant,player_points,Over,Void,14.5,14.5,14.5,0.0,0.0
 2026-11-30,Quentin Grimes,player_points_rebounds_assists,Over,Diff 4,13.5,13.5,13.5,0.0,0.0
 2026-11-30,Isaiah Joe,player_points,Under,Diff 4,15.5,15.5,15.5,-0.0,-0.0
+2026-11-30,Keaton Wagler,player_points_rebounds_assists,Over,Diff 4,12.5,13.0,13.0,0.5,0.0
 2026-11-30,Peyton Watson,player_assists,Over,Pass,1.5,1.5,2.0,0.0,0.5
 2026-11-30,Ziaire Williams,player_points,Over,Diff 4,5.5,5.5,5.5,0.0,0.0
 2026-11-30,Allen Graves,player_points,Under,Diff 3,10.5,10.5,9.5,-0.0,1.0
@@ -23909,6 +23910,7 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Jordan Poole,player_points,Over,Diff 3,9.5,9.5,10.5,0.0,1.0
 2026-11-30,Kris Murray,player_points,Under,Diff 3,6.5,6.5,6.5,-0.0,-0.0
 2026-11-30,Ausar Thompson,player_points_rebounds_assists,Under,Diff 3,26.5,24.5,24.0,2.0,0.5
+2026-11-30,Charles Bassey,player_rebounds,Under,Diff 3,8.5,7.5,7.5,1.0,-0.0
 2026-11-30,Daniss Jenkins,player_assists,Under,Diff 3,6.5,6.5,6.5,-0.0,-0.0
 2026-11-30,Davion Mitchell,player_points,Over,Diff 3,14.5,14.5,14.5,0.0,0.0
 2026-11-30,Deni Avdija,player_assists,Over,Diff 3,5.5,6.5,5.5,1.0,-1.0
@@ -23916,15 +23918,23 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Jusuf Nurkic,player_points,Over,Watchlist,7.5,7.5,7.5,0.0,0.0
 2026-11-30,OG Anunoby,player_points,Over,Void,13.5,14.5,13.5,1.0,-1.0
 2026-11-30,Quentin Grimes,player_points,Over,Watchlist,8.5,8.5,8.5,0.0,0.0
+2026-11-30,Ayo Dosunmu,player_assists,Under,Diff 3,5.5,5.5,5.5,-0.0,-0.0
+2026-11-30,Ayo Dosunmu,player_threes,Over,Pass,1.5,2.0,2.5,0.5,0.5
 2026-11-30,Cam Spencer,player_threes,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Darius Garland,player_points_rebounds_assists,Over,Watchlist,26.5,27.0,27.5,0.5,0.5
 2026-11-30,Davion Mitchell,player_threes,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Derrick Jones,player_points,Over,Diff 3,7.5,7.5,7.5,0.0,0.0
 2026-11-30,Jaylon Tyson,player_assists,Over,Pass,1.5,2.0,2.5,0.5,0.5
+2026-11-30,Keaton Wagler,player_points,Over,Watchlist,7.5,7.5,7.5,0.0,0.0
+2026-11-30,Bones Hyland,player_points_rebounds_assists,Under,Diff 3,21.5,21.0,20.5,0.5,0.5
 2026-11-30,Collin Gillespie,player_threes,Over,Pass,1.5,2.5,2.5,1.0,0.0
 2026-11-30,Ja Morant,player_threes,Over,Void,0.5,0.5,1.5,0.0,1.0
 2026-11-30,Jakob Poeltl,player_points_rebounds_assists,Under,Diff 3,24.5,24.5,23.0,-0.0,1.5
 2026-11-30,Kevin Huerter,player_points_rebounds_assists,Under,Diff 3,19.5,19.5,19.5,-0.0,-0.0
 2026-11-30,Sam Hauser,player_threes,Over,Diff 3,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Terrence Shannon Jr.,player_points_rebounds_assists,Under,Diff 3,24.5,24.0,24.5,0.5,-0.5
 2026-11-30,Ziaire Williams,player_points_rebounds_assists,Over,Watchlist,9.5,9.5,9.5,0.0,0.0
+2026-11-30,Bones Hyland,player_rebounds,Under,Diff 3,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Daniss Jenkins,player_points,Under,Diff 3,17.5,16.5,16.5,1.0,-0.0
 2026-11-30,Donovan Clingan,player_assists,Over,Pass,1.5,2.0,2.5,0.5,0.5
 2026-11-30,Miles Bridges,player_points,Over,Diff 3,12.5,13.5,13.5,1.0,0.0
@@ -23933,25 +23943,34 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Stephon Castle,player_threes,Over,Diff 3,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Trey Murphy III,player_points_rebounds_assists,Over,Watchlist,22.5,22.5,25.5,0.0,3.0
 2026-11-30,Austin Reaves,player_points_rebounds_assists,Over,Watchlist,29.5,30.5,30.0,1.0,-0.5
+2026-11-30,Bones Hyland,player_points,Under,Diff 3,14.5,14.5,14.5,-0.0,-0.0
 2026-11-30,Daniss Jenkins,player_points_rebounds_assists,Under,Diff 3,27.5,27.5,27.5,-0.0,-0.0
+2026-11-30,Derrick Jones,player_threes,Over,Pass,0.5,0.5,0.5,0.0,0.0
 2026-11-30,Donovan Mitchell,player_points_rebounds_assists,Over,Watchlist,34.5,35.5,35.5,1.0,0.0
 2026-11-30,Jaylen Wells,player_threes,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Josh Green,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Meleek Thomas,player_rebounds,Over,Watchlist,2.5,2.5,2.5,0.0,0.0
 2026-11-30,OG Anunoby,player_rebounds,Over,Void,4.5,4.5,4.5,0.0,0.0
+2026-11-30,Precious Achiuwa,player_points,Over,Diff 3,6.5,6.5,6.5,0.0,0.0
+2026-11-30,Yaxel Lendeborg,player_rebounds,Over,Watchlist,6.5,6.5,6.5,0.0,0.0
+2026-11-30,Bones Hyland,player_assists,Under,Diff 3,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,Cam Spencer,player_assists,Over,Watchlist,4.5,5.5,5.5,1.0,0.0
 2026-11-30,Derrick White,player_threes,Under,Pass,2.5,1.5,1.5,1.0,-0.0
 2026-11-30,Franz Wagner,player_points_rebounds_assists,Under,Diff 3,39.5,38.5,36.5,1.0,2.0
+2026-11-30,Keaton Wagler,player_rebounds,Over,Watchlist,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Kevin Huerter,player_points,Under,Diff 3,12.5,12.5,12.5,-0.0,-0.0
 2026-11-30,OG Anunoby,player_points_rebounds_assists,Over,Void,20.5,20.5,21.0,0.0,0.5
+2026-11-30,Precious Achiuwa,player_rebounds,Over,Watchlist,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Quentin Grimes,player_rebounds,Over,Watchlist,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Saddiq Bey,player_assists,Over,Watchlist,1.5,1.5,2.5,0.0,1.0
 2026-11-30,Taylor Hendricks,player_rebounds,Under,Diff 3,4.5,4.5,3.5,-0.0,1.0
 2026-11-30,Donovan Clingan,player_threes,Over,Watchlist,0.5,0.5,0.5,0.0,0.0
+2026-11-30,Draymond Green,player_assists,Over,Watchlist,4.5,5.5,5.5,1.0,0.0
 2026-11-30,Franz Wagner,player_threes,Under,Diff 3,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Jakob Poeltl,player_points,Under,Diff 3,12.5,12.5,11.5,-0.0,1.0
 2026-11-30,Jamal Murray,player_points_rebounds_assists,Over,Diff 3,32.5,33.0,33.0,0.5,0.0
 2026-11-30,Jayson Tatum,player_points,Under,Diff 3,26.5,25.5,25.5,1.0,-0.0
+2026-11-30,Keaton Wagler,player_threes,Over,Pass,0.5,1.0,1.0,0.5,0.0
 2026-11-30,Klay Thompson,player_assists,Over,Pass,1.5,2.5,2.5,1.0,0.0
 2026-11-30,Pelle Larsson,player_assists,Over,Watchlist,2.5,3.5,3.5,1.0,0.0
 2026-11-30,Tyrese Proctor,player_threes,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
@@ -23959,20 +23978,29 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Aaron Wiggins,player_points,Over,Watchlist,10.5,11.5,11.5,1.0,0.0
 2026-11-30,Allen Graves,player_threes,Under,Diff 3,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Andrew Wiggins,player_points,Over,Watchlist,8.5,8.5,8.5,0.0,0.0
+2026-11-30,Brandon Ingram,player_rebounds,Over,Watchlist,4.5,5.0,4.5,0.5,-0.5
+2026-11-30,De'Anthony Melton,player_points,Under,Diff 3,12.5,12.5,12.5,-0.0,-0.0
+2026-11-30,De'Anthony Melton,player_points_rebounds_assists,Under,Diff 3,19.5,19.5,19.5,-0.0,-0.0
 2026-11-30,Devin Booker,player_threes,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Donovan Clingan,player_points,Over,Watchlist,10.5,11.5,11.5,1.0,0.0
 2026-11-30,Dylan Harper,player_points,Over,Watchlist,13.5,14.5,13.5,1.0,-1.0
 2026-11-30,Franz Wagner,player_assists,Under,Diff 3,7.5,7.0,6.5,0.5,0.5
 2026-11-30,Isaiah Stewart,player_points,Over,Watchlist,8.5,8.5,8.5,0.0,0.0
+2026-11-30,Jonathan Kuminga,player_points,Under,Diff 3,16.5,16.5,15.5,-0.0,1.0
 2026-11-30,Nickeil Alexander-Walker,player_rebounds,Over,Diff 3,2.5,3.0,3.5,0.5,0.5
 2026-11-30,Pelle Larsson,player_points,Over,Watchlist,10.5,10.5,10.5,0.0,0.0
+2026-11-30,Rui Hachimura,player_threes,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Terrence Shannon Jr.,player_points,Under,Diff 3,16.5,16.5,16.5,-0.0,-0.0
 2026-11-30,Tristan da Silva,player_points,Over,Diff 3,10.5,10.5,10.5,0.0,0.0
+2026-11-30,Brook Lopez,player_points,Over,Watchlist,10.5,10.5,10.5,0.0,0.0
 2026-11-30,Cedric Coward,player_points_rebounds_assists,Under,Diff 3,28.5,27.5,27.0,1.0,0.5
+2026-11-30,Darius Garland,player_points,Over,Watchlist,18.5,18.5,18.5,0.0,0.0
 2026-11-30,Donovan Mitchell,player_assists,Over,Watchlist,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Dylan Harper,player_points_rebounds_assists,Over,Watchlist,22.5,22.5,21.5,0.0,-1.0
 2026-11-30,Hugo Gonzalez,player_rebounds,Under,Diff 3,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Jakob Poeltl,player_rebounds,Under,Diff 3,8.5,8.5,8.5,-0.0,-0.0
 2026-11-30,Jordan Goodwin,player_points,Over,Watchlist,7.5,7.5,7.5,0.0,0.0
+2026-11-30,Keegan Murray,player_threes,Under,Diff 3,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Matisse Thybulle,player_points,Over,Watchlist,5.5,5.5,5.5,0.0,0.0
 2026-11-30,OG Anunoby,player_assists,Over,Void,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Ziaire Williams,player_assists,Over,Pass,0.5,0.5,0.5,0.0,0.0
@@ -23985,13 +24013,19 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Christian Braun,player_points,Over,Watchlist,11.5,11.5,11.5,0.0,0.0
 2026-11-30,Christian Braun,player_points_rebounds_assists,Over,Watchlist,18.5,19.0,19.0,0.5,0.0
 2026-11-30,Davion Mitchell,player_points_rebounds_assists,Over,Watchlist,25.5,26.5,26.0,1.0,-0.5
+2026-11-30,De'Anthony Melton,player_threes,Under,Watchlist,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Giannis Antetokounmpo,player_rebounds,Over,Watchlist,12.5,12.5,12.5,0.0,0.0
+2026-11-30,Jaden McDaniels,player_rebounds,Over,Watchlist,5.5,5.5,5.5,0.0,0.0
 2026-11-30,James Harden,player_threes,Over,Watchlist,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Kevin Huerter,player_rebounds,Under,Watchlist,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Kevin Huerter,player_threes,Under,Watchlist,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Klay Thompson,player_threes,Over,Watchlist,3.5,3.5,3.5,0.0,0.0
+2026-11-30,Terrence Shannon Jr.,player_rebounds,Under,Watchlist,3.5,3.5,3.5,-0.0,-0.0
+2026-11-30,Zach LaVine,player_threes,Over,Pass,1.5,2.0,1.5,0.5,-0.5
 2026-11-30,Ausar Thompson,player_rebounds,Under,Watchlist,8.5,7.5,7.5,1.0,-0.0
+2026-11-30,Ayo Dosunmu,player_points_rebounds_assists,Under,Watchlist,30.5,29.5,29.5,1.0,-0.0
 2026-11-30,Cam Spencer,player_points_rebounds_assists,Over,Watchlist,19.5,19.5,19.5,0.0,0.0
+2026-11-30,Charles Bassey,player_points,Under,Watchlist,10.5,10.5,10.5,-0.0,-0.0
 2026-11-30,Christian Braun,player_assists,Over,Watchlist,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Deni Avdija,player_points_rebounds_assists,Over,Watchlist,38.5,39.5,38.5,1.0,-1.0
 2026-11-30,Dylan Harper,player_threes,Over,Watchlist,0.5,0.5,0.5,0.0,0.0
@@ -24005,52 +24039,69 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Keldon Johnson,player_rebounds,Over,Watchlist,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Klay Thompson,player_points,Over,Watchlist,12.5,12.5,12.5,0.0,0.0
 2026-11-30,Luka Doncic,player_points_rebounds_assists,Over,Watchlist,46.5,47.5,47.5,1.0,0.0
+2026-11-30,Max Strus,player_assists,Over,Watchlist,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Mikal Bridges,player_threes,Under,Watchlist,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Nickeil Alexander-Walker,player_points_rebounds_assists,Over,Watchlist,24.5,25.5,26.5,1.0,1.0
 2026-11-30,Paul George,player_points_rebounds_assists,Over,Watchlist,24.5,25.5,25.5,1.0,0.0
 2026-11-30,Pelle Larsson,player_points_rebounds_assists,Over,Watchlist,16.5,16.5,16.5,0.0,0.0
 2026-11-30,Stephon Castle,player_assists,Over,Watchlist,5.5,6.0,6.5,0.5,0.5
 2026-11-30,Stephon Castle,player_points_rebounds_assists,Over,Watchlist,26.5,26.5,26.5,0.0,0.0
+2026-11-30,Terrence Shannon Jr.,player_threes,Under,Watchlist,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Trey Murphy III,player_points,Over,Watchlist,15.5,15.5,17.5,0.0,2.0
 2026-11-30,Trey Murphy III,player_threes,Over,Pass,1.5,2.5,2.5,1.0,0.0
 2026-11-30,Tyrese Proctor,player_points,Over,Watchlist,6.5,7.5,7.5,1.0,0.0
 2026-11-30,Victor Wembanyama,player_threes,Under,Watchlist,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Austin Reaves,player_points,Over,Watchlist,21.5,21.5,21.5,0.0,0.0
 2026-11-30,Bam Adebayo,player_points,Over,Watchlist,18.5,18.5,18.5,0.0,0.0
+2026-11-30,Brandin Podziemski,player_points_rebounds_assists,Under,Watchlist,25.5,25.5,25.5,-0.0,-0.0
 2026-11-30,Cedric Coward,player_threes,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Daniss Jenkins,player_rebounds,Under,Watchlist,4.5,3.5,3.5,1.0,-0.0
 2026-11-30,De'Aaron Fox,player_threes,Under,Pass,1.5,1.5,1.0,-0.0,0.5
 2026-11-30,Deni Avdija,player_points,Over,Watchlist,25.5,25.5,25.5,0.0,0.0
 2026-11-30,Desmond Bane,player_points_rebounds_assists,Under,Watchlist,25.5,24.5,24.0,1.0,0.5
+2026-11-30,Draymond Green,player_points,Under,Watchlist,5.5,5.5,5.5,-0.0,-0.0
 2026-11-30,Franz Wagner,player_rebounds,Under,Watchlist,7.5,6.5,6.5,1.0,-0.0
 2026-11-30,Jalen Johnson,player_assists,Over,Watchlist,5.5,5.5,5.5,0.0,0.0
 2026-11-30,Jalen Johnson,player_threes,Under,Watchlist,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Jaylen Wells,player_rebounds,Under,Watchlist,3.5,3.5,2.5,-0.0,1.0
 2026-11-30,Jeremiah Fears,player_assists,Over,Watchlist,4.5,4.5,5.5,0.0,1.0
 2026-11-30,Jeremiah Fears,player_threes,Under,Watchlist,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,Jonathan Kuminga,player_rebounds,Under,Watchlist,6.5,5.5,6.5,1.0,-1.0
+2026-11-30,Max Strus,player_points_rebounds_assists,Over,Watchlist,13.5,13.5,13.5,0.0,0.0
+2026-11-30,Max Strus,player_threes,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Paul George,player_rebounds,Over,Watchlist,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Paul Reed Jr,player_rebounds,Under,Watchlist,7.5,6.5,6.5,1.0,-0.0
+2026-11-30,Rui Hachimura,player_points,Over,Watchlist,13.5,13.5,13.5,0.0,0.0
 2026-11-30,Saddiq Bey,player_threes,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Sam Merrill,player_threes,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Scottie Barnes,player_rebounds,Under,Watchlist,7.5,6.5,6.5,1.0,-0.0
 2026-11-30,Stephon Castle,player_points,Over,Watchlist,15.5,15.5,15.5,0.0,0.0
 2026-11-30,Walker Kessler,player_assists,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Wendell Carter Jr,player_rebounds,Under,Watchlist,8.5,8.5,8.5,-0.0,-0.0
+2026-11-30,Zach LaVine,player_points,Over,Watchlist,16.5,16.5,16.5,0.0,0.0
 2026-11-30,Aaron Wiggins,player_assists,Over,Watchlist,1.5,1.5,2.0,0.0,0.5
 2026-11-30,Aaron Wiggins,player_rebounds,Over,Watchlist,2.5,2.5,2.5,0.0,0.0
+2026-11-30,Bones Hyland,player_threes,Under,Watchlist,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,De'Anthony Melton,player_assists,Under,Watchlist,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Ja'Kobe Walter,player_points,Under,Watchlist,13.5,13.5,12.5,-0.0,1.0
 2026-11-30,Ja'Kobe Walter,player_points_rebounds_assists,Under,Watchlist,19.5,19.5,18.5,-0.0,1.0
 2026-11-30,Jake LaRavia,player_points_rebounds_assists,Over,Watchlist,11.5,11.5,12.5,0.0,1.0
 2026-11-30,Jamal Murray,player_threes,Over,Watchlist,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Jayson Tatum,player_threes,Under,Pass,3.5,2.5,2.5,1.0,-0.0
+2026-11-30,Jonathan Kuminga,player_points_rebounds_assists,Under,Watchlist,24.5,24.5,24.5,-0.0,-0.0
+2026-11-30,Keegan Murray,player_points,Under,Watchlist,13.5,13.5,14.5,-0.0,-1.0
 2026-11-30,Kris Murray,player_threes,Under,Watchlist,0.5,0.5,0.5,-0.0,-0.0
 2026-11-30,Mikal Bridges,player_points,Under,Watchlist,11.5,11.5,10.5,-0.0,1.0
 2026-11-30,Mikal Bridges,player_points_rebounds_assists,Under,Watchlist,17.5,17.5,17.0,-0.0,0.5
 2026-11-30,Miles Bridges,player_assists,Over,Watchlist,2.5,2.5,2.5,0.0,0.0
+2026-11-30,Rui Hachimura,player_rebounds,Over,Watchlist,5.5,5.5,5.5,0.0,0.0
 2026-11-30,Sam Hauser,player_points,Over,Watchlist,6.5,6.5,6.5,0.0,0.0
 2026-11-30,Scoot Henderson,player_points,Under,Watchlist,14.5,14.5,12.5,-0.0,2.0
 2026-11-30,Taylor Hendricks,player_threes,Over,Watchlist,0.5,0.5,0.5,0.0,0.0
+2026-11-30,Terrence Shannon Jr.,player_assists,Under,Watchlist,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Trey Murphy III,player_assists,Over,Watchlist,2.5,2.5,2.5,0.0,0.0
+2026-11-30,Will Richard,player_rebounds,Over,Pass,1.5,2.5,2.5,1.0,0.0
+2026-11-30,Zach LaVine,player_points_rebounds_assists,Over,Watchlist,21.5,22.0,22.5,0.5,0.5
 2026-11-30,Aaron Gordon,player_rebounds,Over,Watchlist,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Bam Adebayo,player_points_rebounds_assists,Over,Watchlist,30.5,31.5,31.5,1.0,0.0
 2026-11-30,De'Aaron Fox,player_points_rebounds_assists,Under,Watchlist,21.5,20.5,20.5,1.0,-0.0
@@ -24070,17 +24121,21 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Sidy Cissoko,player_assists,Over,Watchlist,1.5,2.0,1.5,0.5,-0.5
 2026-11-30,Sidy Cissoko,player_rebounds,Over,Watchlist,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Stephon Castle,player_rebounds,Over,Watchlist,4.5,4.5,4.5,0.0,0.0
+2026-11-30,Will Richard,player_threes,Over,Pass,0.5,0.5,0.5,0.0,0.0
+2026-11-30,Yaxel Lendeborg,player_points,Under,Watchlist,20.5,19.5,19.5,1.0,-0.0
 2026-11-30,Yves Missi,player_points,Under,Watchlist,6.5,6.5,7.5,-0.0,-1.0
 2026-11-30,Ace Bailey,player_threes,Under,Watchlist,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Ace Bailey,player_assists,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Andrew Wiggins,player_assists,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Bobby Portis,player_rebounds,Over,Watchlist,4.5,4.5,4.5,0.0,0.0
+2026-11-30,Brandon Ingram,player_threes,Under,Watchlist,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Collin Gillespie,player_rebounds,Under,Watchlist,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Davion Mitchell,player_assists,Over,Watchlist,8.5,8.5,8.5,0.0,0.0
 2026-11-30,De'Aaron Fox,player_points,Under,Watchlist,12.5,12.5,12.5,-0.0,-0.0
 2026-11-30,Desmond Bane,player_points,Under,Watchlist,18.5,17.5,17.5,1.0,-0.0
 2026-11-30,Donovan Clingan,player_points_rebounds_assists,Over,Watchlist,25.5,25.5,26.5,0.0,1.0
 2026-11-30,Hugo Gonzalez,player_points,Under,Watchlist,4.5,4.5,4.5,-0.0,-0.0
+2026-11-30,Jaden McDaniels,player_points,Under,Watchlist,20.5,20.5,19.5,-0.0,1.0
 2026-11-30,Jalen Green,player_threes,Under,Watchlist,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Jalen Johnson,player_points,Under,Watchlist,19.5,19.5,19.5,-0.0,-0.0
 2026-11-30,Jalen Johnson,player_rebounds,Over,Watchlist,8.5,9.5,9.5,1.0,0.0
@@ -24101,16 +24156,21 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Sam Merrill,player_rebounds,Over,Watchlist,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Trey Murphy III,player_rebounds,Over,Watchlist,4.5,4.5,5.5,0.0,1.0
 2026-11-30,Walker Kessler,player_rebounds,Over,Watchlist,10.5,10.5,10.5,0.0,0.0
+2026-11-30,Yaxel Lendeborg,player_assists,Under,Watchlist,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Aaron Gordon,player_assists,Under,Watchlist,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Aaron Gordon,player_points_rebounds_assists,Under,Watchlist,19.5,19.5,19.0,-0.0,0.5
 2026-11-30,Aaron Wiggins,player_points_rebounds_assists,Over,Watchlist,16.5,16.5,16.5,0.0,0.0
 2026-11-30,Andrew Wiggins,player_points_rebounds_assists,Over,Watchlist,13.5,13.5,13.5,0.0,0.0
+2026-11-30,Brandon Ingram,player_points,Under,Watchlist,19.5,19.5,19.5,-0.0,-0.0
+2026-11-30,Brandon Ingram,player_points_rebounds_assists,Under,Watchlist,28.5,28.5,27.5,-0.0,1.0
 2026-11-30,Cedric Coward,player_points_rebounds_assists,Over,Watchlist,26.5,27.5,27.0,1.0,-0.5
+2026-11-30,Darius Acuff Jr.,player_points,Under,Watchlist,24.5,24.5,24.5,-0.0,-0.0
 2026-11-30,Darryn Peterson,player_rebounds,Over,Watchlist,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Desmond Bane,player_assists,Under,Watchlist,3.5,3.0,3.5,0.5,-0.5
 2026-11-30,Desmond Bane,player_rebounds,Under,Watchlist,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Donovan Clingan,player_rebounds,Over,Watchlist,11.5,11.5,11.5,0.0,0.0
 2026-11-30,Donovan Clingan,player_rebounds,Under,Watchlist,12.5,11.5,11.5,1.0,-0.0
+2026-11-30,Jaden McDaniels,player_points_rebounds_assists,Under,Watchlist,30.5,29.5,29.5,1.0,-0.0
 2026-11-30,Jake LaRavia,player_points,Over,Watchlist,6.5,6.5,6.5,0.0,0.0
 2026-11-30,Jalen Suggs,player_threes,Under,Watchlist,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Javonte Green,player_points,Under,Watchlist,8.5,8.5,8.5,-0.0,-0.0
@@ -24119,19 +24179,26 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Jordan Goodwin,player_rebounds,Over,Watchlist,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Jordan Goodwin,player_threes,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Jordan Poole,player_threes,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Max Strus,player_points,Over,Watchlist,7.5,7.5,7.5,0.0,0.0
+2026-11-30,Max Strus,player_rebounds,Over,Watchlist,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Nikola Jokic,player_assists,Over,Watchlist,8.5,9.5,8.5,1.0,-1.0
 2026-11-30,OG Anunoby,player_threes,Over,Void,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Paul George,player_points,Over,Watchlist,16.5,16.5,16.5,0.0,0.0
+2026-11-30,Rudy Gobert,player_points,Under,Watchlist,9.5,9.5,9.5,-0.0,-0.0
 2026-11-30,Ace Bailey,player_points,Over,Watchlist,13.5,13.5,13.5,0.0,0.0
 2026-11-30,Ace Bailey,player_rebounds,Over,Watchlist,5.5,5.5,5.5,0.0,0.0
 2026-11-30,Ausar Thompson,player_points,Under,Watchlist,11.5,11.5,10.5,-0.0,1.0
+2026-11-30,Ayo Dosunmu,player_rebounds,Under,Watchlist,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,Bam Adebayo,player_rebounds,Under,Watchlist,9.5,9.0,9.5,0.5,-0.5
 2026-11-30,Cam Spencer,player_points,Over,Watchlist,11.5,11.5,11.5,0.0,0.0
 2026-11-30,Christian Braun,player_rebounds,Over,Watchlist,4.5,4.5,4.5,0.0,0.0
+2026-11-30,Darius Garland,player_assists,Over,Watchlist,6.5,6.5,6.5,0.0,0.0
 2026-11-30,Darryn Peterson,player_assists,Under,Watchlist,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,Deni Avdija,player_rebounds,Over,Watchlist,6.5,6.5,6.5,0.0,0.0
+2026-11-30,Derrick Jones,player_rebounds,Over,Watchlist,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Derrick White,player_rebounds,Under,Watchlist,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Desmond Bane,player_threes,Over,Watchlist,2.5,2.5,2.5,0.0,0.0
+2026-11-30,Domantas Sabonis,player_points_rebounds_assists,Over,Watchlist,31.5,31.5,31.5,0.0,0.0
 2026-11-30,Isaiah Stewart,player_rebounds,Under,Watchlist,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Jalen Green,player_assists,Under,Watchlist,3.5,2.5,2.5,1.0,-0.0
 2026-11-30,Jamal Murray,player_points,Over,Watchlist,23.5,23.5,23.5,0.0,0.0
@@ -24141,6 +24208,7 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Julian Champagnie,player_points,Over,Watchlist,8.5,9.5,9.5,1.0,0.0
 2026-11-30,Julian Champagnie,player_points_rebounds_assists,Under,Watchlist,16.5,15.5,16.5,1.0,-1.0
 2026-11-30,Karl-Anthony Towns,player_assists,Over,Watchlist,3.5,3.5,4.5,0.0,1.0
+2026-11-30,Keaton Wagler,player_threes,Under,Pass,1.5,1.0,1.0,0.5,-0.0
 2026-11-30,Miles Bridges,player_points_rebounds_assists,Over,Watchlist,21.5,22.5,22.5,1.0,0.0
 2026-11-30,Neemias Queta,player_assists,Over,Watchlist,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Neemias Queta,player_threes,Under,Pass,0.5,0.5,0.5,-0.0,-0.0
@@ -24150,28 +24218,37 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Pelle Larsson,player_rebounds,Under,Watchlist,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Saddiq Bey,player_rebounds,Over,Watchlist,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Victor Wembanyama,player_points_rebounds_assists,Over,Watchlist,41.5,42.5,41.5,1.0,-1.0
+2026-11-30,Yaxel Lendeborg,player_threes,Under,Watchlist,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Yves Missi,player_points_rebounds_assists,Under,Watchlist,16.5,16.0,16.5,0.5,-0.5
+2026-11-30,Brandin Podziemski,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Cameron Johnson,player_assists,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Collin Gillespie,player_assists,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Collin Gillespie,player_points,Over,Pass,10.5,10.5,10.5,0.0,0.0
 2026-11-30,Collin Gillespie,player_points_rebounds_assists,Over,Pass,16.5,17.5,17.5,1.0,0.0
+2026-11-30,Darius Acuff Jr.,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Darryn Peterson,player_points,Under,Pass,17.5,17.5,17.5,-0.0,-0.0
 2026-11-30,Darryn Peterson,player_points_rebounds_assists,Under,Pass,26.5,26.5,26.0,-0.0,0.5
 2026-11-30,Darryn Peterson,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,De'Aaron Fox,player_assists,Over,Pass,4.5,5.0,5.5,0.5,0.5
+2026-11-30,De'Andre Hunter,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Derrick White,player_points,Under,Pass,12.5,12.5,12.5,-0.0,-0.0
 2026-11-30,Derrick White,player_points_rebounds_assists,Under,Pass,20.5,20.5,20.0,-0.0,0.5
 2026-11-30,Devin Vassell,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Dillon Brooks,player_points_rebounds_assists,Over,Pass,21.5,21.5,21.5,0.0,0.0
 2026-11-30,Dillon Brooks,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Draymond Green,player_points_rebounds_assists,Under,Pass,16.5,15.5,15.5,1.0,-0.0
 2026-11-30,Dylan Harper,player_rebounds,Over,Pass,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Dyson Daniels,player_rebounds,Over,Pass,7.5,7.5,7.5,0.0,0.0
 2026-11-30,Immanuel Quickley,player_assists,Under,Pass,7.5,7.5,7.5,-0.0,-0.0
+2026-11-30,Jaden McDaniels,player_assists,Over,Pass,3.5,3.5,3.5,0.0,0.0
+2026-11-30,Jaden McDaniels,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Jalen Green,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Javonte Green,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Jaylen Wells,player_points_rebounds_assists,Over,Pass,15.5,15.5,15.5,0.0,0.0
+2026-11-30,Jonathan Kuminga,player_assists,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Julian Champagnie,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Karl-Anthony Towns,player_points_rebounds_assists,Over,Pass,37.5,37.5,38.5,0.0,1.0
+2026-11-30,Keegan Murray,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,Keldon Johnson,player_points,Over,Pass,7.5,7.5,7.5,0.0,0.0
 2026-11-30,Keyonte George,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Kingston Flemings,player_points_rebounds_assists,Under,Pass,15.5,14.5,15.5,1.0,-1.0
@@ -24180,13 +24257,19 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Peyton Watson,player_rebounds,Over,Pass,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Scottie Barnes,player_threes,Over,Pass,0.5,0.5,0.5,0.0,0.0
 2026-11-30,Toumani Camara,player_assists,Over,Pass,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Trey Lyles,player_points,Over,Pass,7.5,7.5,7.5,0.0,0.0
 2026-11-30,Ty Jerome,player_points,Over,Pass,21.5,22.0,21.5,0.5,-0.5
 2026-11-30,Ty Jerome,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
+2026-11-30,Yaxel Lendeborg,player_points_rebounds_assists,Under,Pass,31.5,30.0,30.5,1.5,-0.5
 2026-11-30,Austin Reaves,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Austin Reaves,player_threes,Under,Pass,2.5,1.5,2.0,1.0,-0.5
+2026-11-30,Ayo Dosunmu,player_points,Over,Pass,19.5,20.0,19.5,0.5,-0.5
 2026-11-30,Bobby Portis,player_points,Over,Pass,7.5,7.5,7.5,0.0,0.0
+2026-11-30,Brandin Podziemski,player_rebounds,Under,Pass,5.5,5.5,5.5,-0.0,-0.0
+2026-11-30,Brook Lopez,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Cedric Coward,player_rebounds,Under,Pass,7.5,7.5,7.5,-0.0,-0.0
 2026-11-30,Daniss Jenkins,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Darius Garland,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Davion Mitchell,player_rebounds,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Desmond Bane,player_assists,Over,Pass,2.5,3.0,3.5,0.5,0.5
 2026-11-30,Devin Booker,player_points,Under,Pass,27.5,27.5,26.5,-0.0,1.0
@@ -24217,11 +24300,14 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Walker Kessler,player_points_rebounds_assists,Over,Pass,25.5,25.5,25.5,0.0,0.0
 2026-11-30,Yves Missi,player_rebounds,Under,Pass,8.5,7.5,8.5,1.0,-1.0
 2026-11-30,Aaron Wiggins,player_rebounds,Under,Pass,3.5,2.5,2.5,1.0,-0.0
+2026-11-30,Brandon Ingram,player_assists,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Cedric Coward,player_assists,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Daniss Jenkins,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Daniss Jenkins,player_threes,Under,Pass,2.5,1.5,1.5,1.0,-0.0
+2026-11-30,Darius Acuff Jr.,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,De'Aaron Fox,player_assists,Under,Pass,5.5,5.0,5.5,0.5,-0.5
 2026-11-30,De'Aaron Fox,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
+2026-11-30,De'Andre Hunter,player_rebounds,Over,Pass,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Deni Avdija,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Derrick White,player_assists,Over,Pass,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Immanuel Quickley,player_points_rebounds_assists,Under,Pass,29.5,29.0,28.5,0.5,0.5
@@ -24249,15 +24335,22 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Victor Wembanyama,player_rebounds,Over,Pass,11.5,11.5,11.5,0.0,0.0
 2026-11-30,Wendell Carter Jr,player_threes,Over,Pass,0.5,0.5,0.5,0.0,0.0
 2026-11-30,Yves Missi,player_rebounds,Over,Pass,7.5,7.5,8.5,0.0,1.0
+2026-11-30,Zach LaVine,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Ace Bailey,player_points_rebounds_assists,Over,Pass,20.5,20.5,21.5,0.0,1.0
 2026-11-30,Anthony Black,player_points_rebounds_assists,Over,Pass,21.5,21.5,19.5,0.0,-2.0
 2026-11-30,Anthony Black,player_rebounds,Over,Pass,4.5,4.5,3.5,0.0,-1.0
+2026-11-30,Ayo Dosunmu,player_points,Under,Pass,20.5,20.0,19.5,0.5,0.5
 2026-11-30,Bam Adebayo,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Bobby Portis,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,Brandin Podziemski,player_assists,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
+2026-11-30,Brandin Podziemski,player_points,Under,Pass,16.5,15.5,15.5,1.0,-0.0
+2026-11-30,Brandon Ingram,player_rebounds,Under,Pass,5.5,5.0,4.5,0.5,0.5
 2026-11-30,Brice Sensabaugh,player_points,Over,Pass,11.5,11.5,12.5,0.0,1.0
 2026-11-30,Cameron Johnson,player_points,Over,Pass,12.5,12.5,12.5,0.0,0.0
 2026-11-30,Cameron Johnson,player_points_rebounds_assists,Over,Pass,19.5,19.5,18.5,0.0,-1.0
 2026-11-30,Christian Braun,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Darius Acuff Jr.,player_assists,Over,Pass,6.5,6.5,6.5,0.0,0.0
+2026-11-30,De'Anthony Melton,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,DeMar DeRozan,player_rebounds,Over,Pass,1.5,1.5,2.0,0.0,0.5
 2026-11-30,Derrick White,player_points_rebounds_assists,Over,Pass,19.5,20.5,20.0,1.0,-0.5
 2026-11-30,Devin Booker,player_points_rebounds_assists,Under,Pass,35.5,35.5,35.5,-0.0,-0.0
@@ -24266,6 +24359,7 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Devin Vassell,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Donovan Mitchell,player_points,Over,Pass,25.5,25.5,25.5,0.0,0.0
 2026-11-30,Donovan Mitchell,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,Draymond Green,player_threes,Under,Pass,0.5,0.5,0.5,-0.0,-0.0
 2026-11-30,Giannis Antetokounmpo,player_points_rebounds_assists,Over,Pass,47.5,48.5,47.5,1.0,-1.0
 2026-11-30,Immanuel Quickley,player_points,Under,Pass,18.5,18.5,18.5,-0.0,-0.0
 2026-11-30,Jalen Johnson,player_points_rebounds_assists,Under,Pass,35.5,34.5,34.5,1.0,-0.0
@@ -24276,11 +24370,14 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Jaylon Tyson,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Jeremiah Fears,player_assists,Under,Pass,5.5,4.5,5.5,1.0,-1.0
 2026-11-30,Jeremiah Fears,player_points,Over,Pass,15.5,15.5,18.5,0.0,3.0
+2026-11-30,Jonathan Kuminga,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Matisse Thybulle,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Miles Bridges,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Nickeil Alexander-Walker,player_threes,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Peyton Watson,player_points,Over,Pass,11.5,11.5,11.5,0.0,0.0
 2026-11-30,Quentin Grimes,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Rudy Gobert,player_assists,Under,Pass,2.5,2.0,2.0,0.5,-0.0
+2026-11-30,Rudy Gobert,player_points_rebounds_assists,Under,Pass,22.5,22.5,22.5,-0.0,-0.0
 2026-11-30,Ryan Conwell,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Ryan Conwell,player_points,Over,Pass,8.5,8.5,8.5,0.0,0.0
 2026-11-30,Sam Merrill,player_points,Under,Pass,9.5,8.5,7.5,1.0,1.0
@@ -24292,11 +24389,19 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Trey Murphy III,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Anthony Black,player_points,Over,Pass,12.5,12.5,12.5,0.0,0.0
 2026-11-30,Austin Reaves,player_assists,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
+2026-11-30,Brandin Podziemski,player_points,Over,Pass,15.5,15.5,15.5,0.0,0.0
+2026-11-30,Brook Lopez,player_rebounds,Over,Pass,4.5,4.5,4.5,0.0,0.0
+2026-11-30,Brook Lopez,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Cam Spencer,player_rebounds,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Cam Spencer,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,De'Andre Hunter,player_points,Over,Pass,14.5,14.5,14.5,0.0,0.0
+2026-11-30,De'Anthony Melton,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Devin Booker,player_assists,Over,Pass,5.5,5.5,5.5,0.0,0.0
 2026-11-30,Dillon Brooks,player_points,Under,Pass,15.5,15.5,15.5,-0.0,-0.0
+2026-11-30,Domantas Sabonis,player_assists,Over,Pass,4.5,4.5,5.0,0.0,0.5
+2026-11-30,Domantas Sabonis,player_points,Over,Pass,14.5,14.5,14.5,0.0,0.0
 2026-11-30,Donovan Mitchell,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
+2026-11-30,Draymond Green,player_rebounds,Over,Pass,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Dyson Daniels,player_assists,Under,Pass,5.5,5.5,5.5,-0.0,-0.0
 2026-11-30,Giannis Antetokounmpo,player_assists,Under,Pass,5.5,5.5,5.5,-0.0,-0.0
 2026-11-30,Immanuel Quickley,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
@@ -24313,6 +24418,7 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Jordan Goodwin,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Julian Champagnie,player_assists,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Karl-Anthony Towns,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Keaton Wagler,player_assists,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Kingston Flemings,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Luguentz Dort,player_points,Under,Pass,8.5,8.5,8.5,-0.0,-0.0
 2026-11-30,Luka Doncic,player_assists,Under,Pass,7.5,7.5,7.5,-0.0,-0.0
@@ -24324,6 +24430,7 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Payton Pritchard,player_points,Over,Pass,12.5,12.5,12.5,0.0,0.0
 2026-11-30,Payton Pritchard,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Pelle Larsson,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Rudy Gobert,player_assists,Over,Pass,1.5,2.0,2.0,0.5,0.0
 2026-11-30,Scottie Barnes,player_points_rebounds_assists,Over,Pass,38.5,38.5,37.5,0.0,-1.0
 2026-11-30,Spencer Jones,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Stephon Castle,player_rebounds,Under,Pass,5.5,4.5,4.5,1.0,-0.0
@@ -24331,11 +24438,15 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Ty Jerome,player_points_rebounds_assists,Under,Pass,31.5,30.5,30.0,1.0,0.5
 2026-11-30,Ty Jerome,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Victor Wembanyama,player_rebounds,Under,Pass,12.5,11.5,11.5,1.0,-0.0
+2026-11-30,Zach LaVine,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Austin Reaves,player_points,Under,Pass,22.5,21.5,21.5,1.0,-0.0
 2026-11-30,Bam Adebayo,player_assists,Over,Pass,3.5,3.5,3.5,0.0,0.0
+2026-11-30,Brandin Podziemski,player_assists,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Brice Sensabaugh,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Cam Spencer,player_assists,Under,Pass,5.5,5.5,5.5,-0.0,-0.0
 2026-11-30,Cameron Johnson,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
+2026-11-30,Darius Acuff Jr.,player_points_rebounds_assists,Under,Pass,34.5,33.5,35.0,1.0,-1.5
+2026-11-30,Darius Acuff Jr.,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Darryn Peterson,player_points_rebounds_assists,Over,Pass,25.5,26.5,26.0,1.0,-0.5
 2026-11-30,De'Aaron Fox,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Derrick White,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
@@ -24343,6 +24454,7 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Franz Wagner,player_rebounds,Over,Pass,6.5,6.5,6.5,0.0,0.0
 2026-11-30,Immanuel Quickley,player_assists,Over,Pass,6.5,7.5,7.5,1.0,0.0
 2026-11-30,Isaiah Joe,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
+2026-11-30,Jaden McDaniels,player_rebounds,Under,Pass,6.5,5.5,5.5,1.0,-0.0
 2026-11-30,Jalen Brunson,player_points_rebounds_assists,Under,Pass,35.5,35.5,35.5,-0.0,-0.0
 2026-11-30,Jalen Brunson,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Jalen Green,player_points_rebounds_assists,Over,Pass,20.5,21.5,21.5,1.0,0.0
@@ -24376,7 +24488,12 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,DeMar DeRozan,player_points,Under,Pass,9.5,9.5,9.5,-0.0,-0.0
 2026-11-30,DeMar DeRozan,player_points_rebounds_assists,Over,Pass,13.5,13.5,13.5,0.0,0.0
 2026-11-30,DeMar DeRozan,player_points_rebounds_assists,Under,Pass,13.5,13.5,13.5,-0.0,-0.0
+2026-11-30,Domantas Sabonis,player_rebounds,Over,Pass,12.5,12.5,12.5,0.0,0.0
+2026-11-30,Domantas Sabonis,player_rebounds,Under,Pass,12.5,12.5,12.5,-0.0,-0.0
+2026-11-30,Draymond Green,player_threes,Over,Pass,0.5,0.5,0.5,0.0,0.0
 2026-11-30,Immanuel Quickley,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
+2026-11-30,Jaden McDaniels,player_points,Over,Pass,19.5,20.5,19.5,1.0,-1.0
+2026-11-30,Jaden McDaniels,player_points_rebounds_assists,Over,Pass,29.5,29.5,29.5,0.0,0.0
 2026-11-30,Jakob Poeltl,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Jalen Brunson,player_points_rebounds_assists,Over,Pass,34.5,35.5,35.5,1.0,0.0
 2026-11-30,James Harden,player_points,Over,Pass,20.5,20.5,20.5,0.0,0.0
@@ -24390,10 +24507,12 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Scottie Barnes,player_assists,Over,Pass,5.5,5.5,5.5,0.0,0.0
 2026-11-30,Taylor Hendricks,player_points,Over,Pass,8.5,8.5,7.5,0.0,-1.0
 2026-11-30,Taylor Hendricks,player_points,Under,Pass,8.5,8.5,7.5,-0.0,1.0
+2026-11-30,Trey Lyles,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,Wendell Carter Jr,player_points,Over,Pass,10.5,10.5,10.5,0.0,0.0
 2026-11-30,Aaron Gordon,player_points,Over,Pass,11.5,11.5,11.5,0.0,0.0
 2026-11-30,Anthony Black,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Cameron Johnson,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
+2026-11-30,Darius Garland,player_rebounds,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Desmond Bane,player_points,Over,Pass,17.5,17.5,17.5,0.0,0.0
 2026-11-30,Isaiah Joe,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Jake LaRavia,player_points,Under,Pass,6.5,6.5,6.5,-0.0,-0.0
@@ -24412,11 +24531,16 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Pelle Larsson,player_assists,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Pelle Larsson,player_points_rebounds_assists,Under,Pass,17.5,16.5,16.5,1.0,-0.0
 2026-11-30,Pelle Larsson,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,Rudy Gobert,player_rebounds,Under,Pass,10.5,10.5,10.5,-0.0,-0.0
 2026-11-30,Toumani Camara,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,Trey Lyles,player_points,Under,Pass,7.5,7.5,7.5,-0.0,-0.0
 2026-11-30,Ty Jerome,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Victor Wembanyama,player_points,Under,Pass,27.5,27.5,26.5,-0.0,1.0
 2026-11-30,Walker Kessler,player_points,Under,Pass,13.5,13.5,13.5,-0.0,-0.0
+2026-11-30,Will Richard,player_points,Over,Pass,6.5,6.5,6.5,0.0,0.0
+2026-11-30,Will Richard,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Collin Gillespie,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,Darius Acuff Jr.,player_points_rebounds_assists,Over,Pass,33.5,33.5,35.0,0.0,1.5
 2026-11-30,Darryn Peterson,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Deni Avdija,player_points_rebounds_assists,Under,Pass,39.5,39.5,38.5,-0.0,1.0
 2026-11-30,Derrick White,player_assists,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
@@ -24485,6 +24609,9 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Ty Jerome,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Yves Missi,player_points_rebounds_assists,Over,Pass,15.5,16.0,16.5,0.5,0.5
 2026-11-30,Anthony Black,player_assists,Over,Pass,4.5,4.5,3.5,0.0,-1.0
+2026-11-30,Brandin Podziemski,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,Brandon Ingram,player_points,Over,Pass,19.5,19.5,19.5,0.0,0.0
+2026-11-30,Brandon Ingram,player_points_rebounds_assists,Over,Pass,28.5,28.5,27.5,0.0,-1.0
 2026-11-30,Brice Sensabaugh,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Cedric Coward,player_points,Over,Pass,16.5,16.5,16.5,0.0,0.0
 2026-11-30,De'Aaron Fox,player_threes,Over,Pass,0.5,1.5,1.0,1.0,-0.5
@@ -24498,9 +24625,11 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Dylan Harper,player_assists,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Ja'Kobe Walter,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Jakob Poeltl,player_rebounds,Over,Pass,8.5,8.5,8.5,0.0,0.0
+2026-11-30,Keegan Murray,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Kevin Huerter,player_points,Over,Pass,11.5,12.5,12.5,1.0,0.0
 2026-11-30,Keyonte George,player_points,Over,Pass,20.5,21.5,21.5,1.0,0.0
 2026-11-30,Kingston Flemings,player_assists,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
+2026-11-30,Max Strus,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Miles Bridges,player_rebounds,Under,Pass,6.5,6.5,6.5,-0.0,-0.0
 2026-11-30,Neemias Queta,player_rebounds,Over,Pass,8.5,8.5,8.5,0.0,0.0
 2026-11-30,Onyeka Okongwu,player_rebounds,Under,Pass,7.5,7.5,7.5,-0.0,-0.0
@@ -24508,18 +24637,23 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Sidy Cissoko,player_points_rebounds_assists,Over,Pass,14.5,14.5,14.5,0.0,0.0
 2026-11-30,Stephon Castle,player_assists,Under,Pass,6.5,6.0,6.5,0.5,-0.5
 2026-11-30,Stephon Castle,player_points_rebounds_assists,Under,Pass,27.5,26.5,26.5,1.0,-0.0
+2026-11-30,Trey Lyles,player_rebounds,Over,Pass,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Victor Wembanyama,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,Zach LaVine,player_threes,Under,Pass,2.5,2.0,1.5,0.5,0.5
 2026-11-30,Ace Bailey,player_rebounds,Under,Pass,5.5,5.5,5.5,-0.0,-0.0
 2026-11-30,Ace Bailey,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Andrew Wiggins,player_points_rebounds_assists,Under,Pass,13.5,13.5,13.5,-0.0,-0.0
 2026-11-30,Ausar Thompson,player_assists,Over,Pass,5.5,5.5,5.5,0.0,0.0
 2026-11-30,Austin Reaves,player_points_rebounds_assists,Under,Pass,30.5,30.5,30.0,-0.0,0.5
+2026-11-30,Ayo Dosunmu,player_threes,Under,Pass,2.5,2.0,2.5,0.5,-0.5
 2026-11-30,Bam Adebayo,player_assists,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Bam Adebayo,player_points_rebounds_assists,Under,Pass,31.5,31.5,31.5,-0.0,-0.0
 2026-11-30,Bobby Portis,player_points,Under,Pass,7.5,7.5,7.5,-0.0,-0.0
+2026-11-30,Brandon Ingram,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Cedric Coward,player_rebounds,Over,Pass,7.5,7.5,7.5,0.0,0.0
 2026-11-30,Donovan Clingan,player_points,Under,Pass,11.5,11.5,11.5,-0.0,-0.0
 2026-11-30,Donovan Clingan,player_points_rebounds_assists,Under,Pass,25.5,25.5,26.5,-0.0,-1.0
+2026-11-30,Draymond Green,player_points_rebounds_assists,Over,Pass,15.5,15.5,15.5,0.0,0.0
 2026-11-30,Giannis Antetokounmpo,player_assists,Over,Pass,5.5,5.5,5.5,0.0,0.0
 2026-11-30,Immanuel Quickley,player_points,Over,Pass,18.5,18.5,18.5,0.0,0.0
 2026-11-30,Jalen Brunson,player_assists,Over,Pass,6.5,6.5,6.5,0.0,0.0
@@ -24549,21 +24683,31 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Anthony Black,player_points_rebounds_assists,Under,Pass,22.5,21.5,19.5,1.0,2.0
 2026-11-30,Ausar Thompson,player_points,Over,Pass,11.5,11.5,10.5,0.0,-1.0
 2026-11-30,Ausar Thompson,player_points_rebounds_assists,Over,Pass,24.5,24.5,24.0,0.0,-0.5
+2026-11-30,Darius Acuff Jr.,player_assists,Under,Pass,6.5,6.5,6.5,-0.0,-0.0
+2026-11-30,Darius Acuff Jr.,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,Darius Garland,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Deni Avdija,player_rebounds,Under,Pass,6.5,6.5,6.5,-0.0,-0.0
 2026-11-30,Derrick White,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Devin Vassell,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,Domantas Sabonis,player_assists,Under,Pass,4.5,4.5,5.0,-0.0,-0.5
+2026-11-30,Domantas Sabonis,player_points,Under,Pass,14.5,14.5,14.5,-0.0,-0.0
 2026-11-30,Donovan Mitchell,player_rebounds,Over,Pass,4.5,4.5,4.5,0.0,0.0
+2026-11-30,Draymond Green,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,Franz Wagner,player_assists,Over,Pass,6.5,7.0,6.5,0.5,-0.5
 2026-11-30,Franz Wagner,player_points_rebounds_assists,Over,Pass,37.5,38.5,36.5,1.0,-2.0
 2026-11-30,Giannis Antetokounmpo,player_points,Over,Pass,29.5,29.5,29.5,0.0,0.0
 2026-11-30,Giannis Antetokounmpo,player_threes,Over,Pass,0.5,0.5,0.5,0.0,0.0
+2026-11-30,Jaden McDaniels,player_assists,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Jamal Murray,player_points,Under,Pass,24.5,23.5,23.5,1.0,-0.0
 2026-11-30,John Collins,player_rebounds,Under,Pass,5.5,5.5,5.5,-0.0,-0.0
+2026-11-30,Jonathan Kuminga,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Keaton Wagler,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Luka Doncic,player_rebounds,Over,Pass,6.5,6.5,6.5,0.0,0.0
 2026-11-30,Nickeil Alexander-Walker,player_threes,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Peyton Watson,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,Saddiq Bey,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,Tristan da Silva,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,Will Richard,player_points,Under,Pass,6.5,6.5,6.5,-0.0,-0.0
 2026-11-30,Ace Bailey,player_points,Under,Pass,13.5,13.5,13.5,-0.0,-0.0
 2026-11-30,Anthony Black,player_assists,Under,Pass,4.5,4.5,3.5,-0.0,1.0
 2026-11-30,Anthony Black,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
@@ -24577,6 +24721,8 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Darryn Peterson,player_assists,Over,Pass,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Darryn Peterson,player_points,Over,Pass,17.5,17.5,17.5,0.0,0.0
 2026-11-30,Davion Mitchell,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,De'Andre Hunter,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
+2026-11-30,De'Anthony Melton,player_assists,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,DeMar DeRozan,player_points,Over,Pass,9.5,9.5,9.5,0.0,0.0
 2026-11-30,DeMar DeRozan,player_rebounds,Under,Pass,1.5,1.5,2.0,-0.0,-0.5
 2026-11-30,Devin Booker,player_points_rebounds_assists,Over,Pass,35.5,35.5,35.5,0.0,0.0
@@ -24586,21 +24732,32 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Jarrett Allen,player_assists,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Jaylon Tyson,player_points_rebounds_assists,Under,Pass,15.5,15.5,17.0,-0.0,-1.5
 2026-11-30,Jaylon Tyson,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,Jonathan Kuminga,player_rebounds,Over,Pass,5.5,5.5,6.5,0.0,1.0
 2026-11-30,Jordan Goodwin,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Josh Green,player_points,Over,Pass,5.5,5.5,5.5,0.0,0.0
+2026-11-30,Keaton Wagler,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Mikal Bridges,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Nickeil Alexander-Walker,player_points_rebounds_assists,Under,Pass,26.5,25.5,26.5,1.0,-1.0
 2026-11-30,Nickeil Alexander-Walker,player_rebounds,Under,Pass,3.5,3.0,3.5,0.5,-0.5
+2026-11-30,Rudy Gobert,player_rebounds,Over,Pass,10.5,10.5,10.5,0.0,0.0
 2026-11-30,Ryan Conwell,player_points,Under,Pass,8.5,8.5,8.5,-0.0,-0.0
 2026-11-30,Saddiq Bey,player_points,Under,Pass,14.5,14.5,16.5,-0.0,-2.0
 2026-11-30,Saddiq Bey,player_points_rebounds_assists,Under,Pass,21.5,21.5,23.5,-0.0,-2.0
 2026-11-30,Sam Hauser,player_points,Under,Pass,7.5,6.5,6.5,1.0,-0.0
 2026-11-30,Scottie Barnes,player_threes,Under,Pass,0.5,0.5,0.5,-0.0,-0.0
 2026-11-30,Aaron Gordon,player_assists,Over,Pass,2.5,2.5,2.5,0.0,0.0
+2026-11-30,Bones Hyland,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
+2026-11-30,Brandin Podziemski,player_points_rebounds_assists,Over,Pass,25.5,25.5,25.5,0.0,0.0
+2026-11-30,Brandon Ingram,player_assists,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
+2026-11-30,Brook Lopez,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
+2026-11-30,De'Anthony Melton,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Deni Avdija,player_assists,Under,Pass,6.5,6.5,5.5,-0.0,1.0
+2026-11-30,Derrick Jones,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Dillon Brooks,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,Draymond Green,player_assists,Under,Pass,5.5,5.5,5.5,-0.0,-0.0
 2026-11-30,Dyson Daniels,player_points_rebounds_assists,Under,Pass,23.5,22.5,22.5,1.0,-0.0
 2026-11-30,Hugo Gonzalez,player_points,Over,Pass,4.5,4.5,4.5,0.0,0.0
+2026-11-30,Jonathan Kuminga,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Jordan Goodwin,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,Jordan Poole,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Julian Champagnie,player_rebounds,Over,Pass,4.5,4.5,4.5,0.0,0.0
@@ -24608,32 +24765,41 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Karl-Anthony Towns,player_assists,Under,Pass,3.5,3.5,4.5,-0.0,-1.0
 2026-11-30,Kingston Flemings,player_points,Over,Pass,8.5,8.5,8.5,0.0,0.0
 2026-11-30,Luguentz Dort,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,Max Strus,player_points,Under,Pass,7.5,7.5,7.5,-0.0,-0.0
+2026-11-30,Max Strus,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Mikal Bridges,player_points,Over,Pass,11.5,11.5,10.5,0.0,-1.0
 2026-11-30,Miles Bridges,player_points,Under,Pass,13.5,13.5,13.5,-0.0,-0.0
 2026-11-30,Nickeil Alexander-Walker,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Nikola Jokic,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Oso Ighodaro,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Pelle Larsson,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
+2026-11-30,Precious Achiuwa,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
+2026-11-30,Rui Hachimura,player_rebounds,Under,Pass,5.5,5.5,5.5,-0.0,-0.0
 2026-11-30,Stephon Castle,player_points,Under,Pass,15.5,15.5,15.5,-0.0,-0.0
+2026-11-30,Terrence Shannon Jr.,player_assists,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Toumani Camara,player_points,Under,Pass,12.5,12.5,12.5,-0.0,-0.0
 2026-11-30,Ty Jerome,player_assists,Over,Pass,5.5,5.5,5.5,0.0,0.0
 2026-11-30,Ace Bailey,player_points_rebounds_assists,Under,Pass,21.5,20.5,21.5,1.0,-1.0
 2026-11-30,Andrew Wiggins,player_assists,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Andrew Wiggins,player_points,Under,Pass,8.5,8.5,8.5,-0.0,-0.0
 2026-11-30,Bam Adebayo,player_points,Under,Pass,18.5,18.5,18.5,-0.0,-0.0
+2026-11-30,Brandin Podziemski,player_rebounds,Over,Pass,5.5,5.5,5.5,0.0,0.0
 2026-11-30,Christian Braun,player_points,Under,Pass,12.5,11.5,11.5,1.0,-0.0
 2026-11-30,Collin Gillespie,player_assists,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Daniss Jenkins,player_points_rebounds_assists,Over,Pass,26.5,27.5,27.5,1.0,0.0
 2026-11-30,De'Aaron Fox,player_points_rebounds_assists,Over,Pass,20.5,20.5,20.5,0.0,0.0
+2026-11-30,De'Andre Hunter,player_points,Under,Pass,14.5,14.5,14.5,-0.0,-0.0
 2026-11-30,Derrick White,player_points,Over,Pass,12.5,12.5,12.5,0.0,0.0
 2026-11-30,Dillon Brooks,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Dyson Daniels,player_rebounds,Under,Pass,7.5,7.5,7.5,-0.0,-0.0
 2026-11-30,Franz Wagner,player_points,Over,Pass,23.5,24.5,23.5,1.0,-1.0
 2026-11-30,Isaiah Stewart,player_threes,Under,Pass,0.5,0.5,0.5,-0.0,-0.0
+2026-11-30,Jaden McDaniels,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Jalen Suggs,player_points,Over,Pass,10.5,10.5,10.5,0.0,0.0
 2026-11-30,Jalen Suggs,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Javonte Green,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Jeremiah Fears,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
+2026-11-30,Jonathan Kuminga,player_points,Over,Pass,15.5,16.5,15.5,1.0,-1.0
 2026-11-30,Karl-Anthony Towns,player_points,Under,Pass,20.5,20.5,20.5,-0.0,-0.0
 2026-11-30,Kevin Huerter,player_points_rebounds_assists,Over,Pass,19.5,19.5,19.5,0.0,0.0
 2026-11-30,Keyonte George,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
@@ -24643,15 +24809,20 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Oso Ighodaro,player_rebounds,Over,Pass,5.5,5.5,5.5,0.0,0.0
 2026-11-30,Sam Hauser,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Sam Merrill,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,Terrence Shannon Jr.,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Trey Murphy III,player_rebounds,Under,Pass,4.5,4.5,5.5,-0.0,-1.0
 2026-11-30,Tyrese Proctor,player_points,Under,Pass,7.5,7.5,7.5,-0.0,-0.0
+2026-11-30,Yaxel Lendeborg,player_assists,Over,Pass,3.5,3.5,3.5,0.0,0.0
+2026-11-30,Yaxel Lendeborg,player_points_rebounds_assists,Over,Pass,29.5,30.0,30.5,0.5,0.5
 2026-11-30,Aaron Gordon,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,Andrew Wiggins,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Anthony Black,player_points,Under,Pass,13.5,12.5,12.5,1.0,-0.0
 2026-11-30,Christian Braun,player_points_rebounds_assists,Under,Pass,19.5,19.0,19.0,0.5,-0.0
 2026-11-30,Darryn Peterson,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
+2026-11-30,Domantas Sabonis,player_points_rebounds_assists,Under,Pass,31.5,31.5,31.5,-0.0,-0.0
 2026-11-30,Immanuel Quickley,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Jakob Poeltl,player_assists,Over,Pass,2.5,2.5,2.5,0.0,0.0
+2026-11-30,Keegan Murray,player_rebounds,Over,Pass,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Keyonte George,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Klay Thompson,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Miles Bridges,player_points_rebounds_assists,Under,Pass,22.5,22.5,22.5,-0.0,-0.0
@@ -24666,7 +24837,9 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Aaron Gordon,player_points_rebounds_assists,Over,Pass,19.5,19.5,19.0,0.0,-0.5
 2026-11-30,Aaron Wiggins,player_threes,Under,Pass,2.5,1.5,1.5,1.0,-0.0
 2026-11-30,Anthony Black,player_rebounds,Under,Pass,4.5,4.5,3.5,-0.0,1.0
+2026-11-30,Ayo Dosunmu,player_rebounds,Over,Pass,4.5,4.5,4.5,0.0,0.0
 2026-11-30,Cam Spencer,player_points,Under,Pass,11.5,11.5,11.5,-0.0,-0.0
+2026-11-30,Darius Garland,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Donovan Mitchell,player_assists,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,Dylan Harper,player_points,Under,Pass,14.5,14.5,13.5,-0.0,1.0
 2026-11-30,Immanuel Quickley,player_threes,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
@@ -24674,26 +24847,39 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Jamal Murray,player_points_rebounds_assists,Under,Pass,33.5,33.0,33.0,0.5,-0.0
 2026-11-30,Jaylen Wells,player_rebounds,Over,Pass,3.5,3.5,2.5,0.0,-1.0
 2026-11-30,John Collins,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,Jonathan Kuminga,player_points_rebounds_assists,Over,Pass,24.5,24.5,24.5,0.0,0.0
 2026-11-30,Jordan Goodwin,player_points,Under,Pass,7.5,7.5,7.5,-0.0,-0.0
 2026-11-30,Klay Thompson,player_threes,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
+2026-11-30,Max Strus,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Neemias Queta,player_threes,Over,Pass,0.5,0.5,0.5,0.0,0.0
 2026-11-30,OG Anunoby,player_threes,Under,Void,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Paul George,player_points,Under,Pass,17.5,16.5,16.5,1.0,-0.0
 2026-11-30,Saddiq Bey,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,Terrence Shannon Jr.,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Trey Murphy III,player_points,Under,Pass,15.5,15.5,17.5,-0.0,-2.0
 2026-11-30,Wendell Carter Jr,player_rebounds,Over,Pass,8.5,8.5,8.5,0.0,0.0
+2026-11-30,Yaxel Lendeborg,player_rebounds,Under,Pass,7.5,6.5,6.5,1.0,-0.0
 2026-11-30,Aaron Wiggins,player_points,Under,Pass,11.5,11.5,11.5,-0.0,-0.0
+2026-11-30,Ayo Dosunmu,player_points_rebounds_assists,Over,Pass,29.5,29.5,29.5,0.0,0.0
+2026-11-30,Charles Bassey,player_points,Over,Pass,10.5,10.5,10.5,0.0,0.0
+2026-11-30,Darius Garland,player_points,Under,Pass,18.5,18.5,18.5,-0.0,-0.0
 2026-11-30,Davion Mitchell,player_assists,Under,Pass,8.5,8.5,8.5,-0.0,-0.0
+2026-11-30,De'Andre Hunter,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Devin Booker,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
+2026-11-30,Draymond Green,player_points,Over,Pass,5.5,5.5,5.5,0.0,0.0
 2026-11-30,Isaiah Stewart,player_rebounds,Over,Pass,3.5,3.5,3.5,0.0,0.0
 2026-11-30,Ja'Kobe Walter,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Jalen Johnson,player_assists,Under,Pass,5.5,5.5,5.5,-0.0,-0.0
 2026-11-30,Josh Green,player_rebounds,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Keldon Johnson,player_points,Under,Pass,7.5,7.5,7.5,-0.0,-0.0
 2026-11-30,Kris Murray,player_threes,Over,Pass,0.5,0.5,0.5,0.0,0.0
+2026-11-30,Max Strus,player_points_rebounds_assists,Under,Pass,13.5,13.5,13.5,-0.0,-0.0
 2026-11-30,Paul George,player_points_rebounds_assists,Under,Pass,25.5,25.5,25.5,-0.0,-0.0
+2026-11-30,Rui Hachimura,player_points,Under,Pass,13.5,13.5,13.5,-0.0,-0.0
 2026-11-30,Scoot Henderson,player_points,Over,Pass,14.5,14.5,12.5,0.0,-2.0
 2026-11-30,Trey Murphy III,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,Yaxel Lendeborg,player_points,Over,Pass,19.5,19.5,19.5,0.0,0.0
+2026-11-30,Yaxel Lendeborg,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Ace Bailey,player_assists,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Cameron Johnson,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Collin Gillespie,player_points,Under,Pass,10.5,10.5,10.5,-0.0,-0.0
@@ -24713,6 +24899,9 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Toumani Camara,player_assists,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Trey Murphy III,player_points_rebounds_assists,Under,Pass,23.5,22.5,25.5,1.0,-3.0
 2026-11-30,Christian Braun,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,Darius Acuff Jr.,player_points,Over,Pass,23.5,24.5,24.5,1.0,0.0
+2026-11-30,Darius Garland,player_assists,Under,Pass,6.5,6.5,6.5,-0.0,-0.0
+2026-11-30,De'Anthony Melton,player_points,Over,Pass,11.5,12.5,12.5,1.0,0.0
 2026-11-30,DeMar DeRozan,player_assists,Under,Pass,1.5,1.5,2.0,-0.0,-0.5
 2026-11-30,Ja'Kobe Walter,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Jordan Goodwin,player_points_rebounds_assists,Under,Pass,14.5,14.5,14.5,-0.0,-0.0
@@ -24720,9 +24909,12 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Paul George,player_rebounds,Under,Pass,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,Payton Pritchard,player_assists,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Quentin Grimes,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
+2026-11-30,Rudy Gobert,player_points_rebounds_assists,Over,Pass,22.5,22.5,22.5,0.0,0.0
 2026-11-30,Sidy Cissoko,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Aaron Wiggins,player_assists,Under,Pass,1.5,1.5,2.0,-0.0,-0.5
 2026-11-30,Aaron Wiggins,player_points_rebounds_assists,Under,Pass,16.5,16.5,16.5,-0.0,-0.0
+2026-11-30,Bones Hyland,player_assists,Over,Pass,4.5,4.5,4.5,0.0,0.0
+2026-11-30,Darius Garland,player_points_rebounds_assists,Under,Pass,27.5,27.0,27.5,0.5,-0.5
 2026-11-30,Davion Mitchell,player_points,Under,Pass,15.5,14.5,14.5,1.0,-0.0
 2026-11-30,Davion Mitchell,player_points_rebounds_assists,Under,Pass,27.5,26.5,26.0,1.0,0.5
 2026-11-30,Dylan Harper,player_threes,Under,Pass,0.5,0.5,0.5,-0.0,-0.0
@@ -24730,20 +24922,26 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Jake LaRavia,player_points_rebounds_assists,Under,Pass,11.5,11.5,12.5,-0.0,-1.0
 2026-11-30,Jakob Poeltl,player_points,Over,Pass,12.5,12.5,11.5,0.0,-1.0
 2026-11-30,Jalen Johnson,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Keegan Murray,player_points,Over,Pass,13.5,13.5,14.5,0.0,1.0
 2026-11-30,Matisse Thybulle,player_points,Under,Pass,5.5,5.5,5.5,-0.0,-0.0
 2026-11-30,Miles Bridges,player_assists,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,OG Anunoby,player_rebounds,Under,Void,4.5,4.5,4.5,-0.0,-0.0
 2026-11-30,OG Anunoby,player_assists,Under,Void,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,Rudy Gobert,player_points,Over,Pass,9.5,9.5,9.5,0.0,0.0
 2026-11-30,Ryan Conwell,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Taylor Hendricks,player_threes,Under,Pass,0.5,0.5,0.5,-0.0,-0.0
 2026-11-30,Tyrese Proctor,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,Will Richard,player_threes,Under,Pass,0.5,0.5,0.5,-0.0,-0.0
+2026-11-30,Zach LaVine,player_rebounds,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Allen Graves,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
+2026-11-30,Bones Hyland,player_points,Over,Pass,13.5,14.5,14.5,1.0,0.0
 2026-11-30,Devin Booker,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Jalen Suggs,player_assists,Under,Pass,3.5,3.5,3.5,-0.0,-0.0
 2026-11-30,Jeremiah Fears,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Meleek Thomas,player_rebounds,Under,Pass,2.5,2.5,2.5,-0.0,-0.0
 2026-11-30,Pelle Larsson,player_points,Under,Pass,10.5,10.5,10.5,-0.0,-0.0
 2026-11-30,Victor Wembanyama,player_threes,Over,Pass,2.5,2.5,2.5,0.0,0.0
+2026-11-30,Zach LaVine,player_assists,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Cam Spencer,player_points_rebounds_assists,Under,Pass,19.5,19.5,19.5,-0.0,-0.0
 2026-11-30,Giannis Antetokounmpo,player_rebounds,Under,Pass,12.5,12.5,12.5,-0.0,-0.0
 2026-11-30,Isaiah Joe,player_points,Over,Pass,15.5,15.5,15.5,0.0,0.0
@@ -24757,10 +24955,16 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Cedric Coward,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Donovan Clingan,player_threes,Under,Pass,0.5,0.5,0.5,-0.0,-0.0
 2026-11-30,Jaylen Wells,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,Keaton Wagler,player_points,Under,Pass,8.5,7.5,7.5,1.0,-0.0
 2026-11-30,OG Anunoby,player_points_rebounds_assists,Under,Void,21.5,20.5,21.0,1.0,-0.5
+2026-11-30,Rui Hachimura,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Scoot Henderson,player_threes,Over,Pass,2.5,2.5,1.5,0.0,-1.0
 2026-11-30,Scottie Barnes,player_rebounds,Over,Pass,6.5,6.5,6.5,0.0,0.0
+2026-11-30,Bones Hyland,player_points_rebounds_assists,Over,Pass,20.5,21.0,20.5,0.5,-0.5
+2026-11-30,Brook Lopez,player_points,Under,Pass,10.5,10.5,10.5,-0.0,-0.0
 2026-11-30,Cam Spencer,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,De'Anthony Melton,player_points_rebounds_assists,Over,Pass,19.5,19.5,19.5,0.0,0.0
+2026-11-30,Derrick Jones,player_points,Under,Pass,7.5,7.5,7.5,-0.0,-0.0
 2026-11-30,Dylan Harper,player_points_rebounds_assists,Under,Pass,22.5,22.5,21.5,-0.0,1.0
 2026-11-30,Ja'Kobe Walter,player_points,Over,Pass,12.5,13.5,12.5,1.0,-1.0
 2026-11-30,Josh Green,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
@@ -24771,24 +24975,34 @@ date_melb,player,market,side,tier,line,morning_median,close_median,line_shop,mar
 2026-11-30,Saddiq Bey,player_assists,Under,Pass,1.5,1.5,2.5,-0.0,-1.0
 2026-11-30,Stephon Castle,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
 2026-11-30,Ziaire Williams,player_points_rebounds_assists,Under,Pass,9.5,9.5,9.5,-0.0,-0.0
+2026-11-30,Charles Bassey,player_rebounds,Over,Pass,7.5,7.5,7.5,0.0,0.0
 2026-11-30,Franz Wagner,player_threes,Over,Pass,1.5,1.5,1.5,0.0,0.0
 2026-11-30,Jakob Poeltl,player_points_rebounds_assists,Over,Pass,24.5,24.5,23.0,0.0,-1.5
+2026-11-30,Precious Achiuwa,player_points,Under,Pass,6.5,6.5,6.5,-0.0,-0.0
 2026-11-30,Quentin Grimes,player_points_rebounds_assists,Under,Pass,13.5,13.5,13.5,-0.0,-0.0
 2026-11-30,Sam Hauser,player_threes,Under,Pass,1.5,1.5,1.5,-0.0,-0.0
+2026-11-30,Bones Hyland,player_rebounds,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Daniss Jenkins,player_assists,Over,Pass,6.5,6.5,6.5,0.0,0.0
 2026-11-30,Isaiah Joe,player_rebounds,Over,Pass,2.5,2.5,2.5,0.0,0.0
 2026-11-30,Isaiah Stewart,player_points,Under,Pass,8.5,8.5,8.5,-0.0,-0.0
 2026-11-30,Ja'Kobe Walter,player_points_rebounds_assists,Over,Pass,19.5,19.5,18.5,0.0,-1.0
 2026-11-30,Jordan Poole,player_points,Under,Pass,9.5,9.5,10.5,-0.0,-1.0
 2026-11-30,Klay Thompson,player_rebounds,Over,Pass,2.5,2.5,1.5,0.0,-1.0
+2026-11-30,Terrence Shannon Jr.,player_points,Over,Pass,16.5,16.5,16.5,0.0,0.0
 2026-11-30,Ziaire Williams,player_threes,Under,Pass,0.5,0.5,0.5,-0.0,-0.0
 2026-11-30,Ja Morant,player_points,Under,Void,15.5,14.5,14.5,1.0,-0.0
 2026-11-30,Kris Murray,player_points,Over,Pass,6.5,6.5,6.5,0.0,0.0
 2026-11-30,Kris Murray,player_points_rebounds_assists,Over,Pass,12.5,12.5,12.5,0.0,0.0
 2026-11-30,Taylor Hendricks,player_rebounds,Over,Pass,4.5,4.5,3.5,0.0,-1.0
+2026-11-30,Zach LaVine,player_points_rebounds_assists,Under,Pass,22.5,22.0,22.5,0.5,-0.5
 2026-11-30,Ziaire Williams,player_points,Under,Pass,5.5,5.5,5.5,-0.0,-0.0
 2026-11-30,Allen Graves,player_points,Over,Pass,10.5,10.5,9.5,0.0,-1.0
+2026-11-30,Ayo Dosunmu,player_assists,Over,Pass,5.5,5.5,5.5,0.0,0.0
+2026-11-30,Derrick Jones,player_threes,Under,Pass,0.5,0.5,0.5,-0.0,-0.0
+2026-11-30,Keaton Wagler,player_points_rebounds_assists,Under,Pass,13.5,13.0,13.0,0.5,-0.0
+2026-11-30,Terrence Shannon Jr.,player_points_rebounds_assists,Over,Pass,23.5,24.0,24.5,0.5,0.5
 2026-11-30,Jusuf Nurkic,player_rebounds,Under,Pass,8.5,8.5,7.5,-0.0,1.0
+2026-11-30,Zach LaVine,player_points,Under,Pass,16.5,16.5,16.5,-0.0,-0.0
 2026-11-30,Kris Murray,player_rebounds,Over,Pass,3.5,4.5,3.5,1.0,-1.0
 2026-11-30,Meleek Thomas,player_points_rebounds_assists,Under,Pass,13.5,13.5,13.5,-0.0,-0.0
 2026-11-30,Allen Graves,player_rebounds,Over,Pass,5.5,5.5,5.5,0.0,0.0

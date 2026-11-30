@@ -2,15 +2,15 @@
 
 Generated from `model/picks_log.csv`. Samples under ~300 are noise.
 
-**Paper P&L at logged stakes:** -376.70 on 3785 staked (-10.0%). Pending rows: 12.
+**Paper P&L at logged stakes:** -384.40 on 3875 staked (-9.9%). Pending rows: 25.
 
 ## By tier (Superseded reported separately)
 
 | Group | n | Wins | Hit % | P&L (flat $10) | ROI % |
 |---|---|---|---|---|---|
-| Diff 4 | 105 | 54 | 51.4 | -58.80 | -5.6 |
-| Diff 3 | 240 | 116 | 48.3 | -269.00 | -11.2 |
-| Watchlist | 677 | 341 | 50.4 | -456.80 | -6.7 |
+| Diff 4 | 107 | 55 | 51.4 | -62.80 | -5.9 |
+| Diff 3 | 246 | 119 | 48.4 | -270.70 | -11.0 |
+| Watchlist | 681 | 342 | 50.2 | -478.50 | -7.0 |
 | Pass | 49 | 25 | 51.0 | -2.90 | -0.6 |
 | Superseded | 98 | 60 | 61.2 | +79.70 | +8.1 |
 
@@ -18,8 +18,8 @@ Generated from `model/picks_log.csv`. Samples under ~300 are noise.
 
 | Group | n | Wins | Hit % | P&L (flat $10) | ROI % |
 |---|---|---|---|---|---|
-| Overridden | 65 | 31 | 47.7 | -77.70 | -12.0 |
-| Not overridden | 1006 | 505 | 50.2 | -709.80 | -7.1 |
+| Overridden | 66 | 31 | 47.0 | -87.70 | -13.3 |
+| Not overridden | 1017 | 510 | 50.1 | -727.20 | -7.2 |
 
 ## CLV on paper bets
 
@@ -27,5 +27,5 @@ Line CLV includes line shopping. Market move is the morning median to the closin
 
 | Tier | With close | Beat CLV | Beat % | Avg market move | Moved our way | Moved against |
 |---|---|---|---|---|---|---|
-| Diff 4 | 104 | 70 | 67.3 | +0.03 | 23 | 15 |
-| Diff 3 | 234 | 153 | 65.4 | +0.01 | 33 | 26 |
+| Diff 4 | 105 | 71 | 67.6 | +0.03 | 23 | 15 |
+| Diff 3 | 236 | 155 | 65.7 | +0.01 | 33 | 26 |
