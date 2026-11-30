@@ -2,7 +2,7 @@
 
 Generated from `model/picks_log.csv`. Samples under ~300 are noise.
 
-**Paper P&L at logged stakes:** -384.40 on 3875 staked (-9.9%). Pending rows: 25.
+**Paper P&L at logged stakes:** -384.40 on 3875 staked (-9.9%). Pending rows: 37.
 
 ## By tier (Superseded reported separately)
 
