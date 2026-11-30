@@ -40,5 +40,5 @@ Beat-CLV counts line shopping, so this is the figure that shows the market agree
 
 | Tier | Bets | Moved our way | Flat | Moved against | Avg move |
 |---|---|---|---|---|---|
-| Diff 4 | 75 | 18 | 46 | 11 | +0.03 |
-| Diff 3 | 186 | 29 | 132 | 25 | +0.01 |
+| Diff 4 | 79 | 18 | 50 | 11 | +0.03 |
+| Diff 3 | 194 | 31 | 138 | 25 | +0.02 |
