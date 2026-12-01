@@ -7823,3 +7823,187 @@ season,date_us,game_id,team,team_name,opp,opp_name,home,player_id,player,player_
 2026-27,2026-11-29,401910060,SAC,Sacramento Kings,MIN,Minnesota Timberwolves,1,4066262,Malik Monk,malik monk,0,0,27,15,3,1,3,19,98,116
 2026-27,2026-11-29,401910060,SAC,Sacramento Kings,MIN,Minnesota Timberwolves,1,2488653,Mason Plumlee,mason plumlee,0,1,0,0,0,0,0,0,98,116
 2026-27,2026-11-29,401910060,SAC,Sacramento Kings,MIN,Minnesota Timberwolves,1,4431679,Precious Achiuwa,precious achiuwa,0,0,20,18,4,1,1,23,98,116
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,4433287,Brandon Miller,brandon miller,1,0,32,24,3,6,2,33,115,103
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,5060701,Christian Anderson,christian anderson,0,0,23,7,3,6,1,16,115,103
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,4395651,Coby White,coby white,1,0,31,32,2,2,7,36,115,103
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,4066218,Grant Williams,grant williams,0,0,23,9,4,0,1,13,115,103
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,3135045,Grayson Allen,grayson allen,1,0,26,11,3,3,3,17,115,103
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,5281370,Hannes Steinbach,hannes steinbach,0,1,0,0,0,0,0,0,115,103
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,5239590,Liam McNeeley,liam mcneeley,0,1,0,0,0,0,0,0,115,103
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,4433249,Moussa Diabate,moussa diabate,1,0,30,7,7,6,0,20,115,103
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,4396971,Naz Reid,naz reid,1,0,29,16,10,4,2,30,115,103
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,2583632,Royce O'Neale,royce oneale,0,1,0,0,0,0,0,0,115,103
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,4576060,Ryan Kalkbrenner,ryan kalkbrenner,0,0,18,6,5,3,0,14,115,103
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,4602025,Sion James,sion james,0,0,17,1,2,0,0,3,115,103
+2026-27,2026-11-30,401910061,CHA,Charlotte Hornets,WSH,Washington Wizards,1,5211176,Tidjane Salaun,tidjane salaun,0,0,11,2,6,0,0,8,115,103
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,5142718,AJ Dybantsa,aj dybantsa,1,0,33,17,6,4,2,27,103,115
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,5160992,Alex Sarr,alex sarr,1,0,21,9,5,0,1,14,103,115
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,6583,Anthony Davis,anthony davis,1,0,38,20,10,7,0,37,103,115
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,2581184,Anthony Gill,anthony gill,0,1,0,0,0,0,0,0,103,115
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,5104155,Bilal Coulibaly,bilal coulibaly,0,0,26,0,3,1,0,4,103,115
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,4845374,Bub Carrington,bub carrington,0,1,0,0,0,0,0,0,103,115
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,4278129,Deandre Ayton,deandre ayton,0,0,10,4,2,0,0,6,103,115
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,6609,Khris Middleton,khris middleton,0,0,16,6,1,0,2,7,103,115
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,5174563,Kyshawn George,kyshawn george,1,0,33,13,4,5,1,22,103,115
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,4277905,Trae Young,trae young,1,0,31,26,2,7,5,35,103,115
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,5238230,Tre Johnson,tre johnson,0,0,15,6,1,0,1,7,103,115
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,4432819,Tre Mann,tre mann,0,1,0,0,0,0,0,0,103,115
+2026-27,2026-11-30,401910061,WSH,Washington Wizards,CHA,Charlotte Hornets,0,5144126,Will Riley,will riley,0,0,16,2,2,0,0,4,103,115
+2026-27,2026-11-30,401910062,DEN,Denver Nuggets,DET,Detroit Pistons,0,4065813,Alpha Diallo,alpha diallo,0,0,9,2,0,0,0,2,99,112
+2026-27,2026-11-30,401910062,DEN,Denver Nuggets,DET,Detroit Pistons,0,4565698,Bryce Hopkins,bryce hopkins,0,0,17,2,3,0,0,5,99,112
+2026-27,2026-11-30,401910062,DEN,Denver Nuggets,DET,Detroit Pistons,0,5105592,Cam Whitmore,cam whitmore,0,0,9,10,2,0,1,12,99,112
+2026-27,2026-11-30,401910062,DEN,Denver Nuggets,DET,Detroit Pistons,0,3138196,Cameron Johnson,cameron johnson,1,0,36,18,3,1,1,22,99,112
+2026-27,2026-11-30,401910062,DEN,Denver Nuggets,DET,Detroit Pistons,0,4433607,DaRon Holmes II,daron holmes,0,0,3,0,0,0,0,0,99,112
+2026-27,2026-11-30,401910062,DEN,Denver Nuggets,DET,Detroit Pistons,0,4432181,Julian Strawther,julian strawther,1,0,28,16,1,4,4,21,99,112
+2026-27,2026-11-30,401910062,DEN,Denver Nuggets,DET,Detroit Pistons,0,4277848,Marvin Bagley III,marvin bagley,0,0,27,5,7,1,0,13,99,112
+2026-27,2026-11-30,401910062,DEN,Denver Nuggets,DET,Detroit Pistons,0,3112335,Nikola Jokic,nikola jokic,1,0,36,28,18,5,2,51,99,112
+2026-27,2026-11-30,401910062,DEN,Denver Nuggets,DET,Detroit Pistons,0,4433629,Ryan Nembhard,ryan nembhard,1,0,35,9,3,8,0,20,99,112
+2026-27,2026-11-30,401910062,DEN,Denver Nuggets,DET,Detroit Pistons,0,4698719,Trevon Brazile,trevon brazile,1,0,28,7,11,0,1,18,99,112
+2026-27,2026-11-30,401910062,DEN,Denver Nuggets,DET,Detroit Pistons,0,3135046,Tyus Jones,tyus jones,0,0,11,2,0,3,0,5,99,112
+2026-27,2026-11-30,401910062,DEN,Denver Nuggets,DET,Detroit Pistons,0,4431690,Zeke Nnaji,zeke nnaji,0,0,3,0,0,1,0,1,99,112
+2026-27,2026-11-30,401910062,DET,Detroit Pistons,DEN,Denver Nuggets,1,4684742,Ausar Thompson,ausar thompson,1,0,29,10,3,6,0,19,112,99
+2026-27,2026-11-30,401910062,DET,Detroit Pistons,DEN,Denver Nuggets,1,4700852,Chaz Lanier,chaz lanier,0,0,20,11,0,1,3,12,112,99
+2026-27,2026-11-30,401910062,DET,Detroit Pistons,DEN,Denver Nuggets,1,5107199,Daniss Jenkins,daniss jenkins,1,0,33,4,4,2,0,10,112,99
+2026-27,2026-11-30,401910062,DET,Detroit Pistons,DEN,Denver Nuggets,1,3157465,Duncan Robinson,duncan robinson,1,0,21,6,2,2,2,10,112,99
+2026-27,2026-11-30,401910062,DET,Detroit Pistons,DEN,Denver Nuggets,1,4397449,Elijah Harkless,elijah harkless,0,0,16,3,3,6,1,12,112,99
+2026-27,2026-11-30,401910062,DET,Detroit Pistons,DEN,Denver Nuggets,1,5107818,Isaac Jones,isaac jones,0,1,0,0,0,0,0,0,112,99
+2026-27,2026-11-30,401910062,DET,Detroit Pistons,DEN,Denver Nuggets,1,4395702,Isaiah Joe,isaiah joe,1,0,31,18,8,10,4,36,112,99
+2026-27,2026-11-30,401910062,DET,Detroit Pistons,DEN,Denver Nuggets,1,2596112,Javonte Green,javonte green,0,0,20,14,3,1,2,18,112,99
+2026-27,2026-11-30,401910062,DET,Detroit Pistons,DEN,Denver Nuggets,1,3908845,John Collins,john collins,1,0,30,33,4,1,6,38,112,99
+2026-27,2026-11-30,401910062,DET,Detroit Pistons,DEN,Denver Nuggets,1,4278562,Paul Reed,paul reed,0,1,0,0,0,0,0,0,112,99
+2026-27,2026-11-30,401910062,DET,Detroit Pistons,DEN,Denver Nuggets,1,4683771,Ronald Holland II,ronald holland,0,0,22,3,2,6,0,11,112,99
+2026-27,2026-11-30,401910062,DET,Detroit Pistons,DEN,Denver Nuggets,1,4397882,Tolu Smith,tolu smith,0,0,18,10,8,1,0,19,112,99
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,5242502,Ben Saraf,ben saraf,0,1,0,0,0,0,0,0,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,5174655,Chaney Johnson,chaney johnson,0,1,0,0,0,0,0,0,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,5107173,Danny Wolf,danny wolf,1,0,25,3,6,2,1,11,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,4432194,Day'Ron Sharpe,dayron sharpe,1,0,28,15,6,0,0,21,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,5037873,Drake Powell,drake powell,0,1,0,0,0,0,0,0,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,5175643,Egor Demin,egor demin,0,0,20,9,2,3,1,14,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,4702670,Grant Nelson,grant nelson,0,0,21,2,4,2,0,8,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,4687718,Josh Minott,josh minott,0,1,0,0,0,0,0,0,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,4870564,Joshua Jefferson,joshua jefferson,0,1,0,0,0,0,0,0,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,3064514,Julius Randle,julius randle,1,0,35,20,6,4,4,30,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,4702177,Keon Ellis,keon ellis,0,0,21,4,1,1,1,6,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,4278104,Michael Porter Jr.,michael porter,1,0,38,24,8,5,6,37,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,5101761,Mikel Brown Jr.,mikel brown,1,0,31,9,2,6,1,17,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,4712896,Noah Clowney,noah clowney,0,0,21,15,2,2,4,19,101,109
+2026-27,2026-11-30,401910063,BKN,Brooklyn Nets,OKC,Oklahoma City Thunder,1,3907823,Terance Mann,terance mann,0,1,0,0,0,0,0,0,101,109
+2026-27,2026-11-30,401910063,OKC,Oklahoma City Thunder,BKN,Brooklyn Nets,0,5174983,Aday Mara,aday mara,0,1,0,0,0,0,0,0,109,101
+2026-27,2026-11-30,401910063,OKC,Oklahoma City Thunder,BKN,Brooklyn Nets,0,4900671,Ajay Mitchell,ajay mitchell,1,0,35,16,6,7,1,29,109,101
+2026-27,2026-11-30,401910063,OKC,Oklahoma City Thunder,BKN,Brooklyn Nets,0,2991350,Alex Caruso,alex caruso,0,0,25,16,3,0,3,19,109,101
+2026-27,2026-11-30,401910063,OKC,Oklahoma City Thunder,BKN,Brooklyn Nets,0,5241364,Bennett Stirtz,bennett stirtz,1,0,27,9,2,3,3,14,109,101
+2026-27,2026-11-30,401910063,OKC,Oklahoma City Thunder,BKN,Brooklyn Nets,0,4684208,Brooks Barnhizer,brooks barnhizer,0,0,6,0,2,0,0,2,109,101
+2026-27,2026-11-30,401910063,OKC,Oklahoma City Thunder,BKN,Brooklyn Nets,0,4222252,Isaiah Hartenstein,isaiah hartenstein,1,0,33,6,13,1,0,20,109,101
+2026-27,2026-11-30,401910063,OKC,Oklahoma City Thunder,BKN,Brooklyn Nets,0,4683778,Jared McCain,jared mccain,0,0,25,20,3,1,2,24,109,101
+2026-27,2026-11-30,401910063,OKC,Oklahoma City Thunder,BKN,Brooklyn Nets,0,5105800,Josh Dix,josh dix,0,1,0,0,0,0,0,0,109,101
+2026-27,2026-11-30,401910063,OKC,Oklahoma City Thunder,BKN,Brooklyn Nets,0,3133626,Kenrich Williams,kenrich williams,0,0,21,9,6,0,1,15,109,101
+2026-27,2026-11-30,401910063,OKC,Oklahoma City Thunder,BKN,Brooklyn Nets,0,4432185,Micah Peavy,micah peavy,1,0,15,0,1,1,0,2,109,101
+2026-27,2026-11-30,401910063,OKC,Oklahoma City Thunder,BKN,Brooklyn Nets,0,4702384,Nique Clifford,nique clifford,0,0,17,2,6,0,0,8,109,101
+2026-27,2026-11-30,401910063,OKC,Oklahoma City Thunder,BKN,Brooklyn Nets,0,4278073,Shai Gilgeous-Alexander,shai gilgeous alexander,1,0,36,31,6,6,2,43,109,101
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,4871144,Alperen Sengun,alperen sengun,1,0,36,27,3,8,1,38,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,4684740,Amen Thompson,amen thompson,1,0,39,22,6,2,2,30,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,3037789,Bogdan Bogdanovic,bogdan bogdanovic,0,1,0,0,0,0,0,0,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,5105837,Bruce Thornton,bruce thornton,0,1,0,0,0,0,0,0,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,3102529,Clint Capela,clint capela,0,0,12,2,4,1,0,7,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,2991230,Fred VanVleet,fred vanvleet,1,0,32,9,1,10,2,20,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,4592857,Isaiah Crawford,isaiah crawford,0,1,0,0,0,0,0,0,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,4432639,Jabari Smith Jr.,jabari smith,1,0,36,18,11,2,2,31,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,3136777,Jae'Sean Tate,jaesean tate,0,1,0,0,0,0,0,0,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,3202,Kevin Durant,kevin durant,1,0,32,15,4,0,2,19,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,2990992,Marcus Smart,marcus smart,0,0,25,2,1,5,0,8,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,4432827,Oscar Tshiebwe,oscar tshiebwe,0,1,0,0,0,0,0,0,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,4711272,Reed Sheppard,reed sheppard,0,0,16,13,1,0,3,14,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,2991235,Steven Adams,steven adams,0,1,0,0,0,0,0,0,110,105
+2026-27,2026-11-30,401910064,HOU,Houston Rockets,LAL,Los Angeles Lakers,1,4433192,Tari Eason,tari eason,0,0,14,2,4,2,0,8,110,105
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,5060631,Adou Thiero,adou thiero,0,1,0,0,0,0,0,0,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,4066457,Austin Reaves,austin reaves,1,0,40,18,0,4,3,22,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,5113969,Cameron Carr,cameron carr,0,1,0,0,0,0,0,0,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,5105817,Carson Cooper,carson cooper,0,1,0,0,0,0,0,0,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,4277811,Collin Sexton,collin sexton,0,0,10,2,2,0,0,4,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,4868423,Jaden Hardy,jaden hardy,0,1,0,0,0,0,0,0,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,4592691,Jake LaRavia,jake laravia,1,0,25,5,7,2,1,14,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,4278077,Jarred Vanderbilt,jarred vanderbilt,0,0,8,0,3,0,0,3,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,3155535,Kevon Looney,kevon looney,0,1,0,0,0,0,0,0,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,3945274,Luka Doncic,luka doncic,1,0,37,26,1,9,2,36,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,3907498,Matisse Thybulle,matisse thybulle,1,0,22,14,4,0,2,18,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,4397014,Quentin Grimes,quentin grimes,0,0,22,6,1,4,1,11,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,4278580,Sandro Mamukelashvili,sandro mamukelashvili,0,0,28,17,6,2,5,25,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,4433136,Walker Kessler,walker kessler,1,0,32,10,12,1,0,23,105,110
+2026-27,2026-11-30,401910064,LAL,Los Angeles Lakers,HOU,Houston Rockets,0,4433137,Ziaire Williams,ziaire williams,0,0,17,7,5,0,1,12,105,110
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,4593841,Baylor Scheierman,baylor scheierman,1,0,21,19,6,3,3,28,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,5142621,Chris Cenac Jr.,chris cenac,0,1,0,0,0,0,0,0,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,3078576,Derrick White,derrick white,1,0,28,12,2,8,2,22,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,5175647,Hugo Gonzalez,hugo gonzalez,0,0,30,6,7,4,1,17,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,4065648,Jayson Tatum,jayson tatum,1,0,33,22,7,10,2,39,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,4683689,Jordan Walsh,jordan walsh,1,0,17,17,3,0,2,20,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,4277951,Luka Garza,luka garza,0,0,7,2,1,0,0,3,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,3195,Mike Conley,mike conley,0,0,11,5,0,5,1,10,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,4351852,Mitchell Robinson,mitchell robinson,0,0,20,5,8,0,0,13,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,4397424,Neemias Queta,neemias queta,1,0,21,12,5,2,0,19,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,4251,Paul George,paul george,0,1,0,0,0,0,0,0,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,4066354,Payton Pritchard,payton pritchard,0,0,27,17,1,2,4,20,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,4397251,Ron Harper Jr.,ron harper,0,0,11,2,0,0,0,2,125,101
+2026-27,2026-11-30,401910065,BOS,Boston Celtics,DAL,Dallas Mavericks,0,4065804,Sam Hauser,sam hauser,0,0,14,6,3,2,2,11,125,101
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,5041939,Cooper Flagg,cooper flagg,1,0,31,17,7,5,2,29,101,125
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,4278049,Daniel Gafford,daniel gafford,1,0,18,2,1,3,0,6,101,125
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,5105806,Jett Howard,jett howard,0,0,5,0,0,0,0,0,101,125
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,6442,Kyrie Irving,kyrie irving,1,0,29,15,2,4,1,21,101,125
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,4432107,Marcus Sasser,marcus sasser,0,0,1,0,0,0,0,0,101,125
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,4432582,Max Christie,max christie,1,0,22,17,4,1,5,22,101,125
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,4873153,Morez Johnson Jr.,morez johnson,0,0,23,8,4,2,0,14,101,125
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,4701208,Moussa Cisse,moussa cisse,0,0,5,0,0,0,0,0,101,125
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,4278594,Naji Marshall,naji marshall,0,0,20,9,1,0,0,10,101,125
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,4278078,P.J. Washington,pj washington,0,0,21,11,7,2,1,20,101,125
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,4593125,Santi Aldama,santi aldama,0,0,22,17,4,0,1,21,101,125
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,4896372,Walter Clayton Jr.,walter clayton,0,0,18,2,2,4,0,8,101,125
+2026-27,2026-11-30,401910065,DAL,Dallas Mavericks,BOS,Boston Celtics,1,5211175,Zaccharie Risacher,zaccharie risacher,1,0,25,3,2,1,1,6,101,125
+2026-27,2026-11-30,401910066,MIL,Milwaukee Bucks,SA,San Antonio Spurs,1,4397475,AJ Green,aj green,0,0,23,17,3,2,5,22,132,125
+2026-27,2026-11-30,401910066,MIL,Milwaukee Bucks,SA,San Antonio Spurs,1,5082206,Brayden Burries,brayden burries,0,0,15,7,5,3,0,15,132,125
+2026-27,2026-11-30,401910066,MIL,Milwaukee Bucks,SA,San Antonio Spurs,1,2991043,Caris LeVert,caris levert,0,0,16,6,1,1,0,8,132,125
+2026-27,2026-11-30,401910066,MIL,Milwaukee Bucks,SA,San Antonio Spurs,1,4277843,Gary Trent Jr.,gary trent,0,1,0,0,0,0,0,0,132,125
+2026-27,2026-11-30,401910066,MIL,Milwaukee Bucks,SA,San Antonio Spurs,1,4277922,Jericho Sims,jericho sims,0,1,0,0,0,0,0,0,132,125
+2026-27,2026-11-30,401910066,MIL,Milwaukee Bucks,SA,San Antonio Spurs,1,5105623,Kel'el Ware,kelel ware,1,0,29,20,11,5,2,36,132,125
+2026-27,2026-11-30,401910066,MIL,Milwaukee Bucks,SA,San Antonio Spurs,1,3134907,Kyle Kuzma,kyle kuzma,1,0,26,18,9,2,2,29,132,125
+2026-27,2026-11-30,401910066,MIL,Milwaukee Bucks,SA,San Antonio Spurs,1,5164559,Nate Ament,nate ament,1,0,16,0,2,1,0,3,132,125
+2026-27,2026-11-30,401910066,MIL,Milwaukee Bucks,SA,San Antonio Spurs,1,4997526,Ousmane Dieng,ousmane dieng,0,0,31,17,7,7,3,31,132,125
+2026-27,2026-11-30,401910066,MIL,Milwaukee Bucks,SA,San Antonio Spurs,1,4397233,Pete Nance,pete nance,0,0,19,7,5,3,1,15,132,125
+2026-27,2026-11-30,401910066,MIL,Milwaukee Bucks,SA,San Antonio Spurs,1,4591725,Ryan Rollins,ryan rollins,1,0,34,21,7,8,5,36,132,125
+2026-27,2026-11-30,401910066,MIL,Milwaukee Bucks,SA,San Antonio Spurs,1,4395725,Tyler Herro,tyler herro,1,0,32,19,3,6,2,28,132,125
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,5061568,Carter Bryant,carter bryant,0,0,23,12,5,1,3,18,125,132
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,4713010,David Jones Garcia,david jones garcia,0,1,0,0,0,0,0,0,125,132
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,4066259,De'Aaron Fox,deaaron fox,1,0,34,17,4,5,1,26,125,132
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,4395630,Devin Vassell,devin vassell,1,0,36,17,4,9,5,30,125,132
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,6578,Harrison Barnes,harrison barnes,0,0,12,4,3,1,1,8,125,132
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,5107968,Ja'Kobi Gillespie,jakobi gillespie,0,0,3,0,0,0,0,0,125,132
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,3134916,Jordan McLaughlin,jordan mclaughlin,0,0,8,0,1,0,0,1,125,132
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,4592479,Julian Champagnie,julian champagnie,1,0,35,27,5,4,7,36,125,132
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,4395723,Keldon Johnson,keldon johnson,0,0,21,16,4,2,2,22,125,132
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,3064560,Luke Kornet,luke kornet,1,0,23,5,3,2,0,10,125,132
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,5105337,Maliq Brown,maliq brown,0,1,0,0,0,0,0,0,125,132
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,4845367,Stephon Castle,stephon castle,1,0,36,27,11,8,5,46,125,132
+2026-27,2026-11-30,401910066,SA,San Antonio Spurs,MIL,Milwaukee Bucks,0,5105809,Tarris Reed Jr.,tarris reed,0,0,9,0,3,0,0,3,125,132
+2026-27,2026-11-30,401910067,NO,New Orleans Pelicans,SAC,Sacramento Kings,0,5170947,AJ Johnson,aj johnson,0,1,0,0,0,0,0,0,113,105
+2026-27,2026-11-30,401910067,NO,New Orleans Pelicans,SAC,Sacramento Kings,0,4683634,Bennedict Mathurin,bennedict mathurin,0,0,6,0,0,0,0,0,113,105
+2026-27,2026-11-30,401910067,NO,New Orleans Pelicans,SAC,Sacramento Kings,0,4576086,Bryce McGowens,bryce mcgowens,1,0,34,18,2,2,4,22,113,105
+2026-27,2026-11-30,401910067,NO,New Orleans Pelicans,SAC,Sacramento Kings,0,3442,DeAndre Jordan,deandre jordan,1,0,26,3,11,1,0,15,113,105
+2026-27,2026-11-30,401910067,NO,New Orleans Pelicans,SAC,Sacramento Kings,0,4869780,Derik Queen,derik queen,0,0,19,7,4,3,1,14,113,105
+2026-27,2026-11-30,401910067,NO,New Orleans Pelicans,SAC,Sacramento Kings,0,4703115,Jaron Pierre Jr.,jaron pierre,0,1,0,0,0,0,0,0,113,105
+2026-27,2026-11-30,401910067,NO,New Orleans Pelicans,SAC,Sacramento Kings,0,5144091,Jeremiah Fears,jeremiah fears,1,0,37,21,3,6,0,30,113,105
+2026-27,2026-11-30,401910067,NO,New Orleans Pelicans,SAC,Sacramento Kings,0,4277956,Jordan Poole,jordan poole,0,0,19,10,2,3,2,15,113,105
+2026-27,2026-11-30,401910067,NO,New Orleans Pelicans,SAC,Sacramento Kings,0,4997538,Karlo Matkovic,karlo matkovic,0,0,10,1,3,0,0,4,113,105
+2026-27,2026-11-30,401910067,NO,New Orleans Pelicans,SAC,Sacramento Kings,0,4397136,Saddiq Bey,saddiq bey,0,0,29,12,3,0,2,15,113,105
+2026-27,2026-11-30,401910067,NO,New Orleans Pelicans,SAC,Sacramento Kings,0,4431675,Trendon Watford,trendon watford,1,0,22,7,6,2,1,15,113,105
+2026-27,2026-11-30,401910067,NO,New Orleans Pelicans,SAC,Sacramento Kings,0,4395628,Zion Williamson,zion williamson,1,0,38,34,12,5,2,51,113,105
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,4917149,Alex Karaban,alex karaban,0,1,0,0,0,0,0,0,105,113
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,4279318,Daeqwon Plowden,daeqwon plowden,0,0,14,2,1,1,0,4,105,113
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,5142620,Darius Acuff Jr.,darius acuff,1,0,40,32,2,7,2,41,105,113
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,4065732,De'Andre Hunter,deandre hunter,1,0,36,7,1,3,0,11,105,113
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,3155942,Domantas Sabonis,domantas sabonis,1,0,16,6,7,2,0,15,105,113
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,4433174,Dylan Cardwell,dylan cardwell,0,0,30,10,10,0,0,20,105,113
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,5106058,Emanuel Sharp,emanuel sharp,0,0,12,6,0,0,2,6,105,113
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,3137259,Gabe Vincent,gabe vincent,0,0,14,12,1,0,3,13,105,113
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,4594327,Keegan Murray,keegan murray,1,0,34,14,7,1,1,22,105,113
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,4395650,Leaky Black,leaky black,0,0,9,2,2,1,0,5,105,113
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,4066262,Malik Monk,malik monk,0,1,0,0,0,0,0,0,105,113
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,2488653,Mason Plumlee,mason plumlee,0,1,0,0,0,0,0,0,105,113
+2026-27,2026-11-30,401910067,SAC,Sacramento Kings,NO,New Orleans Pelicans,1,4431679,Precious Achiuwa,precious achiuwa,1,0,35,14,8,4,0,26,105,113
