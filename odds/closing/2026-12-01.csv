@@ -3592,3 +3592,625 @@ date_melb,tipoff_melb,game,bookmaker,market,player,side,line,odds,last_update,ca
 2026-12-01,12:10,San Antonio Spurs @ Milwaukee Bucks,tab,player_threes,Stephon Castle,Under,2.5,1.53,2026-12-01T01:03:55Z,2026-12-01T01:05:03+00:00,4.9
 2026-12-01,12:10,San Antonio Spurs @ Milwaukee Bucks,tab,player_threes,Tyler Herro,Over,2.5,2.05,2026-12-01T01:03:55Z,2026-12-01T01:05:03+00:00,4.9
 2026-12-01,12:10,San Antonio Spurs @ Milwaukee Bucks,tab,player_threes,Tyler Herro,Under,2.5,1.72,2026-12-01T01:03:55Z,2026-12-01T01:05:03+00:00,4.9
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Darius Acuff Jr.,Over,7.5,1.69,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Darius Acuff Jr.,Under,7.5,2.15,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Derik Queen,Over,2.5,2.25,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Derik Queen,Under,2.5,1.63,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Domantas Sabonis,Over,5.5,2.1,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Domantas Sabonis,Under,5.5,1.71,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Jeremiah Fears,Over,5.5,1.67,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Jeremiah Fears,Under,5.5,2.2,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Jordan Poole,Over,2.5,1.63,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Jordan Poole,Under,2.5,2.25,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Malik Monk,Over,3.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Malik Monk,Under,3.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Saddiq Bey,Over,2.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_assists,Saddiq Bey,Under,2.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Bryce McGowens,Over,6.5,1.8,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Bryce McGowens,Under,6.5,1.95,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Darius Acuff Jr.,Over,26.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Darius Acuff Jr.,Under,26.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,De'Andre Hunter,Over,16.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,De'Andre Hunter,Under,16.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,DeAndre Jordan,Over,3.5,2.0,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,DeAndre Jordan,Under,3.5,1.77,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Derik Queen,Over,12.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Derik Queen,Under,12.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Domantas Sabonis,Over,15.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Domantas Sabonis,Under,15.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Emanuel Sharp,Over,7.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Emanuel Sharp,Under,7.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Jeremiah Fears,Over,18.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Jeremiah Fears,Under,18.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Jordan Poole,Over,14.5,1.95,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Jordan Poole,Under,14.5,1.8,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Keegan Murray,Over,13.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Keegan Murray,Under,13.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Malik Monk,Over,10.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Malik Monk,Under,10.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Precious Achiuwa,Over,8.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Precious Achiuwa,Under,8.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Saddiq Bey,Over,15.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Saddiq Bey,Under,15.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Zion Williamson,Over,23.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points,Zion Williamson,Under,23.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Darius Acuff Jr.,Over,37.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Darius Acuff Jr.,Under,37.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Derik Queen,Over,22.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Derik Queen,Under,22.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Domantas Sabonis,Over,34.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Domantas Sabonis,Under,34.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Jeremiah Fears,Over,29.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Jeremiah Fears,Under,29.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Jordan Poole,Over,19.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Jordan Poole,Under,19.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Saddiq Bey,Over,23.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Saddiq Bey,Under,23.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Zion Williamson,Over,31.5,1.8,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_points_rebounds_assists,Zion Williamson,Under,31.5,1.95,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Darius Acuff Jr.,Over,3.5,2.0,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Darius Acuff Jr.,Under,3.5,1.77,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,De'Andre Hunter,Over,4.5,1.8,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,De'Andre Hunter,Under,4.5,1.95,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,DeAndre Jordan,Over,4.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,DeAndre Jordan,Under,4.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Derik Queen,Over,7.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Derik Queen,Under,7.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Domantas Sabonis,Over,12.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Domantas Sabonis,Under,12.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Jeremiah Fears,Over,4.5,1.77,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Jeremiah Fears,Under,4.5,2.0,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Jordan Poole,Over,2.5,2.45,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Jordan Poole,Under,2.5,1.53,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Keegan Murray,Over,4.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Keegan Murray,Under,4.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Precious Achiuwa,Over,5.5,1.8,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Precious Achiuwa,Under,5.5,1.95,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Saddiq Bey,Over,4.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Saddiq Bey,Under,4.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Zion Williamson,Over,5.5,2.0,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_rebounds,Zion Williamson,Under,5.5,1.77,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,De'Andre Hunter,Over,2.5,2.4,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,De'Andre Hunter,Under,2.5,1.56,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Keegan Murray,Over,1.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Keegan Murray,Under,1.5,1.87,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Darius Acuff Jr.,Over,3.5,2.25,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Darius Acuff Jr.,Under,3.5,1.63,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Jeremiah Fears,Over,1.5,1.95,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Jeremiah Fears,Under,1.5,1.8,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Malik Monk,Over,1.5,2.05,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Malik Monk,Under,1.5,1.74,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Emanuel Sharp,Over,1.5,1.83,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Emanuel Sharp,Under,1.5,1.9,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Saddiq Bey,Over,1.5,1.56,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Saddiq Bey,Under,1.5,2.4,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Jordan Poole,Over,1.5,1.56,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,pointsbetau,player_threes,Jordan Poole,Under,1.5,2.4,2026-12-01T03:04:54Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_assists,Zion Williamson,Over,2.5,1.73,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_assists,Zion Williamson,Under,2.5,2.05,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_assists,Malik Monk,Over,3.5,1.9,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_assists,Malik Monk,Under,3.5,1.83,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_assists,Jordan Poole,Over,2.5,1.73,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_assists,Jordan Poole,Under,2.5,2.05,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_assists,Jeremiah Fears,Over,5.5,1.72,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_assists,Jeremiah Fears,Under,5.5,2.05,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_assists,Darius Acuff Jr.,Over,8.5,2.05,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_assists,Darius Acuff Jr.,Under,8.5,1.72,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_assists,Domantas Sabonis,Over,5.5,2.1,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_assists,Domantas Sabonis,Under,5.5,1.7,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Darius Acuff Jr.,Over,26.5,1.9,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Darius Acuff Jr.,Under,26.5,1.83,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Domantas Sabonis,Over,15.5,1.87,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Domantas Sabonis,Under,15.5,1.87,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Precious Achiuwa,Over,8.5,1.87,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Precious Achiuwa,Under,8.5,1.87,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Malik Monk,Over,10.5,1.88,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Malik Monk,Under,10.5,1.85,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Saddiq Bey,Over,15.5,1.9,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Saddiq Bey,Under,15.5,1.85,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Zion Williamson,Over,23.5,1.82,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Zion Williamson,Under,23.5,1.92,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Jeremiah Fears,Over,19.5,1.9,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Jeremiah Fears,Under,19.5,1.85,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,De'Andre Hunter,Over,16.5,1.9,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,De'Andre Hunter,Under,16.5,1.85,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Keegan Murray,Over,13.5,1.85,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Keegan Murray,Under,13.5,1.9,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Derik Queen,Over,12.5,1.85,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Derik Queen,Under,12.5,1.9,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Jordan Poole,Over,13.5,1.85,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points,Jordan Poole,Under,13.5,1.9,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points_rebounds_assists,Darius Acuff Jr.,Over,37.5,1.77,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points_rebounds_assists,Darius Acuff Jr.,Under,37.5,1.98,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points_rebounds_assists,Domantas Sabonis,Over,33.5,1.85,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points_rebounds_assists,Domantas Sabonis,Under,33.5,1.9,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points_rebounds_assists,Zion Williamson,Over,31.5,1.72,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points_rebounds_assists,Zion Williamson,Under,31.5,2.05,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points_rebounds_assists,Jeremiah Fears,Over,29.5,1.75,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_points_rebounds_assists,Jeremiah Fears,Under,29.5,2.02,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Keegan Murray,Over,4.5,1.87,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Keegan Murray,Under,4.5,1.87,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Jeremiah Fears,Over,4.5,1.75,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Jeremiah Fears,Under,4.5,2.02,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,De'Andre Hunter,Over,4.5,1.85,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,De'Andre Hunter,Under,4.5,1.88,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Precious Achiuwa,Over,4.5,1.77,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Precious Achiuwa,Under,4.5,1.98,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Domantas Sabonis,Over,12.5,1.82,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Domantas Sabonis,Under,12.5,1.92,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Saddiq Bey,Over,4.5,2.0,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Saddiq Bey,Under,4.5,1.75,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Darius Acuff Jr.,Over,3.5,2.0,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Darius Acuff Jr.,Under,3.5,1.75,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Derik Queen,Over,7.5,1.87,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Derik Queen,Under,7.5,1.88,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Zion Williamson,Over,5.5,1.88,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_rebounds,Zion Williamson,Under,5.5,1.87,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_threes,Saddiq Bey,Over,1.5,1.64,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_threes,Saddiq Bey,Under,1.5,2.1,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_threes,Darius Acuff Jr.,Over,2.5,1.57,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_threes,Darius Acuff Jr.,Under,2.5,2.2,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_threes,Jeremiah Fears,Over,1.5,1.98,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_threes,Jeremiah Fears,Under,1.5,1.7,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_threes,Jordan Poole,Over,1.5,1.6,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_threes,Jordan Poole,Under,1.5,2.15,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_threes,Keegan Murray,Over,1.5,1.92,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_threes,Keegan Murray,Under,1.5,1.75,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_threes,De'Andre Hunter,Over,1.5,1.48,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,neds,player_threes,De'Andre Hunter,Under,1.5,2.4,2026-12-01T03:03:53Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_assists,Zion Williamson,Over,2.5,1.73,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_assists,Zion Williamson,Under,2.5,2.05,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_assists,Malik Monk,Over,3.5,1.9,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_assists,Malik Monk,Under,3.5,1.83,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_assists,Jordan Poole,Over,2.5,1.73,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_assists,Jordan Poole,Under,2.5,2.05,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_assists,Jeremiah Fears,Over,5.5,1.72,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_assists,Jeremiah Fears,Under,5.5,2.05,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_assists,Darius Acuff Jr.,Over,8.5,2.05,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_assists,Darius Acuff Jr.,Under,8.5,1.72,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_assists,Domantas Sabonis,Over,5.5,2.1,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_assists,Domantas Sabonis,Under,5.5,1.7,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Darius Acuff Jr.,Over,26.5,1.9,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Darius Acuff Jr.,Under,26.5,1.83,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Domantas Sabonis,Over,15.5,1.87,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Domantas Sabonis,Under,15.5,1.87,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Precious Achiuwa,Over,8.5,1.87,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Precious Achiuwa,Under,8.5,1.87,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Malik Monk,Over,10.5,1.88,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Malik Monk,Under,10.5,1.85,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Saddiq Bey,Over,15.5,1.9,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Saddiq Bey,Under,15.5,1.85,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Zion Williamson,Over,23.5,1.82,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Zion Williamson,Under,23.5,1.92,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Jeremiah Fears,Over,19.5,1.9,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Jeremiah Fears,Under,19.5,1.85,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,De'Andre Hunter,Over,16.5,1.9,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,De'Andre Hunter,Under,16.5,1.85,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Keegan Murray,Over,13.5,1.85,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Keegan Murray,Under,13.5,1.9,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Derik Queen,Over,12.5,1.85,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Derik Queen,Under,12.5,1.9,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Jordan Poole,Over,13.5,1.85,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points,Jordan Poole,Under,13.5,1.9,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Darius Acuff Jr.,Over,37.5,1.77,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Darius Acuff Jr.,Under,37.5,1.98,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Domantas Sabonis,Over,33.5,1.85,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Domantas Sabonis,Under,33.5,1.9,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Zion Williamson,Over,31.5,1.72,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Zion Williamson,Under,31.5,2.05,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Jeremiah Fears,Over,29.5,1.75,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_points_rebounds_assists,Jeremiah Fears,Under,29.5,2.02,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Keegan Murray,Over,4.5,1.87,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Keegan Murray,Under,4.5,1.87,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Jeremiah Fears,Over,4.5,1.75,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Jeremiah Fears,Under,4.5,2.02,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,De'Andre Hunter,Over,4.5,1.85,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,De'Andre Hunter,Under,4.5,1.88,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Precious Achiuwa,Over,4.5,1.77,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Precious Achiuwa,Under,4.5,1.98,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Domantas Sabonis,Over,12.5,1.82,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Domantas Sabonis,Under,12.5,1.92,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Saddiq Bey,Over,4.5,2.0,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Saddiq Bey,Under,4.5,1.75,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Darius Acuff Jr.,Over,3.5,2.0,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Darius Acuff Jr.,Under,3.5,1.75,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Derik Queen,Over,7.5,1.87,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Derik Queen,Under,7.5,1.88,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Zion Williamson,Over,5.5,1.88,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_rebounds,Zion Williamson,Under,5.5,1.87,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_threes,Saddiq Bey,Over,1.5,1.64,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_threes,Saddiq Bey,Under,1.5,2.1,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_threes,Darius Acuff Jr.,Over,2.5,1.57,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_threes,Darius Acuff Jr.,Under,2.5,2.2,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_threes,Jeremiah Fears,Over,1.5,1.98,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_threes,Jeremiah Fears,Under,1.5,1.7,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_threes,Jordan Poole,Over,1.5,1.6,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_threes,Jordan Poole,Under,1.5,2.15,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_threes,Keegan Murray,Over,1.5,1.92,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_threes,Keegan Murray,Under,1.5,1.75,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_threes,De'Andre Hunter,Over,1.5,1.48,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,ladbrokes_au,player_threes,De'Andre Hunter,Under,1.5,2.4,2026-12-01T03:04:22Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_assists,Jeremiah Fears,Over,5.5,1.65,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_assists,Jeremiah Fears,Under,5.5,2.15,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_assists,Domantas Sabonis,Over,5.5,2.0,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_assists,Domantas Sabonis,Under,5.5,1.75,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_assists,Darius Acuff Jr.,Over,8.5,2.05,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_assists,Darius Acuff Jr.,Under,8.5,1.7,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_assists,Jordan Poole,Over,2.5,1.67,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_assists,Jordan Poole,Under,2.5,2.15,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Jeremiah Fears,Over,18.5,1.75,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Jeremiah Fears,Under,18.5,2.0,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,De'Andre Hunter,Over,15.5,1.8,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,De'Andre Hunter,Under,15.5,1.95,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Domantas Sabonis,Over,15.5,1.8,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Domantas Sabonis,Under,15.5,1.96,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Zion Williamson,Over,24.5,1.95,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Zion Williamson,Under,24.5,1.82,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Darius Acuff Jr.,Over,26.5,1.94,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Darius Acuff Jr.,Under,26.5,1.81,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Keegan Murray,Over,13.5,1.83,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Keegan Murray,Under,13.5,1.92,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Jordan Poole,Over,13.5,1.8,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Jordan Poole,Under,13.5,1.96,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Derik Queen,Over,12.5,1.83,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Derik Queen,Under,12.5,1.92,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Saddiq Bey,Over,15.5,1.83,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points,Saddiq Bey,Under,15.5,1.92,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Darius Acuff Jr.,Over,29.5,1.11,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Darius Acuff Jr.,Over,34.5,1.4,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Darius Acuff Jr.,Over,39.5,2.1,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Darius Acuff Jr.,Over,44.5,3.8,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Darius Acuff Jr.,Over,49.5,7.5,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Domantas Sabonis,Over,24.5,1.07,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Domantas Sabonis,Over,29.5,1.29,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Domantas Sabonis,Over,34.5,1.86,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Domantas Sabonis,Over,39.5,3.15,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Domantas Sabonis,Over,44.5,5.75,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Jeremiah Fears,Over,19.5,1.05,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Jeremiah Fears,Over,24.5,1.22,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Jeremiah Fears,Over,29.5,1.75,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Jeremiah Fears,Over,34.5,3.1,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Jeremiah Fears,Over,39.5,7.0,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Zion Williamson,Over,19.5,1.02,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Zion Williamson,Over,24.5,1.13,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Zion Williamson,Over,29.5,1.45,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Zion Williamson,Over,34.5,2.2,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Zion Williamson,Over,39.5,4.0,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Saddiq Bey,Over,14.5,1.06,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Saddiq Bey,Over,19.5,1.35,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Saddiq Bey,Over,24.5,2.2,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Saddiq Bey,Over,29.5,4.5,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Saddiq Bey,Over,34.5,10.0,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Jordan Poole,Over,13.5,1.18,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Jordan Poole,Over,15.5,1.35,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Jordan Poole,Over,17.5,1.6,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Jordan Poole,Over,19.5,2.0,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Jordan Poole,Over,21.5,2.63,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Derik Queen,Over,14.5,1.07,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Derik Queen,Over,19.5,1.38,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Derik Queen,Over,24.5,2.3,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_points_rebounds_assists,Derik Queen,Over,29.5,4.8,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Keegan Murray,Over,4.5,1.8,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Keegan Murray,Under,4.5,1.96,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Darius Acuff Jr.,Over,3.5,1.92,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Darius Acuff Jr.,Under,3.5,1.83,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,De'Andre Hunter,Over,4.5,1.75,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,De'Andre Hunter,Under,4.5,2.0,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Domantas Sabonis,Over,13.5,2.0,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Domantas Sabonis,Under,13.5,1.75,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Jeremiah Fears,Over,4.5,1.73,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Jeremiah Fears,Under,4.5,2.0,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Zion Williamson,Over,5.5,1.97,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Zion Williamson,Under,5.5,1.79,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Saddiq Bey,Over,4.5,1.86,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Saddiq Bey,Under,4.5,1.88,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Derik Queen,Over,7.5,1.83,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,betright,player_rebounds,Derik Queen,Under,7.5,1.92,2026-12-01T03:04:01Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Derik Queen,Over,2.5,2.38,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Derik Queen,Under,2.5,1.5,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Zion Williamson,Over,2.5,1.54,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Zion Williamson,Under,2.5,2.28,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Jordan Poole,Over,2.5,1.57,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Jordan Poole,Under,2.5,2.18,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Saddiq Bey,Over,2.5,2.1,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Saddiq Bey,Under,2.5,1.63,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Domantas Sabonis,Over,5.5,2.06,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Domantas Sabonis,Under,5.5,1.66,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Malik Monk,Over,3.5,1.75,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Malik Monk,Under,3.5,1.94,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Darius Acuff Jr.,Over,8.5,2.06,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Darius Acuff Jr.,Under,8.5,1.67,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Jeremiah Fears,Over,6.5,1.85,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_assists,Jeremiah Fears,Under,6.5,1.83,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Jeremiah Fears,Over,18.5,1.87,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Jeremiah Fears,Under,18.5,1.81,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Zion Williamson,Over,22.5,1.83,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Zion Williamson,Under,22.5,1.83,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Domantas Sabonis,Over,15.5,1.76,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Domantas Sabonis,Under,15.5,1.93,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Darius Acuff Jr.,Over,25.5,1.81,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Darius Acuff Jr.,Under,25.5,1.88,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Keegan Murray,Over,13.5,1.83,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Keegan Murray,Under,13.5,1.83,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,De'Andre Hunter,Over,16.5,1.93,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,De'Andre Hunter,Under,16.5,1.75,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Jordan Poole,Over,13.5,1.85,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Jordan Poole,Under,13.5,1.82,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Derik Queen,Over,12.5,1.88,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Derik Queen,Under,12.5,1.79,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Malik Monk,Over,10.5,1.95,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Malik Monk,Under,10.5,1.73,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Saddiq Bey,Over,15.5,1.81,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Saddiq Bey,Under,15.5,1.87,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Precious Achiuwa,Over,9.5,2.0,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points,Precious Achiuwa,Under,9.5,1.7,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Zion Williamson,Over,31.5,1.85,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Zion Williamson,Under,31.5,1.82,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Jeremiah Fears,Over,30.5,1.89,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Jeremiah Fears,Under,30.5,1.78,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Domantas Sabonis,Over,34.5,1.85,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Domantas Sabonis,Under,34.5,1.83,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Derik Queen,Over,22.5,1.83,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Derik Queen,Under,22.5,1.85,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Darius Acuff Jr.,Over,37.5,1.83,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Darius Acuff Jr.,Under,37.5,1.85,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Jordan Poole,Over,19.5,2.0,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Jordan Poole,Under,19.5,1.7,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Saddiq Bey,Over,23.5,1.92,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_points_rebounds_assists,Saddiq Bey,Under,23.5,1.76,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Jordan Poole,Over,1.5,1.63,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Jordan Poole,Under,1.5,2.1,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Domantas Sabonis,Over,12.5,1.8,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Domantas Sabonis,Under,12.5,1.88,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Jeremiah Fears,Over,4.5,1.72,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Jeremiah Fears,Under,4.5,1.96,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,De'Andre Hunter,Over,4.5,1.91,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,De'Andre Hunter,Under,4.5,1.77,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Darius Acuff Jr.,Over,3.5,2.0,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Darius Acuff Jr.,Under,3.5,1.71,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Zion Williamson,Over,5.5,1.88,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Zion Williamson,Under,5.5,1.79,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Saddiq Bey,Over,4.5,1.79,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Saddiq Bey,Under,4.5,1.88,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Keegan Murray,Over,4.5,1.87,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Keegan Murray,Under,4.5,1.82,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Derik Queen,Over,7.5,1.81,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Derik Queen,Under,7.5,1.87,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Precious Achiuwa,Over,5.5,1.74,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_rebounds,Precious Achiuwa,Under,5.5,1.94,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,Keegan Murray,Over,1.5,1.88,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,Keegan Murray,Under,1.5,1.8,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,Jordan Poole,Over,1.5,1.56,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,Jordan Poole,Under,1.5,2.23,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,Jeremiah Fears,Over,1.5,1.78,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,Jeremiah Fears,Under,1.5,1.89,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,Darius Acuff Jr.,Over,2.5,1.6,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,Darius Acuff Jr.,Under,2.5,2.18,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,Saddiq Bey,Over,2.5,2.43,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,Saddiq Bey,Under,2.5,1.48,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,De'Andre Hunter,Over,2.5,2.43,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,De'Andre Hunter,Under,2.5,1.48,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,Malik Monk,Over,1.5,1.88,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,unibet,player_threes,Malik Monk,Under,1.5,1.81,2026-12-01T03:03:46Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Jeremiah Fears,Over,5.5,1.72,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Jeremiah Fears,Under,5.5,2.08,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Darius Acuff Jr.,Over,8.5,2.1,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Darius Acuff Jr.,Under,8.5,1.68,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Zion Williamson,Over,3.5,2.45,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Zion Williamson,Under,3.5,1.52,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Domantas Sabonis,Over,5.5,2.1,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Domantas Sabonis,Under,5.5,1.68,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Malik Monk,Over,3.5,1.84,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Malik Monk,Under,3.5,1.92,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Saddiq Bey,Over,2.5,1.87,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Saddiq Bey,Under,2.5,1.89,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Derik Queen,Over,2.5,2.2,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Derik Queen,Under,2.5,1.6,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Jordan Poole,Over,3.5,2.45,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_assists,Jordan Poole,Under,3.5,1.5,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Jeremiah Fears,Over,18.5,1.93,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Jeremiah Fears,Under,18.5,1.83,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Darius Acuff Jr.,Over,25.5,1.8,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Darius Acuff Jr.,Under,25.5,1.96,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Zion Williamson,Over,23.5,1.76,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Zion Williamson,Under,23.5,2.02,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Domantas Sabonis,Over,15.5,1.76,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Domantas Sabonis,Under,15.5,2.02,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,De'Andre Hunter,Over,15.5,1.8,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,De'Andre Hunter,Under,15.5,1.96,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Keegan Murray,Over,13.5,1.92,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Keegan Murray,Under,13.5,1.84,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Malik Monk,Over,10.5,1.91,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Malik Monk,Under,10.5,1.85,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Saddiq Bey,Over,15.5,1.85,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Saddiq Bey,Under,15.5,1.91,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Derik Queen,Over,12.5,1.96,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Derik Queen,Under,12.5,1.8,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Jordan Poole,Over,14.5,2.0,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Jordan Poole,Under,14.5,1.78,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Precious Achiuwa,Over,8.5,1.8,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Precious Achiuwa,Under,8.5,1.96,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,DeAndre Jordan,Over,3.5,2.05,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,DeAndre Jordan,Under,3.5,1.74,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Bryce McGowens,Over,6.5,1.85,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points,Bryce McGowens,Under,6.5,1.91,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Jeremiah Fears,Over,30.5,1.92,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Jeremiah Fears,Under,30.5,1.83,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Darius Acuff Jr.,Over,38.5,1.91,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Darius Acuff Jr.,Under,38.5,1.85,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Zion Williamson,Over,33.5,1.96,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Zion Williamson,Under,33.5,1.8,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Domantas Sabonis,Over,34.5,1.93,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Domantas Sabonis,Under,34.5,1.83,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Saddiq Bey,Over,23.5,1.96,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Saddiq Bey,Under,23.5,1.8,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Derik Queen,Over,22.5,1.89,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Derik Queen,Under,22.5,1.87,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Jordan Poole,Over,19.5,1.92,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_points_rebounds_assists,Jordan Poole,Under,19.5,1.84,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Jeremiah Fears,Over,4.5,1.72,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Jeremiah Fears,Under,4.5,2.08,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Darius Acuff Jr.,Over,3.5,1.96,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Darius Acuff Jr.,Under,3.5,1.8,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Zion Williamson,Over,5.5,1.93,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Zion Williamson,Under,5.5,1.83,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Domantas Sabonis,Over,12.5,1.89,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Domantas Sabonis,Under,12.5,1.86,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,De'Andre Hunter,Over,4.5,1.8,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,De'Andre Hunter,Under,4.5,1.96,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Keegan Murray,Over,4.5,1.8,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Keegan Murray,Under,4.5,1.96,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Saddiq Bey,Over,4.5,1.88,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Saddiq Bey,Under,4.5,1.88,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Derik Queen,Over,7.5,1.92,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Derik Queen,Under,7.5,1.84,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Precious Achiuwa,Over,5.5,1.76,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,Precious Achiuwa,Under,5.5,2.02,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,DeAndre Jordan,Over,4.5,1.8,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_rebounds,DeAndre Jordan,Under,4.5,1.96,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,Jeremiah Fears,Over,1.5,1.96,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,Jeremiah Fears,Under,1.5,1.8,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,Darius Acuff Jr.,Over,2.5,1.52,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,Darius Acuff Jr.,Under,2.5,2.4,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,De'Andre Hunter,Over,1.5,1.52,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,De'Andre Hunter,Under,1.5,2.4,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,Keegan Murray,Over,1.5,1.88,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,Keegan Murray,Under,1.5,1.88,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,Malik Monk,Over,1.5,2.05,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,Malik Monk,Under,1.5,1.74,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,Saddiq Bey,Over,2.5,2.6,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,Saddiq Bey,Under,2.5,1.45,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,Jordan Poole,Over,1.5,1.52,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,sportsbet,player_threes,Jordan Poole,Under,1.5,2.4,2026-12-01T03:04:59Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Darius Acuff Jr.,Over,7.5,1.75,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Darius Acuff Jr.,Under,7.5,2.0,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,De'Andre Hunter,Over,2.5,2.55,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,De'Andre Hunter,Under,2.5,1.48,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,DeAndre Jordan,Over,0.5,1.52,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,DeAndre Jordan,Under,0.5,2.45,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Derik Queen,Over,2.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Derik Queen,Under,2.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Domantas Sabonis,Over,5.5,2.05,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Domantas Sabonis,Under,5.5,1.72,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Emanuel Sharp,Over,1.5,3.0,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Emanuel Sharp,Under,1.5,1.36,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Jeremiah Fears,Over,6.5,2.3,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Jeremiah Fears,Under,6.5,1.58,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Jordan Poole,Over,3.5,2.3,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Jordan Poole,Under,3.5,1.58,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Keegan Murray,Over,1.5,1.87,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Keegan Murray,Under,1.5,1.87,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Malik Monk,Over,3.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Malik Monk,Under,3.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Precious Achiuwa,Over,1.5,2.7,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Precious Achiuwa,Under,1.5,1.44,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Zion Williamson,Over,2.5,1.75,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_assists,Zion Williamson,Under,2.5,2.0,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Bennedict Mathurin,Over,7.5,2.0,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Bennedict Mathurin,Under,7.5,1.75,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Darius Acuff Jr.,Over,26.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Darius Acuff Jr.,Under,26.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Dylan Cardwell,Over,4.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Dylan Cardwell,Under,4.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,De'Andre Hunter,Over,16.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,De'Andre Hunter,Under,16.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Derik Queen,Over,11.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Derik Queen,Under,11.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Domantas Sabonis,Over,15.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Domantas Sabonis,Under,15.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Emanuel Sharp,Over,6.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Emanuel Sharp,Under,6.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Jeremiah Fears,Over,19.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Jeremiah Fears,Under,19.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Jordan Poole,Over,14.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Jordan Poole,Under,14.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Karlo Matkovic,Over,4.5,2.05,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Karlo Matkovic,Under,4.5,1.72,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Keegan Murray,Over,13.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Keegan Murray,Under,13.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Leaky Black,Over,4.5,1.75,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Leaky Black,Under,4.5,2.0,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Malik Monk,Over,10.5,1.75,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Malik Monk,Under,10.5,2.0,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Precious Achiuwa,Over,9.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Precious Achiuwa,Under,9.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Saddiq Bey,Over,15.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Saddiq Bey,Under,15.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Zion Williamson,Over,23.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points,Zion Williamson,Under,23.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Darius Acuff Jr.,Over,37.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Darius Acuff Jr.,Under,37.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,De'Andre Hunter,Over,23.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,De'Andre Hunter,Under,23.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,DeAndre Jordan,Over,10.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,DeAndre Jordan,Under,10.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Derik Queen,Over,21.5,1.87,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Derik Queen,Under,21.5,1.87,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Domantas Sabonis,Over,33.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Domantas Sabonis,Under,33.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Emanuel Sharp,Over,8.5,1.75,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Emanuel Sharp,Under,8.5,2.0,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Jeremiah Fears,Over,29.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Jeremiah Fears,Under,29.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Jordan Poole,Over,19.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Jordan Poole,Under,19.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Keegan Murray,Over,20.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Keegan Murray,Under,20.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Malik Monk,Over,16.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Malik Monk,Under,16.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Precious Achiuwa,Over,16.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Precious Achiuwa,Under,16.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Saddiq Bey,Over,22.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Saddiq Bey,Under,22.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Zion Williamson,Over,31.5,1.87,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_points_rebounds_assists,Zion Williamson,Under,31.5,1.87,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Darius Acuff Jr.,Over,3.5,2.1,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Darius Acuff Jr.,Under,3.5,1.68,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,De'Andre Hunter,Over,4.5,2.05,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,De'Andre Hunter,Under,4.5,1.72,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,DeAndre Jordan,Over,5.5,2.2,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,DeAndre Jordan,Under,5.5,1.62,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Derik Queen,Over,7.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Derik Queen,Under,7.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Domantas Sabonis,Over,12.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Domantas Sabonis,Under,12.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Emanuel Sharp,Over,1.5,2.05,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Emanuel Sharp,Under,1.5,1.72,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Jeremiah Fears,Over,4.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Jeremiah Fears,Under,4.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Jordan Poole,Over,2.5,2.7,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Jordan Poole,Under,2.5,1.44,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Keegan Murray,Over,4.5,2.0,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Keegan Murray,Under,4.5,1.75,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Malik Monk,Over,1.5,2.05,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Malik Monk,Under,1.5,1.72,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Precious Achiuwa,Over,5.5,1.75,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Precious Achiuwa,Under,5.5,2.0,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Saddiq Bey,Over,4.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Saddiq Bey,Under,4.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Zion Williamson,Over,5.5,2.15,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_rebounds,Zion Williamson,Under,5.5,1.65,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Darius Acuff Jr.,Over,3.5,2.5,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Darius Acuff Jr.,Under,3.5,1.5,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,De'Andre Hunter,Over,2.5,2.25,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,De'Andre Hunter,Under,2.5,1.6,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Derik Queen,Over,0.5,2.3,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Derik Queen,Under,0.5,1.58,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Domantas Sabonis,Over,0.5,3.0,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Domantas Sabonis,Under,0.5,1.36,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Emanuel Sharp,Over,1.5,2.1,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Emanuel Sharp,Under,1.5,1.68,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Jeremiah Fears,Over,1.5,1.8,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Jeremiah Fears,Under,1.5,1.95,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Jordan Poole,Over,2.5,2.75,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Jordan Poole,Under,2.5,1.42,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Keegan Murray,Over,1.5,1.72,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Keegan Murray,Under,1.5,2.05,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Malik Monk,Over,1.5,1.85,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Malik Monk,Under,1.5,1.9,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Precious Achiuwa,Over,0.5,2.65,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Precious Achiuwa,Under,0.5,1.45,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Saddiq Bey,Over,2.5,2.45,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Saddiq Bey,Under,2.5,1.52,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Zion Williamson,Over,0.5,4.2,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
+2026-12-01,14:10,New Orleans Pelicans @ Sacramento Kings,tab,player_threes,Zion Williamson,Under,0.5,1.2,2026-12-01T02:59:39Z,2026-12-01T03:05:00+00:00,5.0
