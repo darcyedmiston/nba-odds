@@ -1049,3 +1049,677 @@ date_melb,tipoff_melb,game,bookmaker,market,player,side,line,odds,last_update,ca
 2026-12-01,11:10,Denver Nuggets @ Detroit Pistons,tab,player_threes,Nikola Jokic,Under,1.5,1.6,2026-12-01T00:04:58Z,2026-12-01T00:05:04+00:00,4.9
 2026-12-01,11:10,Denver Nuggets @ Detroit Pistons,tab,player_threes,Trevon Brazile,Over,0.5,1.52,2026-12-01T00:04:58Z,2026-12-01T00:05:04+00:00,4.9
 2026-12-01,11:10,Denver Nuggets @ Detroit Pistons,tab,player_threes,Trevon Brazile,Under,0.5,2.45,2026-12-01T00:04:58Z,2026-12-01T00:05:04+00:00,4.9
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Alex Caruso,Over,3.5,2.35,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Alex Caruso,Under,3.5,1.55,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Ajay Mitchell,Over,3.5,1.75,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Ajay Mitchell,Under,3.5,2.0,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Bennett Stirtz,Over,1.5,1.72,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Bennett Stirtz,Under,1.5,2.05,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Day'Ron Sharpe,Over,4.5,2.3,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Day'Ron Sharpe,Under,4.5,1.58,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Danny Wolf,Over,1.5,1.68,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Danny Wolf,Under,1.5,2.1,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Egor Demin,Over,2.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Egor Demin,Under,2.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Shai Gilgeous-Alexander,Over,5.5,1.72,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Shai Gilgeous-Alexander,Under,5.5,2.05,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Isaiah Hartenstein,Over,4.5,2.3,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Isaiah Hartenstein,Under,4.5,1.58,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Jared McCain,Over,1.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Jared McCain,Under,1.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Julius Randle,Over,4.5,2.0,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Julius Randle,Under,4.5,1.75,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Kenrich Williams,Over,1.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Kenrich Williams,Under,1.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Mikel Brown Jr.,Over,3.5,1.68,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Mikel Brown Jr.,Under,3.5,2.1,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Michael Porter Jr,Over,2.5,2.55,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Michael Porter Jr,Under,2.5,1.48,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Micah Peavy,Over,1.5,3.1,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Micah Peavy,Under,1.5,1.34,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Noah Clowney,Over,1.5,2.15,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_assists,Noah Clowney,Under,1.5,1.65,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Alex Caruso,Over,8.5,2.0,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Alex Caruso,Under,8.5,1.75,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Ajay Mitchell,Over,19.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Ajay Mitchell,Under,19.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Bennett Stirtz,Over,7.5,2.0,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Bennett Stirtz,Under,7.5,1.75,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Day'Ron Sharpe,Over,9.5,1.75,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Day'Ron Sharpe,Under,9.5,2.0,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Danny Wolf,Over,8.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Danny Wolf,Under,8.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Egor Demin,Over,10.5,1.87,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Egor Demin,Under,10.5,1.87,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Shai Gilgeous-Alexander,Over,30.5,1.87,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Shai Gilgeous-Alexander,Under,30.5,1.87,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Isaiah Hartenstein,Over,10.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Isaiah Hartenstein,Under,10.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Jared McCain,Over,14.5,1.75,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Jared McCain,Under,14.5,2.0,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Julius Randle,Over,20.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Julius Randle,Under,20.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Keon Ellis,Over,5.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Keon Ellis,Under,5.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Kenrich Williams,Over,8.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Kenrich Williams,Under,8.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Mikel Brown Jr.,Over,13.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Mikel Brown Jr.,Under,13.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Michael Porter Jr,Over,19.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Michael Porter Jr,Under,19.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Micah Peavy,Over,6.5,1.75,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Micah Peavy,Under,6.5,2.0,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Noah Clowney,Over,8.5,2.0,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points,Noah Clowney,Under,8.5,1.75,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Alex Caruso,Over,14.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Alex Caruso,Under,14.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Ajay Mitchell,Over,27.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Ajay Mitchell,Under,27.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Bennett Stirtz,Over,11.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Bennett Stirtz,Under,11.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Day'Ron Sharpe,Over,22.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Day'Ron Sharpe,Under,22.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Danny Wolf,Over,14.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Danny Wolf,Under,14.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Egor Demin,Over,15.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Egor Demin,Under,15.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Shai Gilgeous-Alexander,Over,40.5,1.87,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Shai Gilgeous-Alexander,Under,40.5,1.87,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Isaiah Hartenstein,Over,26.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Isaiah Hartenstein,Under,26.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Jared McCain,Over,19.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Jared McCain,Under,19.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Julius Randle,Over,30.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Julius Randle,Under,30.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Kenrich Williams,Over,15.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Kenrich Williams,Under,15.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Mikel Brown Jr.,Over,19.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Mikel Brown Jr.,Under,19.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Michael Porter Jr,Over,27.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Michael Porter Jr,Under,27.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Micah Peavy,Over,12.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Micah Peavy,Under,12.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Noah Clowney,Over,13.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_points_rebounds_assists,Noah Clowney,Under,13.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Alex Caruso,Over,3.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Alex Caruso,Under,3.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Ajay Mitchell,Over,3.5,1.72,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Ajay Mitchell,Under,3.5,2.05,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Bennett Stirtz,Over,2.5,2.4,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Bennett Stirtz,Under,2.5,1.53,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Day'Ron Sharpe,Over,8.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Day'Ron Sharpe,Under,8.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Danny Wolf,Over,4.5,1.87,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Danny Wolf,Under,4.5,1.87,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Egor Demin,Over,2.5,2.1,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Egor Demin,Under,2.5,1.68,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Shai Gilgeous-Alexander,Over,4.5,2.35,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Shai Gilgeous-Alexander,Under,4.5,1.55,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Isaiah Hartenstein,Over,11.5,1.85,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Isaiah Hartenstein,Under,11.5,1.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Jared McCain,Over,3.5,2.2,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Jared McCain,Under,3.5,1.62,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Julius Randle,Over,6.5,2.1,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Julius Randle,Under,6.5,1.68,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Kenrich Williams,Over,5.5,2.35,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Kenrich Williams,Under,5.5,1.55,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Mikel Brown Jr.,Over,2.5,2.35,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Mikel Brown Jr.,Under,2.5,1.55,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Michael Porter Jr,Over,6.5,2.05,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Michael Porter Jr,Under,6.5,1.72,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Micah Peavy,Over,4.5,2.05,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Micah Peavy,Under,4.5,1.72,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Noah Clowney,Over,4.5,2.4,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_rebounds,Noah Clowney,Under,4.5,1.53,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Alex Caruso,Over,1.5,2.05,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Alex Caruso,Under,1.5,1.72,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Ajay Mitchell,Over,1.5,2.65,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Ajay Mitchell,Under,1.5,1.45,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Bennett Stirtz,Over,1.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Bennett Stirtz,Under,1.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Day'Ron Sharpe,Over,0.5,2.9,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Day'Ron Sharpe,Under,0.5,1.38,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Danny Wolf,Over,1.5,2.1,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Danny Wolf,Under,1.5,1.68,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Egor Demin,Over,2.5,2.35,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Egor Demin,Under,2.5,1.55,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Jared McCain,Over,2.5,2.05,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Jared McCain,Under,2.5,1.72,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Julius Randle,Over,1.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Julius Randle,Under,1.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Kenrich Williams,Over,1.5,2.1,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Kenrich Williams,Under,1.5,1.68,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Mikel Brown Jr.,Over,2.5,2.35,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Mikel Brown Jr.,Under,2.5,1.55,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Michael Porter Jr,Over,2.5,1.68,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Michael Porter Jr,Under,2.5,2.1,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Micah Peavy,Over,0.5,1.5,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Micah Peavy,Under,0.5,2.5,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Noah Clowney,Over,1.5,1.95,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,tab,player_threes,Noah Clowney,Under,1.5,1.8,2026-12-01T00:34:16Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Julius Randle,Over,4.5,1.98,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Julius Randle,Under,4.5,1.77,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Day'Ron Sharpe,Over,4.5,2.15,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Day'Ron Sharpe,Under,4.5,1.65,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Shai Gilgeous-Alexander,Over,5.5,1.77,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Shai Gilgeous-Alexander,Under,5.5,1.98,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Ajay Mitchell,Over,3.5,1.7,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Ajay Mitchell,Under,3.5,2.05,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Alex Caruso,Over,2.5,1.75,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Alex Caruso,Under,2.5,2.0,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Egor Demin,Over,2.5,1.85,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Egor Demin,Under,2.5,1.88,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Mikel Brown Jr.,Over,3.5,1.82,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Mikel Brown Jr.,Under,3.5,1.92,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Isaiah Hartenstein,Over,4.5,2.1,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_assists,Isaiah Hartenstein,Under,4.5,1.68,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Jared McCain,Over,14.5,1.85,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Jared McCain,Under,14.5,1.9,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Alex Caruso,Over,7.5,1.82,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Alex Caruso,Under,7.5,1.92,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Egor Demin,Over,10.5,1.9,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Egor Demin,Under,10.5,1.85,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Isaiah Hartenstein,Over,9.5,1.8,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Isaiah Hartenstein,Under,9.5,1.94,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Kenrich Williams,Over,9.5,1.9,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Kenrich Williams,Under,9.5,1.83,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Julius Randle,Over,19.5,1.85,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Julius Randle,Under,19.5,1.88,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Day'Ron Sharpe,Over,9.5,1.9,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Day'Ron Sharpe,Under,9.5,1.85,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Bennett Stirtz,Over,7.5,1.96,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Bennett Stirtz,Under,7.5,1.78,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Mikel Brown Jr.,Over,13.5,1.91,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Mikel Brown Jr.,Under,13.5,1.83,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Ajay Mitchell,Over,18.5,1.87,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Ajay Mitchell,Under,18.5,1.88,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Noah Clowney,Over,8.5,1.92,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Noah Clowney,Under,8.5,1.82,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Danny Wolf,Over,7.5,1.83,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Danny Wolf,Under,7.5,1.91,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Shai Gilgeous-Alexander,Over,30.5,1.87,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Shai Gilgeous-Alexander,Under,30.5,1.87,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Michael Porter Jr,Over,18.5,1.9,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points,Michael Porter Jr,Under,18.5,1.85,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Isaiah Hartenstein,Over,24.5,1.7,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Isaiah Hartenstein,Under,24.5,2.1,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Egor Demin,Over,14.5,1.68,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Egor Demin,Under,14.5,2.1,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Shai Gilgeous-Alexander,Over,40.5,1.82,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Shai Gilgeous-Alexander,Under,40.5,1.92,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Julius Randle,Over,29.5,1.77,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Julius Randle,Under,29.5,1.98,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Ajay Mitchell,Over,26.5,1.83,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Ajay Mitchell,Under,26.5,1.9,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Alex Caruso,Over,13.5,1.7,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Alex Caruso,Under,13.5,2.05,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Day'Ron Sharpe,Over,21.5,1.73,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_points_rebounds_assists,Day'Ron Sharpe,Under,21.5,2.05,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Julius Randle,Over,5.5,1.73,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Julius Randle,Under,5.5,2.02,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Danny Wolf,Over,4.5,1.87,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Danny Wolf,Under,4.5,1.88,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Jared McCain,Over,3.5,2.1,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Jared McCain,Under,3.5,1.67,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Isaiah Hartenstein,Over,11.5,2.02,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Isaiah Hartenstein,Under,11.5,1.75,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Noah Clowney,Over,4.5,2.05,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Noah Clowney,Under,4.5,1.73,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Shai Gilgeous-Alexander,Over,4.5,2.1,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Shai Gilgeous-Alexander,Under,4.5,1.68,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Day'Ron Sharpe,Over,8.5,1.94,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Day'Ron Sharpe,Under,8.5,1.8,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Egor Demin,Over,2.5,2.05,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Egor Demin,Under,2.5,1.7,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Michael Porter Jr,Over,6.5,2.1,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Michael Porter Jr,Under,6.5,1.7,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Ajay Mitchell,Over,3.5,1.7,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Ajay Mitchell,Under,3.5,2.1,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Kenrich Williams,Over,4.5,1.88,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Kenrich Williams,Under,4.5,1.87,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Alex Caruso,Over,3.5,1.95,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_rebounds,Alex Caruso,Under,3.5,1.8,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Shai Gilgeous-Alexander,Over,2.5,2.15,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Shai Gilgeous-Alexander,Under,2.5,1.6,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Egor Demin,Over,1.5,1.52,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Egor Demin,Under,1.5,2.3,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Mikel Brown Jr.,Over,1.5,1.48,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Mikel Brown Jr.,Under,1.5,2.4,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Danny Wolf,Over,1.5,2.05,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Danny Wolf,Under,1.5,1.65,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Julius Randle,Over,1.5,2.1,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Julius Randle,Under,1.5,1.64,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Jared McCain,Over,2.5,2.2,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Jared McCain,Under,2.5,1.58,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Bennett Stirtz,Over,1.5,1.92,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Bennett Stirtz,Under,1.5,1.75,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Michael Porter Jr,Over,2.5,1.55,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,ladbrokes_au,player_threes,Michael Porter Jr,Under,2.5,2.25,2026-12-01T00:34:01Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Julius Randle,Over,4.5,1.98,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Julius Randle,Under,4.5,1.78,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Shai Gilgeous-Alexander,Over,5.5,1.68,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Shai Gilgeous-Alexander,Under,5.5,2.1,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Mikel Brown Jr.,Over,3.5,1.8,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Mikel Brown Jr.,Under,3.5,1.96,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Day'Ron Sharpe,Over,3.5,1.65,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Day'Ron Sharpe,Under,3.5,2.15,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Isaiah Hartenstein,Over,3.5,1.62,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Isaiah Hartenstein,Under,3.5,2.2,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Ajay Mitchell,Over,3.5,1.67,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Ajay Mitchell,Under,3.5,2.15,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Alex Caruso,Over,2.5,1.62,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_assists,Alex Caruso,Under,2.5,2.2,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Julius Randle,Over,19.5,1.8,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Julius Randle,Under,19.5,1.96,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Isaiah Hartenstein,Over,9.5,1.8,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Isaiah Hartenstein,Under,9.5,1.96,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Egor Demin,Over,10.5,1.98,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Egor Demin,Under,10.5,1.78,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Kenrich Williams,Over,8.5,1.75,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Kenrich Williams,Under,8.5,2.0,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Day'Ron Sharpe,Over,9.5,1.98,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Day'Ron Sharpe,Under,9.5,1.78,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Mikel Brown Jr.,Over,13.5,2.0,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Mikel Brown Jr.,Under,13.5,1.78,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Ajay Mitchell,Over,19.5,1.96,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Ajay Mitchell,Under,19.5,1.8,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Jared McCain,Over,14.5,1.88,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Jared McCain,Under,14.5,1.88,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Michael Porter Jr,Over,19.5,1.98,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Michael Porter Jr,Under,19.5,1.78,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Shai Gilgeous-Alexander,Over,31.5,1.94,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points,Shai Gilgeous-Alexander,Under,31.5,1.81,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Mikel Brown Jr.,Over,15.5,1.3,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Mikel Brown Jr.,Over,17.5,1.55,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Mikel Brown Jr.,Over,19.5,1.92,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Mikel Brown Jr.,Over,21.5,2.5,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Mikel Brown Jr.,Over,23.5,3.4,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Michael Porter Jr,Over,14.5,1.01,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Michael Porter Jr,Over,19.5,1.11,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Michael Porter Jr,Over,24.5,1.44,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Michael Porter Jr,Over,29.5,2.3,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Michael Porter Jr,Over,34.5,4.5,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Julius Randle,Over,19.5,1.04,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Julius Randle,Over,24.5,1.21,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Julius Randle,Over,29.5,1.73,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Julius Randle,Over,34.5,3.0,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Julius Randle,Over,39.5,5.25,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Day'Ron Sharpe,Over,14.5,1.09,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Day'Ron Sharpe,Over,19.5,1.46,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Day'Ron Sharpe,Over,24.5,2.63,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Day'Ron Sharpe,Over,29.5,4.75,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Shai Gilgeous-Alexander,Over,29.5,1.05,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Shai Gilgeous-Alexander,Over,34.5,1.2,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Shai Gilgeous-Alexander,Over,39.5,1.57,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Shai Gilgeous-Alexander,Over,44.5,2.4,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Shai Gilgeous-Alexander,Over,49.5,4.6,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Isaiah Hartenstein,Over,14.5,1.02,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Isaiah Hartenstein,Over,19.5,1.17,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Isaiah Hartenstein,Over,24.5,1.68,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Isaiah Hartenstein,Over,29.5,3.2,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Isaiah Hartenstein,Over,34.5,7.5,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Ajay Mitchell,Over,14.5,1.01,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Ajay Mitchell,Over,19.5,1.1,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Ajay Mitchell,Over,24.5,1.45,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Ajay Mitchell,Over,29.5,2.4,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Ajay Mitchell,Over,34.5,5.25,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Egor Demin,Over,11.5,1.29,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Egor Demin,Over,13.5,1.55,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Egor Demin,Over,15.5,1.96,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Egor Demin,Over,17.5,2.6,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Egor Demin,Over,19.5,3.6,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Alex Caruso,Over,9.5,1.14,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Alex Caruso,Over,11.5,1.32,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Alex Caruso,Over,13.5,1.62,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Alex Caruso,Over,15.5,2.05,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_points_rebounds_assists,Alex Caruso,Over,17.5,3.0,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Michael Porter Jr,Over,6.5,1.96,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Michael Porter Jr,Under,6.5,1.8,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Kenrich Williams,Over,4.5,1.78,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Kenrich Williams,Under,4.5,1.98,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Isaiah Hartenstein,Over,11.5,1.94,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Isaiah Hartenstein,Under,11.5,1.83,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Julius Randle,Over,5.5,1.68,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Julius Randle,Under,5.5,2.1,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Day'Ron Sharpe,Over,8.5,1.9,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Day'Ron Sharpe,Under,8.5,1.86,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Alex Caruso,Over,3.5,1.86,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Alex Caruso,Under,3.5,1.91,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Shai Gilgeous-Alexander,Over,4.5,2.15,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Shai Gilgeous-Alexander,Under,4.5,1.65,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Jared McCain,Over,3.5,2.1,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Jared McCain,Under,3.5,1.7,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Ajay Mitchell,Over,3.5,1.6,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Ajay Mitchell,Under,3.5,2.25,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Noah Clowney,Over,4.5,2.25,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,betright,player_rebounds,Noah Clowney,Under,4.5,1.6,2026-12-01T00:34:54Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Julius Randle,Over,4.5,1.98,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Julius Randle,Under,4.5,1.77,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Day'Ron Sharpe,Over,4.5,2.15,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Day'Ron Sharpe,Under,4.5,1.65,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Shai Gilgeous-Alexander,Over,5.5,1.77,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Shai Gilgeous-Alexander,Under,5.5,1.98,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Ajay Mitchell,Over,3.5,1.7,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Ajay Mitchell,Under,3.5,2.05,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Alex Caruso,Over,2.5,1.75,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Alex Caruso,Under,2.5,2.0,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Egor Demin,Over,2.5,1.85,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Egor Demin,Under,2.5,1.88,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Mikel Brown Jr.,Over,3.5,1.82,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Mikel Brown Jr.,Under,3.5,1.92,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Isaiah Hartenstein,Over,4.5,2.1,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_assists,Isaiah Hartenstein,Under,4.5,1.68,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Jared McCain,Over,14.5,1.85,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Jared McCain,Under,14.5,1.9,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Alex Caruso,Over,7.5,1.82,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Alex Caruso,Under,7.5,1.92,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Egor Demin,Over,10.5,1.9,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Egor Demin,Under,10.5,1.85,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Isaiah Hartenstein,Over,9.5,1.8,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Isaiah Hartenstein,Under,9.5,1.94,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Kenrich Williams,Over,9.5,1.9,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Kenrich Williams,Under,9.5,1.83,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Julius Randle,Over,19.5,1.85,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Julius Randle,Under,19.5,1.88,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Day'Ron Sharpe,Over,9.5,1.9,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Day'Ron Sharpe,Under,9.5,1.85,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Bennett Stirtz,Over,7.5,1.96,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Bennett Stirtz,Under,7.5,1.78,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Mikel Brown Jr.,Over,13.5,1.91,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Mikel Brown Jr.,Under,13.5,1.83,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Ajay Mitchell,Over,18.5,1.87,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Ajay Mitchell,Under,18.5,1.88,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Noah Clowney,Over,8.5,1.92,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Noah Clowney,Under,8.5,1.82,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Danny Wolf,Over,7.5,1.83,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Danny Wolf,Under,7.5,1.91,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Shai Gilgeous-Alexander,Over,30.5,1.87,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Shai Gilgeous-Alexander,Under,30.5,1.87,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Michael Porter Jr,Over,18.5,1.9,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points,Michael Porter Jr,Under,18.5,1.85,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Isaiah Hartenstein,Over,24.5,1.7,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Isaiah Hartenstein,Under,24.5,2.1,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Egor Demin,Over,14.5,1.68,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Egor Demin,Under,14.5,2.1,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Shai Gilgeous-Alexander,Over,40.5,1.82,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Shai Gilgeous-Alexander,Under,40.5,1.92,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Julius Randle,Over,29.5,1.77,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Julius Randle,Under,29.5,1.98,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Ajay Mitchell,Over,26.5,1.83,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Ajay Mitchell,Under,26.5,1.9,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Alex Caruso,Over,13.5,1.7,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Alex Caruso,Under,13.5,2.05,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Day'Ron Sharpe,Over,21.5,1.73,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_points_rebounds_assists,Day'Ron Sharpe,Under,21.5,2.05,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Julius Randle,Over,5.5,1.73,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Julius Randle,Under,5.5,2.02,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Danny Wolf,Over,4.5,1.87,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Danny Wolf,Under,4.5,1.88,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Jared McCain,Over,3.5,2.1,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Jared McCain,Under,3.5,1.67,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Isaiah Hartenstein,Over,11.5,2.02,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Isaiah Hartenstein,Under,11.5,1.75,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Noah Clowney,Over,4.5,2.05,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Noah Clowney,Under,4.5,1.73,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Shai Gilgeous-Alexander,Over,4.5,2.1,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Shai Gilgeous-Alexander,Under,4.5,1.68,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Day'Ron Sharpe,Over,8.5,1.94,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Day'Ron Sharpe,Under,8.5,1.8,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Egor Demin,Over,2.5,2.05,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Egor Demin,Under,2.5,1.7,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Michael Porter Jr,Over,6.5,2.1,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Michael Porter Jr,Under,6.5,1.7,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Ajay Mitchell,Over,3.5,1.7,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Ajay Mitchell,Under,3.5,2.1,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Kenrich Williams,Over,4.5,1.88,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Kenrich Williams,Under,4.5,1.87,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Alex Caruso,Over,3.5,1.95,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_rebounds,Alex Caruso,Under,3.5,1.8,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Shai Gilgeous-Alexander,Over,2.5,2.15,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Shai Gilgeous-Alexander,Under,2.5,1.6,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Egor Demin,Over,1.5,1.52,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Egor Demin,Under,1.5,2.3,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Mikel Brown Jr.,Over,1.5,1.48,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Mikel Brown Jr.,Under,1.5,2.4,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Danny Wolf,Over,1.5,2.05,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Danny Wolf,Under,1.5,1.65,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Julius Randle,Over,1.5,2.1,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Julius Randle,Under,1.5,1.64,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Jared McCain,Over,2.5,2.2,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Jared McCain,Under,2.5,1.58,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Bennett Stirtz,Over,1.5,1.92,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Bennett Stirtz,Under,1.5,1.75,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Michael Porter Jr,Over,2.5,1.55,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,neds,player_threes,Michael Porter Jr,Under,2.5,2.25,2026-12-01T00:34:49Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Ajay Mitchell,Over,3.5,1.69,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Ajay Mitchell,Under,3.5,2.15,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Alex Caruso,Over,2.5,1.63,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Alex Caruso,Under,2.5,2.25,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Day'Ron Sharpe,Over,3.5,1.63,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Day'Ron Sharpe,Under,3.5,2.25,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Isaiah Hartenstein,Over,4.5,2.25,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Isaiah Hartenstein,Under,4.5,1.63,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Jared McCain,Over,1.5,1.74,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Jared McCain,Under,1.5,2.05,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Julius Randle,Over,4.5,1.95,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Julius Randle,Under,4.5,1.8,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Mikel Brown Jr.,Over,3.5,1.77,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Mikel Brown Jr.,Under,3.5,2.0,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Shai Gilgeous-Alexander,Over,5.5,1.8,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_assists,Shai Gilgeous-Alexander,Under,5.5,1.95,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Ajay Mitchell,Over,18.5,1.83,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Ajay Mitchell,Under,18.5,1.9,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Alex Caruso,Over,8.5,1.95,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Alex Caruso,Under,8.5,1.8,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Bennett Stirtz,Over,6.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Bennett Stirtz,Under,6.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Danny Wolf,Over,7.5,1.83,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Danny Wolf,Under,7.5,1.9,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Day'Ron Sharpe,Over,9.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Day'Ron Sharpe,Under,9.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Egor Demin,Over,10.5,1.95,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Egor Demin,Under,10.5,1.8,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Isaiah Hartenstein,Over,9.5,1.8,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Isaiah Hartenstein,Under,9.5,1.95,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Jared McCain,Over,14.5,1.8,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Jared McCain,Under,14.5,1.95,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Julius Randle,Over,19.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Julius Randle,Under,19.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Kenrich Williams,Over,8.5,1.8,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Kenrich Williams,Under,8.5,1.95,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Michael Porter Jr,Over,18.5,1.83,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Michael Porter Jr,Under,18.5,1.9,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Mikel Brown Jr.,Over,12.5,1.8,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Mikel Brown Jr.,Under,12.5,1.95,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Noah Clowney,Over,7.5,1.77,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Noah Clowney,Under,7.5,2.0,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Shai Gilgeous-Alexander,Over,30.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points,Shai Gilgeous-Alexander,Under,30.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Ajay Mitchell,Over,26.5,1.8,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Ajay Mitchell,Under,26.5,1.95,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Alex Caruso,Over,15.5,1.9,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Alex Caruso,Under,15.5,1.83,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Day'Ron Sharpe,Over,22.5,1.83,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Day'Ron Sharpe,Under,22.5,1.9,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Egor Demin,Over,15.5,1.9,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Egor Demin,Under,15.5,1.83,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Isaiah Hartenstein,Over,25.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Isaiah Hartenstein,Under,25.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Jared McCain,Over,20.5,1.9,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Jared McCain,Under,20.5,1.83,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Julius Randle,Over,30.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Julius Randle,Under,30.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Kenrich Williams,Over,15.5,1.9,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Kenrich Williams,Under,15.5,1.83,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Shai Gilgeous-Alexander,Over,40.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_points_rebounds_assists,Shai Gilgeous-Alexander,Under,40.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Ajay Mitchell,Over,3.5,1.67,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Ajay Mitchell,Under,3.5,2.2,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Alex Caruso,Over,3.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Alex Caruso,Under,3.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Danny Wolf,Over,4.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Danny Wolf,Under,4.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Day'Ron Sharpe,Over,8.5,1.8,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Day'Ron Sharpe,Under,8.5,1.95,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Isaiah Hartenstein,Over,11.5,2.05,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Isaiah Hartenstein,Under,11.5,1.74,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Jared McCain,Over,3.5,2.1,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Jared McCain,Under,3.5,1.71,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Julius Randle,Over,6.5,2.15,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Julius Randle,Under,6.5,1.69,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Kenrich Williams,Over,4.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Kenrich Williams,Under,4.5,1.87,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Michael Porter Jr,Over,6.5,2.05,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Michael Porter Jr,Under,6.5,1.74,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Noah Clowney,Over,3.5,1.69,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Noah Clowney,Under,3.5,2.15,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Shai Gilgeous-Alexander,Over,4.5,2.25,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_rebounds,Shai Gilgeous-Alexander,Under,4.5,1.63,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Kenrich Williams,Over,1.5,2.25,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Kenrich Williams,Under,1.5,1.63,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Michael Porter Jr,Over,2.5,1.74,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Michael Porter Jr,Under,2.5,2.05,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Day'Ron Sharpe,Over,0.5,3.2,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Day'Ron Sharpe,Under,0.5,1.33,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Jared McCain,Over,2.5,2.3,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Jared McCain,Under,2.5,1.59,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Ajay Mitchell,Over,1.5,2.5,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Ajay Mitchell,Under,1.5,1.5,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Julius Randle,Over,1.5,2.0,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Julius Randle,Under,1.5,1.77,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Egor Demin,Over,1.5,1.53,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Egor Demin,Under,1.5,2.45,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Mikel Brown Jr.,Over,2.5,2.35,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Mikel Brown Jr.,Under,2.5,1.57,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Alex Caruso,Over,1.5,2.1,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Alex Caruso,Under,1.5,1.71,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Shai Gilgeous-Alexander,Over,2.5,2.15,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Shai Gilgeous-Alexander,Under,2.5,1.69,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Bennett Stirtz,Over,1.5,1.83,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Bennett Stirtz,Under,1.5,1.9,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Danny Wolf,Over,1.5,2.0,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Danny Wolf,Under,1.5,1.77,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Noah Clowney,Over,1.5,2.1,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,pointsbetau,player_threes,Noah Clowney,Under,1.5,1.71,2026-12-01T00:33:57Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Shai Gilgeous-Alexander,Over,5.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Shai Gilgeous-Alexander,Under,5.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Ajay Mitchell,Over,3.5,1.68,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Ajay Mitchell,Under,3.5,2.1,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Isaiah Hartenstein,Over,4.5,2.25,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Isaiah Hartenstein,Under,4.5,1.58,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Alex Caruso,Over,2.5,1.68,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Alex Caruso,Under,2.5,2.1,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Julius Randle,Over,4.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Julius Randle,Under,4.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Day'Ron Sharpe,Over,4.5,2.3,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Day'Ron Sharpe,Under,4.5,1.56,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Mikel Brown Jr.,Over,3.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Mikel Brown Jr.,Under,3.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Egor Demin,Over,2.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Egor Demin,Under,2.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Jared McCain,Over,1.5,1.85,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Jared McCain,Under,1.5,1.92,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Kenrich Williams,Over,1.5,1.88,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_assists,Kenrich Williams,Under,1.5,1.88,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Shai Gilgeous-Alexander,Over,30.5,1.87,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Shai Gilgeous-Alexander,Under,30.5,1.89,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Ajay Mitchell,Over,18.5,1.78,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Ajay Mitchell,Under,18.5,2.0,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Isaiah Hartenstein,Over,9.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Isaiah Hartenstein,Under,9.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Bennett Stirtz,Over,6.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Bennett Stirtz,Under,6.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Alex Caruso,Over,8.5,2.05,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Alex Caruso,Under,8.5,1.74,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Jared McCain,Over,14.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Jared McCain,Under,14.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Kenrich Williams,Over,8.5,1.83,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Kenrich Williams,Under,8.5,1.93,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Julius Randle,Over,19.5,1.87,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Julius Randle,Under,19.5,1.89,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Day'Ron Sharpe,Over,9.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Day'Ron Sharpe,Under,9.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Michael Porter Jr,Over,18.5,1.84,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Michael Porter Jr,Under,18.5,1.92,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Mikel Brown Jr.,Over,13.5,2.0,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Mikel Brown Jr.,Under,13.5,1.78,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Danny Wolf,Over,7.5,1.88,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Danny Wolf,Under,7.5,1.88,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Egor Demin,Over,10.5,2.0,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Egor Demin,Under,10.5,1.78,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Noah Clowney,Over,8.5,2.05,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points,Noah Clowney,Under,8.5,1.74,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Shai Gilgeous-Alexander,Over,40.5,1.85,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Shai Gilgeous-Alexander,Under,40.5,1.91,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Kenrich Williams,Over,15.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Kenrich Williams,Under,15.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Ajay Mitchell,Over,27.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Ajay Mitchell,Under,27.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Isaiah Hartenstein,Over,25.5,1.93,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Isaiah Hartenstein,Under,25.5,1.83,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Alex Caruso,Over,14.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Alex Caruso,Under,14.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Julius Randle,Over,30.5,1.87,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Julius Randle,Under,30.5,1.89,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Day'Ron Sharpe,Over,22.5,1.87,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Day'Ron Sharpe,Under,22.5,1.88,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Michael Porter Jr,Over,27.5,1.91,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Michael Porter Jr,Under,27.5,1.85,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Mikel Brown Jr.,Over,19.5,1.91,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Mikel Brown Jr.,Under,19.5,1.85,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Egor Demin,Over,15.5,1.9,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Egor Demin,Under,15.5,1.86,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Danny Wolf,Over,14.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Danny Wolf,Under,14.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Jared McCain,Over,20.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_points_rebounds_assists,Jared McCain,Under,20.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Shai Gilgeous-Alexander,Over,4.5,2.2,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Shai Gilgeous-Alexander,Under,4.5,1.6,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Ajay Mitchell,Over,3.5,1.68,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Ajay Mitchell,Under,3.5,2.1,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Isaiah Hartenstein,Over,11.5,2.05,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Isaiah Hartenstein,Under,11.5,1.74,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Alex Caruso,Over,3.5,1.86,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Alex Caruso,Under,3.5,1.9,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Jared McCain,Over,3.5,2.1,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Jared McCain,Under,3.5,1.68,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Kenrich Williams,Over,4.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Kenrich Williams,Under,4.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Julius Randle,Over,5.5,1.68,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Julius Randle,Under,5.5,2.1,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Day'Ron Sharpe,Over,8.5,1.85,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Day'Ron Sharpe,Under,8.5,1.91,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Michael Porter Jr,Over,6.5,2.1,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Michael Porter Jr,Under,6.5,1.68,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Mikel Brown Jr.,Over,2.5,2.15,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Mikel Brown Jr.,Under,2.5,1.64,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Danny Wolf,Over,4.5,1.86,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Danny Wolf,Under,4.5,1.9,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Egor Demin,Over,2.5,2.05,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Egor Demin,Under,2.5,1.74,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Noah Clowney,Over,4.5,2.25,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_rebounds,Noah Clowney,Under,4.5,1.58,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Shai Gilgeous-Alexander,Over,2.5,2.15,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Shai Gilgeous-Alexander,Under,2.5,1.64,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Ajay Mitchell,Over,1.5,2.6,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Ajay Mitchell,Under,1.5,1.44,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Bennett Stirtz,Over,1.5,1.8,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Bennett Stirtz,Under,1.5,1.96,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Alex Caruso,Over,1.5,2.1,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Alex Caruso,Under,1.5,1.68,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Jared McCain,Over,2.5,2.15,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Jared McCain,Under,2.5,1.64,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Kenrich Williams,Over,1.5,2.1,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Kenrich Williams,Under,1.5,1.68,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Julius Randle,Over,1.5,2.08,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Julius Randle,Under,1.5,1.72,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Michael Porter Jr,Over,2.5,1.74,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Michael Porter Jr,Under,2.5,2.05,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Mikel Brown Jr.,Over,2.5,2.3,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Mikel Brown Jr.,Under,2.5,1.58,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Egor Demin,Over,2.5,2.6,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Egor Demin,Under,2.5,1.45,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Noah Clowney,Over,1.5,2.1,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Noah Clowney,Under,1.5,1.68,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Danny Wolf,Over,1.5,2.1,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
+2026-12-01,11:40,Oklahoma City Thunder @ Brooklyn Nets,sportsbet,player_threes,Danny Wolf,Under,1.5,1.68,2026-12-01T00:34:31Z,2026-12-01T00:35:00+00:00,5.0
