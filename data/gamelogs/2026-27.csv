@@ -8566,3 +8566,52 @@ season,date_us,game_id,team,team_name,opp,opp_name,home,player_id,player,player_
 2026-27,2026-12-03,401910089,UTAH,Utah Jazz,POR,Portland Trail Blazers,0,4684793,Kyle Filipowski,kyle filipowski,0,0,13,0,4,0,0,4,109,118
 2026-27,2026-12-03,401910089,UTAH,Utah Jazz,POR,Portland Trail Blazers,0,4277919,Mo Bamba,mo bamba,0,1,0,0,0,0,0,0,109,118
 2026-27,2026-12-03,401910089,UTAH,Utah Jazz,POR,Portland Trail Blazers,0,3133602,Svi Mykhailiuk,svi mykhailiuk,0,1,0,0,0,0,0,0,109,118
+2026-27,2026-12-04,401909450,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,1,4397183,Aaron Wiggins,aaron wiggins,0,0,31,18,7,3,2,28,107,98
+2026-27,2026-12-04,401909450,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,1,4280151,Corey Kispert,corey kispert,0,0,19,7,6,1,1,14,107,98
+2026-27,2026-12-04,401909450,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,1,2578185,Dorian Finney-Smith,dorian finney smith,0,1,0,0,0,0,0,0,107,98
+2026-27,2026-12-04,401909450,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,1,4869342,Dyson Daniels,dyson daniels,1,0,38,17,10,3,1,30,107,98
+2026-27,2026-12-04,401909450,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,1,4701230,Jalen Johnson,jalen johnson,1,0,34,23,9,6,0,38,107,98
+2026-27,2026-12-04,401909450,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,1,3146557,Jock Landale,jock landale,0,0,4,2,0,0,0,2,107,98
+2026-27,2026-12-04,401909450,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,1,5149077,Kingston Flemings,kingston flemings,1,0,31,4,6,9,0,19,107,98
+2026-27,2026-12-04,401909450,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,1,4397020,Luguentz Dort,luguentz dort,0,0,4,3,0,0,1,3,107,98
+2026-27,2026-12-04,401909450,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,1,4278039,Nickeil Alexander-Walker,nickeil alexander walker,1,0,31,21,3,2,3,26,107,98
+2026-27,2026-12-04,401909450,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,1,4431680,Onyeka Okongwu,onyeka okongwu,1,0,28,10,4,2,0,16,107,98
+2026-27,2026-12-04,401909450,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,1,4431941,RayJ Dennis,rayj dennis,0,1,0,0,0,0,0,0,107,98
+2026-27,2026-12-04,401909450,ATL,Atlanta Hawks,PHI,Philadelphia 76ers,1,5106262,Zuby Ejiofor,zuby ejiofor,0,0,20,2,4,3,0,9,107,98
+2026-27,2026-12-04,401909450,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,0,5105637,Adem Bona,adem bona,0,0,13,0,2,0,0,2,98,107
+2026-27,2026-12-04,401909450,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,0,4351851,Anfernee Simons,anfernee simons,0,0,20,0,0,2,0,2,98,107
+2026-27,2026-12-04,401909450,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,0,4870562,Dominick Barlow,dominick barlow,1,0,25,8,5,0,0,13,98,107
+2026-27,2026-12-04,401909450,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,0,4432446,Jabari Walker,jabari walker,0,0,12,4,4,0,0,8,98,107
+2026-27,2026-12-04,401909450,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,0,3059318,Joel Embiid,joel embiid,1,0,35,24,7,9,2,40,98,107
+2026-27,2026-12-04,401909450,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,0,4711297,Justin Edwards,justin edwards,0,1,0,0,0,0,0,0,98,107
+2026-27,2026-12-04,401909450,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,0,2581018,Kentavious Caldwell-Pope,kentavious caldwell pope,0,0,24,4,0,0,1,4,98,107
+2026-27,2026-12-04,401909450,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,0,4873090,Labaron Philon Jr.,labaron philon,0,1,0,0,0,0,0,0,98,107
+2026-27,2026-12-04,401909450,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,0,1966,LeBron James,lebron james,1,0,36,28,4,4,5,36,98,107
+2026-27,2026-12-04,401909450,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,0,3904625,Tacko Fall,tacko fall,0,1,0,0,0,0,0,0,98,107
+2026-27,2026-12-04,401909450,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,0,4431678,Tyrese Maxey,tyrese maxey,1,0,40,15,4,4,0,23,98,107
+2026-27,2026-12-04,401909450,PHI,Philadelphia 76ers,ATL,Atlanta Hawks,0,5124612,VJ Edgecombe,vj edgecombe,1,0,36,15,6,6,2,27,98,107
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,5041939,Cooper Flagg,cooper flagg,1,0,41,38,7,8,2,53,122,129
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,4278049,Daniel Gafford,daniel gafford,1,0,33,32,11,5,3,48,122,129
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,5105806,Jett Howard,jett howard,0,1,0,0,0,0,0,0,122,129
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,6442,Kyrie Irving,kyrie irving,1,0,30,16,4,8,2,28,122,129
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,4432582,Max Christie,max christie,0,0,17,3,2,0,1,5,122,129
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,4873153,Morez Johnson Jr.,morez johnson,0,0,14,4,2,1,0,7,122,129
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,4701208,Moussa Cisse,moussa cisse,0,1,0,0,0,0,0,0,122,129
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,4278594,Naji Marshall,naji marshall,0,0,5,0,1,0,0,1,122,129
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,4278078,P.J. Washington,pj washington,1,0,39,18,8,2,4,28,122,129
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,4593125,Santi Aldama,santi aldama,0,0,32,5,11,3,1,19,122,129
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,5106040,Tobi Lawal,tobi lawal,0,1,0,0,0,0,0,0,122,129
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,4896372,Walter Clayton Jr.,walter clayton,0,0,5,0,0,1,0,1,122,129
+2026-27,2026-12-04,401909451,DAL,Dallas Mavericks,SA,San Antonio Spurs,1,5211175,Zaccharie Risacher,zaccharie risacher,1,0,23,6,4,2,0,12,122,129
+2026-27,2026-12-04,401909451,SA,San Antonio Spurs,DAL,Dallas Mavericks,0,5061568,Carter Bryant,carter bryant,0,0,14,0,0,0,0,0,129,122
+2026-27,2026-12-04,401909451,SA,San Antonio Spurs,DAL,Dallas Mavericks,0,4066259,De'Aaron Fox,deaaron fox,1,0,34,19,10,13,1,42,129,122
+2026-27,2026-12-04,401909451,SA,San Antonio Spurs,DAL,Dallas Mavericks,0,4395630,Devin Vassell,devin vassell,1,0,32,7,2,2,1,11,129,122
+2026-27,2026-12-04,401909451,SA,San Antonio Spurs,DAL,Dallas Mavericks,0,5037871,Dylan Harper,dylan harper,1,0,36,31,3,4,2,38,129,122
+2026-27,2026-12-04,401909451,SA,San Antonio Spurs,DAL,Dallas Mavericks,0,6578,Harrison Barnes,harrison barnes,0,1,0,0,0,0,0,0,129,122
+2026-27,2026-12-04,401909451,SA,San Antonio Spurs,DAL,Dallas Mavericks,0,3134916,Jordan McLaughlin,jordan mclaughlin,0,1,0,0,0,0,0,0,129,122
+2026-27,2026-12-04,401909451,SA,San Antonio Spurs,DAL,Dallas Mavericks,0,4592479,Julian Champagnie,julian champagnie,0,0,21,6,2,2,2,10,129,122
+2026-27,2026-12-04,401909451,SA,San Antonio Spurs,DAL,Dallas Mavericks,0,4395723,Keldon Johnson,keldon johnson,0,0,21,8,5,1,0,14,129,122
+2026-27,2026-12-04,401909451,SA,San Antonio Spurs,DAL,Dallas Mavericks,0,3064560,Luke Kornet,luke kornet,0,0,12,4,2,0,0,6,129,122
+2026-27,2026-12-04,401909451,SA,San Antonio Spurs,DAL,Dallas Mavericks,0,4845367,Stephon Castle,stephon castle,1,0,34,14,9,4,3,27,129,122
+2026-27,2026-12-04,401909451,SA,San Antonio Spurs,DAL,Dallas Mavericks,0,5105809,Tarris Reed Jr.,tarris reed,0,1,0,0,0,0,0,0,129,122
+2026-27,2026-12-04,401909451,SA,San Antonio Spurs,DAL,Dallas Mavericks,0,5104157,Victor Wembanyama,victor wembanyama,1,0,36,40,6,2,3,48,129,122
