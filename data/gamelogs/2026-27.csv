@@ -8667,3 +8667,56 @@ season,date_us,game_id,team,team_name,opp,opp_name,home,player_id,player,player_
 2026-27,2026-12-05,401909453,POR,Portland Trail Blazers,MEM,Memphis Grizzlies,1,4683678,Scoot Henderson,scoot henderson,0,0,34,15,3,3,3,21,88,102
 2026-27,2026-12-05,401909453,POR,Portland Trail Blazers,MEM,Memphis Grizzlies,1,5081727,Sidy Cissoko,sidy cissoko,1,0,21,2,4,3,0,9,88,102
 2026-27,2026-12-05,401909453,POR,Portland Trail Blazers,MEM,Memphis Grizzlies,1,4431736,Toumani Camara,toumani camara,1,0,37,5,6,3,1,14,88,102
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,4871144,Alperen Sengun,alperen sengun,1,0,37,35,12,8,1,55,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,4684740,Amen Thompson,amen thompson,1,0,31,11,7,4,0,22,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,3037789,Bogdan Bogdanovic,bogdan bogdanovic,0,1,0,0,0,0,0,0,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,5105837,Bruce Thornton,bruce thornton,0,0,2,0,0,0,0,0,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,3102529,Clint Capela,clint capela,0,1,0,0,0,0,0,0,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,2991230,Fred VanVleet,fred vanvleet,1,0,24,9,2,8,1,19,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,4592857,Isaiah Crawford,isaiah crawford,0,0,2,0,0,0,0,0,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,4432639,Jabari Smith Jr.,jabari smith,1,0,36,20,6,3,1,29,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,3136777,Jae'Sean Tate,jaesean tate,0,0,2,0,0,0,0,0,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,3202,Kevin Durant,kevin durant,1,0,30,15,1,3,0,19,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,2990992,Marcus Smart,marcus smart,0,0,25,2,4,2,0,8,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,4711272,Reed Sheppard,reed sheppard,0,0,24,18,2,3,4,23,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,2991235,Steven Adams,steven adams,0,0,9,3,2,0,0,5,121,110
+2026-27,2026-12-06,401937096,HOU,Houston Rockets,PHX,Phoenix Suns,1,4433192,Tari Eason,tari eason,0,0,19,8,6,0,1,14,121,110
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,4278585,Collin Gillespie,collin gillespie,1,0,32,12,6,8,3,26,110,121
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,3136193,Devin Booker,devin booker,1,0,35,31,0,5,1,36,110,121
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,3155526,Dillon Brooks,dillon brooks,1,0,36,32,2,0,3,34,110,121
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,4066268,Duop Reath,duop reath,0,0,2,2,3,0,0,5,110,121
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,4280245,Jamaree Bouyea,jamaree bouyea,0,0,12,0,1,1,0,2,110,121
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,4278402,Jordan Goodwin,jordan goodwin,0,0,16,0,4,1,0,5,110,121
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,5203685,Khaman Maluach,khaman maluach,1,0,25,10,7,3,0,20,110,121
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,5041953,Koa Peat,koa peat,0,0,2,2,0,0,0,2,110,121
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,3913174,Luke Kennard,luke kennard,0,0,14,0,1,0,0,1,110,121
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,4066383,Miles Bridges,miles bridges,1,0,27,13,8,2,3,23,110,121
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,4601023,Oso Ighodaro,oso ighodaro,0,0,19,4,3,3,0,10,110,121
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,5105977,Rasheer Fleming,rasheer fleming,0,0,2,2,0,0,0,2,110,121
+2026-27,2026-12-06,401937096,PHX,Phoenix Suns,HOU,Houston Rockets,0,4888725,Ryan Dunn,ryan dunn,0,0,19,2,2,1,0,5,110,121
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,4397475,AJ Green,aj green,0,0,17,13,2,1,4,16,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,5082206,Brayden Burries,brayden burries,0,0,22,7,3,5,1,15,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,2991043,Caris LeVert,caris levert,0,0,4,0,0,0,0,0,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,4277843,Gary Trent Jr.,gary trent,0,1,0,0,0,0,0,0,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,4432848,Jaime Jaquez Jr.,jaime jaquez,1,0,25,19,8,3,1,30,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,4277922,Jericho Sims,jericho sims,0,0,7,1,1,0,0,2,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,5214640,Kasparas Jakucionis,kasparas jakucionis,0,0,4,9,1,0,1,10,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,5105623,Kel'el Ware,kelel ware,1,0,32,8,9,1,0,18,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,3134907,Kyle Kuzma,kyle kuzma,1,0,16,4,0,0,0,4,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,5164559,Nate Ament,nate ament,0,0,16,2,0,1,0,3,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,4997526,Ousmane Dieng,ousmane dieng,0,0,26,9,6,6,1,21,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,4397233,Pete Nance,pete nance,0,0,13,5,2,0,1,7,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,4591725,Ryan Rollins,ryan rollins,1,0,29,12,5,5,2,22,109,136
+2026-27,2026-12-06,401937097,MIL,Milwaukee Bucks,UTAH,Utah Jazz,0,4395725,Tyler Herro,tyler herro,1,0,30,20,4,3,4,27,109,136
+2026-27,2026-12-06,401937097,UTAH,Utah Jazz,MIL,Milwaukee Bucks,1,4873138,Ace Bailey,ace bailey,1,0,32,23,5,2,2,30,136,109
+2026-27,2026-12-06,401937097,UTAH,Utah Jazz,MIL,Milwaukee Bucks,1,5105839,Brice Sensabaugh,brice sensabaugh,1,0,34,19,4,0,3,23,136,109
+2026-27,2026-12-06,401937097,UTAH,Utah Jazz,MIL,Milwaukee Bucks,1,4432174,Cam Thomas,cam thomas,0,0,14,4,2,3,1,9,136,109
+2026-27,2026-12-06,401937097,UTAH,Utah Jazz,MIL,Milwaukee Bucks,1,5041955,Darryn Peterson,darryn peterson,1,0,30,21,1,6,2,28,136,109
+2026-27,2026-12-06,401937097,UTAH,Utah Jazz,MIL,Milwaukee Bucks,1,4683766,Isaiah Collier,isaiah collier,0,0,18,11,4,5,2,20,136,109
+2026-27,2026-12-06,401937097,UTAH,Utah Jazz,MIL,Milwaukee Bucks,1,4397077,Jaxson Hayes,jaxson hayes,0,0,26,18,9,2,0,29,136,109
+2026-27,2026-12-06,401937097,UTAH,Utah Jazz,MIL,Milwaukee Bucks,1,4065663,Josh Okogie,josh okogie,0,0,13,2,0,3,0,5,136,109
+2026-27,2026-12-06,401937097,UTAH,Utah Jazz,MIL,Milwaukee Bucks,1,3102530,Jusuf Nurkic,jusuf nurkic,1,0,19,6,8,7,0,21,136,109
+2026-27,2026-12-06,401937097,UTAH,Utah Jazz,MIL,Milwaukee Bucks,1,4433627,Keyonte George,keyonte george,1,0,36,22,5,7,1,34,136,109
+2026-27,2026-12-06,401937097,UTAH,Utah Jazz,MIL,Milwaukee Bucks,1,4684793,Kyle Filipowski,kyle filipowski,0,0,16,10,7,0,1,17,136,109
+2026-27,2026-12-06,401937097,UTAH,Utah Jazz,MIL,Milwaukee Bucks,1,4277919,Mo Bamba,mo bamba,0,0,3,0,0,0,0,0,136,109
+2026-27,2026-12-06,401937097,UTAH,Utah Jazz,MIL,Milwaukee Bucks,1,3133602,Svi Mykhailiuk,svi mykhailiuk,0,1,0,0,0,0,0,0,136,109
