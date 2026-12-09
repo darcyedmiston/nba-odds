@@ -8977,3 +8977,27 @@ season,date_us,game_id,team,team_name,opp,opp_name,home,player_id,player,player_
 2026-27,2026-12-08,401937079,BOS,Boston Celtics,ATL,Atlanta Hawks,0,4066354,Payton Pritchard,payton pritchard,0,0,33,20,2,5,2,27,111,97
 2026-27,2026-12-08,401937079,BOS,Boston Celtics,ATL,Atlanta Hawks,0,4397251,Ron Harper Jr.,ron harper,0,1,0,0,0,0,0,0,111,97
 2026-27,2026-12-08,401937079,BOS,Boston Celtics,ATL,Atlanta Hawks,0,4065804,Sam Hauser,sam hauser,0,0,13,3,2,1,1,6,111,97
+2026-27,2026-12-08,401937080,MEM,Memphis Grizzlies,SA,San Antonio Spurs,1,4433083,Cam Spencer,cam spencer,1,0,37,15,6,6,1,27,91,109
+2026-27,2026-12-08,401937080,MEM,Memphis Grizzlies,SA,San Antonio Spurs,1,4903027,Cedric Coward,cedric coward,1,0,34,17,8,4,3,29,91,109
+2026-27,2026-12-08,401937080,MEM,Memphis Grizzlies,SA,San Antonio Spurs,1,4432810,Isaiah Stewart,isaiah stewart,0,0,20,8,6,0,0,14,91,109
+2026-27,2026-12-08,401937080,MEM,Memphis Grizzlies,SA,San Antonio Spurs,1,4683934,Jahmai Mashack,jahmai mashack,0,0,11,0,2,2,0,4,91,109
+2026-27,2026-12-08,401937080,MEM,Memphis Grizzlies,SA,San Antonio Spurs,1,4781746,Javon Small,javon small,0,0,11,5,3,3,1,11,91,109
+2026-27,2026-12-08,401937080,MEM,Memphis Grizzlies,SA,San Antonio Spurs,1,5112087,Jaylen Wells,jaylen wells,1,0,26,7,4,1,1,12,91,109
+2026-27,2026-12-08,401937080,MEM,Memphis Grizzlies,SA,San Antonio Spurs,1,4594326,Kris Murray,kris murray,1,0,23,5,1,1,1,7,91,109
+2026-27,2026-12-08,401937080,MEM,Memphis Grizzlies,SA,San Antonio Spurs,1,4595400,Olivier-Maxence Prosper,olivier maxence prosper,0,0,12,8,1,0,1,9,91,109
+2026-27,2026-12-08,401937080,MEM,Memphis Grizzlies,SA,San Antonio Spurs,1,4593016,Quinten Post,quinten post,0,0,1,0,1,0,0,1,91,109
+2026-27,2026-12-08,401937080,MEM,Memphis Grizzlies,SA,San Antonio Spurs,1,4431785,Scotty Pippen Jr.,scotty pippen,0,0,19,11,1,1,2,13,91,109
+2026-27,2026-12-08,401937080,MEM,Memphis Grizzlies,SA,San Antonio Spurs,1,4684806,Taylor Hendricks,taylor hendricks,0,0,28,10,7,2,0,19,91,109
+2026-27,2026-12-08,401937080,MEM,Memphis Grizzlies,SA,San Antonio Spurs,1,4600663,Zach Edey,zach edey,1,0,19,5,11,1,0,17,91,109
+2026-27,2026-12-08,401937080,SA,San Antonio Spurs,MEM,Memphis Grizzlies,0,5061568,Carter Bryant,carter bryant,0,0,17,0,2,1,0,3,109,91
+2026-27,2026-12-08,401937080,SA,San Antonio Spurs,MEM,Memphis Grizzlies,0,4713010,David Jones Garcia,david jones garcia,0,0,1,0,2,0,0,2,109,91
+2026-27,2026-12-08,401937080,SA,San Antonio Spurs,MEM,Memphis Grizzlies,0,4066259,De'Aaron Fox,deaaron fox,1,0,32,13,4,7,2,24,109,91
+2026-27,2026-12-08,401937080,SA,San Antonio Spurs,MEM,Memphis Grizzlies,0,4395630,Devin Vassell,devin vassell,1,0,35,16,3,5,3,24,109,91
+2026-27,2026-12-08,401937080,SA,San Antonio Spurs,MEM,Memphis Grizzlies,0,5037871,Dylan Harper,dylan harper,1,0,8,5,1,0,0,6,109,91
+2026-27,2026-12-08,401937080,SA,San Antonio Spurs,MEM,Memphis Grizzlies,0,6578,Harrison Barnes,harrison barnes,0,0,11,0,2,3,0,5,109,91
+2026-27,2026-12-08,401937080,SA,San Antonio Spurs,MEM,Memphis Grizzlies,0,3134916,Jordan McLaughlin,jordan mclaughlin,0,0,11,8,1,0,2,9,109,91
+2026-27,2026-12-08,401937080,SA,San Antonio Spurs,MEM,Memphis Grizzlies,0,4592479,Julian Champagnie,julian champagnie,0,0,32,6,7,2,2,15,109,91
+2026-27,2026-12-08,401937080,SA,San Antonio Spurs,MEM,Memphis Grizzlies,0,4395723,Keldon Johnson,keldon johnson,0,0,16,6,2,1,0,9,109,91
+2026-27,2026-12-08,401937080,SA,San Antonio Spurs,MEM,Memphis Grizzlies,0,4845367,Stephon Castle,stephon castle,1,0,32,20,4,4,2,28,109,91
+2026-27,2026-12-08,401937080,SA,San Antonio Spurs,MEM,Memphis Grizzlies,0,5105809,Tarris Reed Jr.,tarris reed,0,0,11,0,6,0,0,6,109,91
+2026-27,2026-12-08,401937080,SA,San Antonio Spurs,MEM,Memphis Grizzlies,0,5104157,Victor Wembanyama,victor wembanyama,1,0,35,35,14,1,4,50,109,91
