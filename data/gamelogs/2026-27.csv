@@ -11847,3 +11847,59 @@ season,date_us,game_id,team,team_name,opp,opp_name,home,player_id,player,player_
 2026-27,2026-12-23,401910186,LAC,LA Clippers,GS,Golden State Warriors,1,5105832,Nick Martinelli,nick martinelli,0,1,0,0,0,0,0,0,114,109
 2026-27,2026-12-23,401910186,LAC,LA Clippers,GS,Golden State Warriors,1,5108024,Yanic Konan Niederhauser,yanic konan niederhauser,1,0,15,8,5,0,0,13,114,109
 2026-27,2026-12-23,401910186,LAC,LA Clippers,GS,Golden State Warriors,1,4431690,Zeke Nnaji,zeke nnaji,0,1,0,0,0,0,0,0,114,109
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,6585,Andre Drummond,andre drummond,0,1,0,0,0,0,0,0,91,93
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,4897943,Dalton Knecht,dalton knecht,0,1,0,0,0,0,0,0,91,93
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,4683730,Jaden Akins,jaden akins,0,1,0,0,0,0,0,0,91,93
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,3934672,Jalen Brunson,jalen brunson,1,0,38,32,7,5,1,44,91,93
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,4432808,James Wiseman,james wiseman,0,0,10,2,2,0,0,4,91,93
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,2528426,Jordan Clarkson,jordan clarkson,0,0,15,4,2,0,0,6,91,93
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,4277869,Jose Alvarado,jose alvarado,0,0,24,9,3,1,1,13,91,93
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,3062679,Josh Hart,josh hart,1,0,33,17,10,3,3,30,91,93
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,3136195,Karl-Anthony Towns,karl anthony towns,1,0,35,15,11,2,1,28,91,93
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,3147657,Mikal Bridges,mikal bridges,1,0,38,0,6,5,0,11,91,93
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,3934719,OG Anunoby,og anunoby,1,0,36,8,6,3,0,17,91,93
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,5211983,Pacome Dadiet,pacome dadiet,0,0,10,4,1,0,0,5,91,93
+2026-27,2026-12-25,401909097,NY,New York Knicks,SA,San Antonio Spurs,1,4433225,Tyler Kolek,tyler kolek,0,0,2,0,1,1,0,2,91,93
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,5061568,Carter Bryant,carter bryant,0,0,16,5,4,0,1,9,93,91
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,4713010,David Jones Garcia,david jones garcia,0,1,0,0,0,0,0,0,93,91
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,4395630,Devin Vassell,devin vassell,1,0,37,15,7,1,3,23,93,91
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,5037871,Dylan Harper,dylan harper,1,0,35,4,3,9,0,16,93,91
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,6578,Harrison Barnes,harrison barnes,0,1,0,0,0,0,0,0,93,91
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,5107968,Ja'Kobi Gillespie,jakobi gillespie,0,0,11,5,0,0,1,5,93,91
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,3134916,Jordan McLaughlin,jordan mclaughlin,0,1,0,0,0,0,0,0,93,91
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,4592479,Julian Champagnie,julian champagnie,1,0,35,7,5,2,2,14,93,91
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,3064560,Luke Kornet,luke kornet,0,0,13,4,3,0,0,7,93,91
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,4845367,Stephon Castle,stephon castle,1,0,35,4,3,7,1,14,93,91
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,5105809,Tarris Reed Jr.,tarris reed,0,1,0,0,0,0,0,0,93,91
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,6440,Tobias Harris,tobias harris,0,0,22,8,8,1,1,17,93,91
+2026-27,2026-12-25,401909097,SA,San Antonio Spurs,NY,New York Knicks,0,5104157,Victor Wembanyama,victor wembanyama,1,0,35,41,13,0,2,54,93,91
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,4593841,Baylor Scheierman,baylor scheierman,0,0,16,13,4,1,3,18,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,5142621,Chris Cenac Jr.,chris cenac,0,0,5,2,2,0,0,4,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,3078576,Derrick White,derrick white,1,0,23,20,6,2,2,28,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,5106283,Dillon Mitchell,dillon mitchell,0,0,7,0,3,0,0,3,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,5175647,Hugo Gonzalez,hugo gonzalez,0,0,12,3,0,0,1,3,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,4065648,Jayson Tatum,jayson tatum,1,0,30,30,4,9,5,43,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,4683689,Jordan Walsh,jordan walsh,1,0,19,10,7,1,2,18,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,4277951,Luka Garza,luka garza,0,0,7,10,5,1,1,16,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,3195,Mike Conley,mike conley,0,0,7,0,1,2,0,3,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,4351852,Mitchell Robinson,mitchell robinson,0,0,14,0,6,1,0,7,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,4397424,Neemias Queta,neemias queta,1,0,28,15,9,3,1,27,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,4251,Paul George,paul george,1,0,25,6,3,2,2,11,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,4066354,Payton Pritchard,payton pritchard,0,0,27,19,2,6,3,27,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,4397251,Ron Harper Jr.,ron harper,0,0,7,0,1,1,0,2,131,85
+2026-27,2026-12-25,401909098,BOS,Boston Celtics,MIA,Miami Heat,1,4065804,Sam Hauser,sam hauser,0,0,15,3,1,0,1,4,131,85
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,3059319,Andrew Wiggins,andrew wiggins,0,0,27,9,3,0,1,12,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,4066261,Bam Adebayo,bam adebayo,1,0,22,10,7,2,0,19,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,3064482,Bobby Portis,bobby portis,0,0,20,8,2,2,2,12,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,4278053,Davion Mitchell,davion mitchell,1,0,20,4,3,2,1,9,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,4066993,Dru Smith,dru smith,0,0,24,7,4,4,1,15,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,3032977,Giannis Antetokounmpo,giannis antetokounmpo,1,0,28,21,7,1,2,29,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,6475,Klay Thompson,klay thompson,1,0,19,2,2,2,0,6,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,4431772,Myron Gardner,myron gardner,0,0,8,6,1,0,2,7,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,4278076,Nick Richards,nick richards,0,0,4,0,1,0,0,1,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,4997528,Nikola Jovic,nikola jovic,0,0,18,5,0,2,1,7,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,4601025,Pelle Larsson,pelle larsson,1,0,18,4,1,0,0,5,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,5107157,Ryan Conwell,ryan conwell,0,0,18,3,2,4,1,9,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,3899664,Simone Fontecchio,simone fontecchio,0,0,4,0,1,0,0,1,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,2528210,Tim Hardaway Jr.,tim hardaway,0,0,10,6,0,0,2,6,85,131
+2026-27,2026-12-25,401909098,MIA,Miami Heat,BOS,Boston Celtics,0,4700818,Vladislav Goldin,vladislav goldin,0,1,0,0,0,0,0,0,85,131
